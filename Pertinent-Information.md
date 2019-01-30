@@ -33,8 +33,9 @@ Gesture based robots can use different technologies viz. _Accelerometer based se
 |4.|
 ***
 
+# References
+[1]https://www.roboversity.com/resources/What-is-gesture-based-robots
 
-
-
+[2]https://create.arduino.cc/projecthub/projects/tags/gesture
  
  
