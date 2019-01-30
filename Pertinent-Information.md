@@ -24,8 +24,10 @@
 |Sl.No| _Mechanical_ components used|Working principle identified|Links|
 |-----|------------------------------|----------------------------|-----|
 |1.| Accelerometer|At any point in space according to equivalence principle there exist a local inertial frame and an accelerometer measures the acceleration relative to that frame|https://en.wikipedia.org/wiki/Accelerometer|
-
-
+|2.|
+|3.|
+|4.|
+***
 
 
 
