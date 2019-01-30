@@ -16,7 +16,7 @@ Gesture based robots can use different technologies viz. _Accelerometer based se
 *  Gesture based television remote controller
 *  Gesture based home automation system
 *  Arduino game controller 
-*  Gesture controlled toy  
+*  Gesture controlled toy [2] 
 ***
 |Sl.No| _Electronic_ components used|Working principle identified|Links|
 |-----|------------------------------|----------------------------|-----|
