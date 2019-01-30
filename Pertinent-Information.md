@@ -4,7 +4,7 @@
 Gesture based robots can use different technologies viz. _Accelerometer based sensing_ (wired and wireless) or _image_ _processing._[1]
 ***
 
- The **applications of gesture controlled bot** are:
+ The **applications of gesture controlled bot** are:                     
 *  Gesture controlled lock 
 *  Gesture controlled car
 *  Gesture control interaction system for surgeons in operating theatres
@@ -32,10 +32,14 @@ Gesture based robots can use different technologies viz. _Accelerometer based se
 |3.| DC Motor| whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force | https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html |
 |4.|
 ***
+### Some images of _Gesture controlled bot_
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSs7vbabedd_a1OmfX4DBMW0qVkxgQ40zHY0JpVHr8_8bMDQtlJdA)Fig 1 [3]
 # References
 
 [1]https://www.roboversity.com/resources/What-is-gesture-based-robots
 
 [2]https://create.arduino.cc/projecthub/projects/tags/gesture
  
- 
+[3]https://www.google.com/search?q=images+of+gesture+controlled+robot&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjvk9HM_pXgAhWIPY8KHZpYAgMQ_AUIDigB&biw=1396&bih=686#imgrc=gxj1yLDlk59UqM:
+
