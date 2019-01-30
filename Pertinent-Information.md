@@ -34,12 +34,16 @@ Gesture based robots can use different technologies viz. _Accelerometer based se
 ***
 ### Some images of _Gesture controlled bot_
 
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSs7vbabedd_a1OmfX4DBMW0qVkxgQ40zHY0JpVHr8_8bMDQtlJdA)Fig 1 [3]
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSs7vbabedd_a1OmfX4DBMW0qVkxgQ40zHY0JpVHr8_8bMDQtlJdA)
+Fig 1 [3]
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUYJzgFtykLW-unXB78nwjGnrCsdw7WMKzEgE0v3qzD3wBtgma)
+Fig 2 [4]
+***
 # References
 
-[1]https://www.roboversity.com/resources/What-is-gesture-based-robots
+[1] https://www.roboversity.com/resources/What-is-gesture-based-robots
 
-[2]https://create.arduino.cc/projecthub/projects/tags/gesture
+[2] https://create.arduino.cc/projecthub/projects/tags/gesture
  
-[3]https://www.google.com/search?q=images+of+gesture+controlled+robot&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjvk9HM_pXgAhWIPY8KHZpYAgMQ_AUIDigB&biw=1396&bih=686#imgrc=gxj1yLDlk59UqM:
-
+[3] https://www.google.com/search?q=images+of+gesture+controlled+robot&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjvk9HM_pXgAhWIPY8KHZpYAgMQ_AUIDigB&biw=1396&bih=686#imgrc=gxj1yLDlk59UqM:
+[4]https://www.google.com/searchq=images+of+gesture+controlled+robot&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjvk9HM_pXgAhWIPY8KHZpYAgMQ_AUIDigB&biw=1396&bih=686#imgrc=KyfzzgTnjW9QYM:
