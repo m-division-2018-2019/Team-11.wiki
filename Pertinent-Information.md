@@ -32,7 +32,7 @@ Gesture based robots can use different technologies viz. _Accelerometer based se
 |3.|
 |4.|
 ***
-![](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjDzufJ-ZXgAhUWSX0KHTBYCO0QMwhEKAIwAg&url=https%3A%2F%2Fwww.electronicshub.org%2Fhand-gesture-controlled-robot%2F&psig=AOvVaw2RcEMTdoZy0xA5FvZnuDto&ust=1548952962249182&ictx=3&uact=3)
+
 # References
 [1]https://www.roboversity.com/resources/What-is-gesture-based-robots
 
