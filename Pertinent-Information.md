@@ -21,7 +21,7 @@ Gesture based robots can use different technologies viz. _Accelerometer based se
 |Sl.No| _Electronic_ components used|Working principle identified|Links|
 |-----|------------------------------|----------------------------|-----|
 |1.| Arduino Uno|           |           | 
-|2.|LED| When a suitable voltage is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons. | https://www.toppr.com/bytes/principles-of-led/ gyroscope|
+|2.|LED| When a suitable voltage is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons. | https://www.toppr.com/bytes/principles-of-led/ |
 |3.|Integrated circuit|                                
 |4.|Resistor|Ohm's Law:the current through a conductor between two points is directly proportional to the voltage across the two points.|https://en.wikipedia.org/wiki/Ohm%27s_law |
 ***
@@ -29,10 +29,11 @@ Gesture based robots can use different technologies viz. _Accelerometer based se
 |-----|------------------------------|----------------------------|-----|
 |1.| Accelerometer|At any point in space according to equivalence principle there exist a local inertial frame and an accelerometer measures the acceleration relative to that frame|https://en.wikipedia.org/wiki/Accelerometer|
 |2.|Gyroscope| It is a spinning wheel or disc in which the axis of rotation is free to assume any orientation by itself. When rotating, the orientation of this axis is unaffected by tilting or rotation of the mounting, according to the conservation of angular momentum. | https://en.wikipedia.org/wiki/Gyroscope|
-|3.| DC Motor| whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force | 
+|3.| DC Motor| whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force | https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html |
 |4.|
 ***
 # References
+
 [1]https://www.roboversity.com/resources/What-is-gesture-based-robots
 
 [2]https://create.arduino.cc/projecthub/projects/tags/gesture
