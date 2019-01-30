@@ -1,4 +1,4 @@
-  Gesture controller
+  Gesture controlled bot
 
  The applications of gesture controller are:
 *  Gesture controlled lock 
@@ -13,6 +13,8 @@
 *  Gesture based home automation system
 *  Arduino game controller 
 *  Gesture controlled toy
+
+
 
 
 
