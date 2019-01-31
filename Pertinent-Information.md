@@ -6,14 +6,8 @@ Gesture based robots can use different technologies viz. _Accelerometer based se
 
  The **applications of gesture controlled bot** are:                     
 *  Gesture controlled lock 
-*  Gesture controlled car
-*  Gesture control interaction system for surgeons in operating theatres
-*  Hand controlled quadcopter
-*  Gesture controlled computer
-*  Gesture controlled trainable robot arm                                                           
+*  Gesture controlled car                                                        
 *  Hand gesture controlled robot for military purpose
-*  Gesture mouse
-*  Gesture based television remote controller
 *  Gesture based home automation system
 *  Arduino game controller 
 *  Gesture controlled toy [2] 
@@ -26,10 +20,10 @@ fig [1]
 
 |Sl.No.| __Electronic__ components used|Working principle identified|Links|
 |------|---------------------------------------------------------------------------------|----|-----|
-|1|Time of flight sensor|This sensor detects motion and senses presence. once this sensor picks up motion it kick starts the other sensors|https://www.eetimes.com/document.asp?doc_id=1332274&page_number=1|
-|2| Dot projector|projects infrared dots on the face to map depth and other features of the face in 3D|https://www.eetimes.com/document.asp?doc_id=1332274&page_number=1|
-|3| infrared camera|picks up information from the dots of the dot projector|https://www.eetimes.com/document.asp?doc_id=1332274&page_number=2|
-|4| Flood Illuminator|helps identifying the face in low light conditions by altering exposure of the front camera|https://www.eetimes.com/document.asp?doc_id=1332274&page_number=2|
+|1|Time of flight sensor|This sensor detects motion and senses presence. Once this sensor picks up motion it kick starts the other sensors|https://www.eetimes.com/document.asp?doc_id=1332274&page_number=1|
+|2| Dot projector|Projects infrared dots on the face to map depth and other features of the face in 3D|https://www.eetimes.com/document.asp?doc_id=1332274&page_number=1|
+|3| Infrared camera|Picks up information from the dots of the dot projector|https://www.eetimes.com/document.asp?doc_id=1332274&page_number=2|
+|4| Flood Illuminator|Helps identifying the face in low light conditions by altering exposure of the front camera|https://www.eetimes.com/document.asp?doc_id=1332274&page_number=2|
 |5| Front camera|Used to capture picture of the user|https://www.eetimes.com/document.asp?doc_id=1332274&page_number=2|
 
 ***
@@ -45,7 +39,7 @@ fig [1]
 | 4.| HT-12D Decoder IC|-|Converts the serial data received by the RF Receiver into 4-bit parallel data. This parallel data can be used to drive the motors.|https://www.electronicshub.org/hand-gesture-controlled-robot/|
 | 5.| 434 MHz RF Transmitter and Reciever|-| The transmitter part will continuously monitor the MPU6050 sensor.The RF Receiver receives the serial data and transmits it to the Decoder IC. |https://www.electronicshub.org/hand-gesture-controlled-robot/|
 | 6.|-| DC Motors |Whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force| https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html |
-
+***
 
 
 
