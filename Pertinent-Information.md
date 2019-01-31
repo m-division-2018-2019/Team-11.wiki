@@ -18,12 +18,12 @@ Gesture based robots can use different technologies viz. _Accelerometer based se
 *  Arduino game controller 
 *  Gesture controlled toy [2] 
 ***
-|Sl.No| Application | _Electronic_ components used|Working principle identified|Links|
-|-----|--------------|------------------------------|----------------------------|-----|
-|1.| Arduino Uno|An open-source electronics platform based on easy-to-use hardware and software.|https://www.arduino.cc/en/guide/introduction     | 
-|2.|LED| When a suitable voltage is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons. | https://www.toppr.com/bytes/principles-of-led/ |
+|Sl.No|  _Electronic_ components used|Working principle identified|Links|
+|-----|---------------------------------------|----------------------------|-----|
+|1.|  Arduino Uno|An open-source electronics platform based on easy-to-use hardware and software.|https://www.arduino.cc/en/guide/introduction     | 
+|2.| LED| When a suitable voltage is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons. | https://www.toppr.com/bytes/principles-of-led/ |
 |3.|Integrated circuit| Decoder IC is associated with receiver.It converts serial data recieved by the link into parallel data.Address pins of encoder must be matched with address pins of decoder. Both the address pins must be ground | https://www.electronicshub.org/hand-gesture-controlled-robot/ed. |                                
-|4.|Resistor|Ohm's Law:the current through a conductor between two points is directly proportional to the voltage across the two points.|https://en.wikipedia.org/wiki/Ohm%27s_law |
+|4.| Resistor|Ohm's Law:the current through a conductor between two points is directly proportional to the voltage across the two points.|https://en.wikipedia.org/wiki/Ohm%27s_law |
 ***
 |Sl.No| _Mechanical_ components used|Working principle identified|Links|
 |-----|------------------------------|----------------------------|-----|
