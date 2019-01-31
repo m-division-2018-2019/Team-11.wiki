@@ -68,6 +68,8 @@ Fig  [6]
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUYJzgFtykLW-unXB78nwjGnrCsdw7WMKzEgE0v3qzD3wBtgma)
 Fig  [7]
 ***
+## Gesture controlled smart home
+
 # References
 
 [1] https://www.roboversity.com/resources/What-is-gesture-based-robots
