@@ -69,6 +69,13 @@ Fig  [6]
 Fig  [7]
 ***
 ## Gesture controlled smart home
+![](https://user-images.githubusercontent.com/47135294/52074202-5d84ce80-25af-11e9-82ea-ffb558304c48.jpg)
+
+Fig  [8]
+
+ |Sl.no|  _electronic_ componenets used|Mechanical componenets|Working principle|Link|
+ |------|-------------------------------------|---------------------------------|------------------------------|--------|
+ |1|Myo gesture control armband|-|It measures electrical activity from your muscles to detect five gestures made by your hands and it transmits the information over a Bluetooth smart connection to communicate with compatible devices|
 
 # References
 
