@@ -77,7 +77,7 @@ Fig  [8]
  |------|-------------------------------------|---------------------------------|------------------------------|--------|
  |1|Myo gesture control armband|-|It measures electrical activity from your muscles to detect five gestures made by your hands and it transmits the information over a Bluetooth smart connection to communicate with compatible devices|https://user-images.githubusercontent.com/47135294/52076619-100b6000-25b5-11e9-8251-34b6e0a1c3cc.png![]|
  |2|Arduino MKR1000|-|A piece of software or IDE that runs on your computer,used to write and upload computer code to the physical board|![](https://user-images.githubusercontent.com/47135294/52077391-ebb08300-25b6-11e9-839c-bc2f8870d8e5.jpg)|
- |3|-|DC motor|Whenever an current carrying conductor is placed in a conductor,it experiences a mechanical force|
+ |3|-|DC motor|Whenever an current carrying conductor is placed in a conductor,it experiences a mechanical force|![](https://user-images.githubusercontent.com/47135294/52077845-f6b7e300-25b7-11e9-965e-77edabf7d30e.png)|
 
 # References
 
