@@ -5,9 +5,9 @@ Gesture based robots can use different technologies viz. _Accelerometer based se
 ***
 
  The **applications of gesture controlled bot** are:                     
-*  Gesture controlled lock 
-*  Gesture controlled car                                                        
+*  FaceID                                                         
 *  Hand gesture controlled robot for military purpose
+*  Gesture controlled car
 *  Gesture based home automation system
 *  Arduino game controller 
 *  Gesture controlled toy [2] 
@@ -28,9 +28,6 @@ fig [1]
 
 ***
 ## Hand gesture controlled robot for military purpose
-
-
-
 |Sl.No.|Electronic components used| Mechanical components used | Working principle | Links |
 |------|----------|------|-------------------|-------|
 | 1.| Arduino Nano | - |The data is captured by the Arduino, which then transmits a corresponding data to the Encoder, based on the orientation of the MPU6050 Sensor.| https://www.electronicshub.org/hand-gesture-controlled-robot/|
