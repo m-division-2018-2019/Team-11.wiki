@@ -16,7 +16,7 @@ Gesture based robots can use different technologies viz. _Accelerometer based se
 ## FaceID
 ![](https://www.etradesupply.com/blog/wp-content/uploads/2017/12/iphonex-frontsensors.jpg)
 
-fig [1]
+Fig [3]
 
 |Sl.No.| __Electronic__ components used|Working principle identified|Links|
 |------|---------------------------------------------------------------------------------|----|-----|
@@ -28,6 +28,7 @@ fig [1]
 
 ***
 ## Hand gesture controlled robot for military purpose
+
 |Sl.No.|Electronic components used| Mechanical components used | Working principle | Links |
 |------|----------|------|-------------------|-------|
 | 1.| Arduino Nano | - |The data is captured by the Arduino, which then transmits a corresponding data to the Encoder, based on the orientation of the MPU6050 Sensor.| https://www.electronicshub.org/hand-gesture-controlled-robot/|
@@ -36,51 +37,17 @@ fig [1]
 | 4.| HT-12D Decoder IC|-|Converts the serial data received by the RF Receiver into 4-bit parallel data. This parallel data can be used to drive the motors.|https://www.electronicshub.org/hand-gesture-controlled-robot/|
 | 5.| 434 MHz RF Transmitter and Reciever|-| The transmitter part will continuously monitor the MPU6050 sensor.The RF Receiver receives the serial data and transmits it to the Decoder IC. |https://www.electronicshub.org/hand-gesture-controlled-robot/|
 | 6.|-| DC Motors |Whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force| https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html |
+
+![](https://www.electronicshub.org/wp-content/uploads/2015/12/Hand-Gesture-Controlled-Robot-Image-4.jpg)
+
+ Fig [4] - **Transmitter Block Diagram** 
+
+
+![](https://www.electronicshub.org/wp-content/uploads/2015/12/Hand-Gesture-Controlled-Robot-Image-5.jpg) 
+
+Fig [5] - **Receiver Block Diagram**
+
 ***
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 |Sl.No|  _Electronic_ components used|Working principle identified|Links|
 |-----|---------------------------------------|----------------------------|-----|
@@ -97,16 +64,19 @@ fig [1]
 ### Some images of _Gesture controlled bot_
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSs7vbabedd_a1OmfX4DBMW0qVkxgQ40zHY0JpVHr8_8bMDQtlJdA)
-Fig 1 [3]
+Fig  [6]
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUYJzgFtykLW-unXB78nwjGnrCsdw7WMKzEgE0v3qzD3wBtgma)
-Fig 2 [4]
+Fig  [7]
 ***
 # References
 
 [1] https://www.roboversity.com/resources/What-is-gesture-based-robots
 
 [2] https://create.arduino.cc/projecthub/projects/tags/gesture
- 
-[3] https://www.google.com/search?q=images+of+gesture+controlled+robot&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjvk9HM_pXgAhWIPY8KHZpYAgMQ_AUIDigB&biw=1396&bih=686#imgrc=gxj1yLDlk59UqM:
-[4]https://www.google.com/searchq=images+of+gesture+controlled+robot&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjvk9HM_pXgAhWIPY8KHZpYAgMQ_AUIDigB&biw=1396&bih=686#imgrc=KyfzzgTnjW9QYM:
+[3] 
+[4] https://www.electronicshub.org/hand-gesture-controlled-robot/
+[5] https://www.electronicshub.org/hand-gesture-controlled-robot/ 
+[6] https://www.google.com/search?q=images+of+gesture+controlled+robot&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjvk9HM_pXgAhWIPY8KHZpYAgMQ_AUIDigB&biw=1396&bih=686#imgrc=gxj1yLDlk59UqM:
+[7]https://www.google.com/searchq=images+of+gesture+controlled+robot&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjvk9HM_pXgAhWIPY8KHZpYAgMQ_AUIDigB&biw=1396&bih=686#imgrc=KyfzzgTnjW9QYM:
+
 ***
