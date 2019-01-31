@@ -39,12 +39,12 @@ fig [1]
 
 |Sl.No.|Electronic components used| Mechanical components used | Working principle | Links |
 |------|----------|------|-------------------|-------|
-| 1.| Arduino Nano | - || |
-| 2.| 434 MHz RF Transmitter|-|||
-| 3.| HT-12E Encoder IC|-|||
-| 4.| HT-12D Decoder IC|-|||
-| 5.| 434 MHz RF Reciever|-|||
-| 6.|-| DC Motors |Whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force | https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html |
+| 1.| Arduino Nano | - |The data is captured by the Arduino, which then transmits a corresponding data to the Encoder, based on the orientation of the MPU6050 Sensor.| https://www.electronicshub.org/hand-gesture-controlled-robot/|
+| 2. |MPU6050 Accelerometer/Gyroscope Sensor | -| Captures databased on the orientation of the MPU6050 Sensor.   | https://www.electronicshub.org/hand-gesture-controlled-robot/|
+| 3.| HT-12E Encoder IC|-| Converts the 4-bit parallel data into serial data in order to transmit over RF link.|https://www.electronicshub.org/hand-gesture-controlled-robot/|
+| 4.| HT-12D Decoder IC|-|Converts the serial data received by the RF Receiver into 4-bit parallel data. This parallel data can be used to drive the motors.|https://www.electronicshub.org/hand-gesture-controlled-robot/|
+| 5.| 434 MHz RF Transmitter and Reciever|-| The transmitter part will continuously monitor the MPU6050 sensor.The RF Receiver receives the serial data and transmits it to the Decoder IC. |https://www.electronicshub.org/hand-gesture-controlled-robot/|
+| 6.|-| DC Motors |Whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force| https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html |
 
 
 
@@ -102,7 +102,6 @@ fig [1]
 |-----|------------------------------|----------------------------|-----|
 |1.| Accelerometer|At any point in space according to equivalence principle there exist a local inertial frame and an accelerometer measures the acceleration relative to that frame|https://en.wikipedia.org/wiki/Accelerometer|
 |2.|Gyroscope| It is a spinning wheel or disc in which the axis of rotation is free to assume any orientation by itself. When rotating, the orientation of this axis is unaffected by tilting or rotation of the mounting, according to the conservation of angular momentum. | https://en.wikipedia.org/wiki/Gyroscope|
-|3.| DC Motor| Whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force | https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html |
 ***
 ### Some images of _Gesture controlled bot_
 
