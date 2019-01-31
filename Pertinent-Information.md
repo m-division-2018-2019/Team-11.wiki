@@ -44,9 +44,7 @@ fig [1]
 | 3.| HT-12E Encoder IC|-|||
 | 4.| HT-12D Decoder IC|-|||
 | 5.| 434 MHz RF Reciever|-|||
-| 6.|  -   |Accelerometer|At any point in space according to equivalence principle there exist a local inertial frame and an accelerometer measures the acceleration relative to that frame|https://en.wikipedia.org/wiki/Accelerometer|
-| 7.|-| Gyroscope |It is a spinning wheel or disc in which the axis of rotation is free to assume any orientation by itself. When rotating, the orientation of this axis is unaffected by tilting or rotation of the mounting, according to the conservation of angular momentum. | https://en.wikipedia.org/wiki/Gyroscope|
-| 8.|-| DC Motors |Whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force | https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html |
+| 6.|-| DC Motors |Whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force | https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html |
 
 
 
