@@ -17,7 +17,18 @@ Gesture based robots can use different technologies viz. _Accelerometer based se
 *  Gesture based home automation system
 *  Arduino game controller 
 *  Gesture controlled toy [2] 
+
 ***
+|sl no.|application| photo| electrical components|working|links|
+|------|-----------|------|----|-----|---|
+|1|FaceID|![](https://i.ndtvimg.com/i/2017-09/iphone-x_800x450_61505288525.jpg)|1)time of flight sensor|This sensor detects motion and senses presence. once this sensor picks up motion it kick starts the other sensors|https://www.eetimes.com/document.asp?doc_id=1332274&page_number=1|
+||||2) dot projector|projects infrared dots on the face to map depth and other features of the face in 3D|https://www.eetimes.com/document.asp?doc_id=1332274&page_number=1|
+||||3) infrared camera|picks up information from the dots of the dot projector|https://www.eetimes.com/document.asp?doc_id=1332274&page_number=2|
+||||4) Flood Illuminator|helps identifying the face in low light conditions by altering exposure of the front camera|https://www.eetimes.com/document.asp?doc_id=1332274&page_number=2|
+||||5) front camera|used to capture picture of the user|https://www.eetimes.com/document.asp?doc_id=1332274&page_number=2|
+
+***
+
 |Sl.No|  _Electronic_ components used|Working principle identified|Links|
 |-----|---------------------------------------|----------------------------|-----|
 |1.|  Arduino Uno|An open-source electronics platform based on easy-to-use hardware and software.|https://www.arduino.cc/en/guide/introduction     | 
