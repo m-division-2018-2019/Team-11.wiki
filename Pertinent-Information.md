@@ -75,7 +75,8 @@ Fig  [8]
 
  |Sl.no|  _electronic_ componenets used|Mechanical componenets|Working principle|Link|
  |------|-------------------------------------|---------------------------------|------------------------------|--------|
- |1|Myo gesture control armband|-|It measures electrical activity from your muscles to detect five gestures made by your hands and it transmits the information over a Bluetooth smart connection to communicate with compatible devices|
+ |1|Myo gesture control armband|-|It measures electrical activity from your muscles to detect five gestures made by your hands and it transmits the information over a Bluetooth smart connection to communicate with compatible devices|https://user-images.githubusercontent.com/47135294/52076619-100b6000-25b5-11e9-8251-34b6e0a1c3cc.png![]|
+ |2|Arduino MKR1000|-|A piece of software or IDE that runs on your computer,used to write and upload computer code to the physical board|
 
 # References
 
