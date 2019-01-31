@@ -24,17 +24,68 @@ Gesture based robots can use different technologies viz. _Accelerometer based se
 
 fig [1]
 
-***
-
-|sl no.|application|electrical components|working|links|
-|------|-----------|----------------------------------------------------------------------|----|-----|
-|1|FaceID|1)time of flight sensor|This sensor detects motion and senses presence. once this sensor picks up motion it kick starts the other sensors|https://www.eetimes.com/document.asp?doc_id=1332274&page_number=1|
-|||2) dot projector|projects infrared dots on the face to map depth and other features of the face in 3D|https://www.eetimes.com/document.asp?doc_id=1332274&page_number=1|
-|||3) infrared camera|picks up information from the dots of the dot projector|https://www.eetimes.com/document.asp?doc_id=1332274&page_number=2|
-|||4) Flood Illuminator|helps identifying the face in low light conditions by altering exposure of the front camera|https://www.eetimes.com/document.asp?doc_id=1332274&page_number=2|
-|||5) front camera|used to capture picture of the user|https://www.eetimes.com/document.asp?doc_id=1332274&page_number=2|
+|Sl.No.| __Electronic__ components used|Working principle identified|Links|
+|------|---------------------------------------------------------------------------------|----|-----|
+|1|Time of flight sensor|This sensor detects motion and senses presence. once this sensor picks up motion it kick starts the other sensors|https://www.eetimes.com/document.asp?doc_id=1332274&page_number=1|
+|2| Dot projector|projects infrared dots on the face to map depth and other features of the face in 3D|https://www.eetimes.com/document.asp?doc_id=1332274&page_number=1|
+|3| infrared camera|picks up information from the dots of the dot projector|https://www.eetimes.com/document.asp?doc_id=1332274&page_number=2|
+|4| Flood Illuminator|helps identifying the face in low light conditions by altering exposure of the front camera|https://www.eetimes.com/document.asp?doc_id=1332274&page_number=2|
+|5| front camera|used to capture picture of the user|https://www.eetimes.com/document.asp?doc_id=1332274&page_number=2|
 
 ***
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 |Sl.No|  _Electronic_ components used|Working principle identified|Links|
 |-----|---------------------------------------|----------------------------|-----|
