@@ -73,10 +73,19 @@ Fig  [7]
 [1] https://www.roboversity.com/resources/What-is-gesture-based-robots
 
 [2] https://create.arduino.cc/projecthub/projects/tags/gesture
-[3] 
+
+[3]
+
+ 
 [4] https://www.electronicshub.org/hand-gesture-controlled-robot/
+
+
 [5] https://www.electronicshub.org/hand-gesture-controlled-robot/ 
+
+
 [6] https://www.google.com/search?q=images+of+gesture+controlled+robot&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjvk9HM_pXgAhWIPY8KHZpYAgMQ_AUIDigB&biw=1396&bih=686#imgrc=gxj1yLDlk59UqM:
+
+
 [7]https://www.google.com/searchq=images+of+gesture+controlled+robot&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjvk9HM_pXgAhWIPY8KHZpYAgMQ_AUIDigB&biw=1396&bih=686#imgrc=KyfzzgTnjW9QYM:
 
 ***
