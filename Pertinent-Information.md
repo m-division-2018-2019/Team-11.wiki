@@ -10,7 +10,7 @@ Gesture based robots can use different technologies viz. _Accelerometer based se
 *  Gesture control interaction system for surgeons in operating theatres
 *  Hand controlled quadcopter
 *  Gesture controlled computer
-*  Gesture controlled trainable arduino robot arm via bluetooth                                                          
+*  Gesture controlled trainable robot arm                                                           
 *  Hand gesture controlled robot for military purpose
 *  Gesture mouse
 *  Gesture based television remote controller
