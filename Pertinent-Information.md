@@ -16,13 +16,16 @@ Gesture based robots can use different technologies viz. _Accelerometer based se
 
 Fig [3]
 
-|Sl.No.| __Electronic__ components used|Working principle identified|Links|
-|------|---------------------------------------------------------------------------------|----|-----|
-|1|Time of flight sensor|This sensor detects motion and senses presence. Once this sensor picks up motion it kick starts the other sensors|https://www.eetimes.com/document.asp?doc_id=1332274&page_number=1|
-|2| Dot projector|Projects infrared dots on the face to map depth and other features of the face in 3D|https://www.eetimes.com/document.asp?doc_id=1332274&page_number=1|
-|3| Infrared camera|Picks up information from the dots of the dot projector|https://www.eetimes.com/document.asp?doc_id=1332274&page_number=2|
-|4| Flood Illuminator|Helps identifying the face in low light conditions by altering exposure of the front camera|https://www.eetimes.com/document.asp?doc_id=1332274&page_number=2|
-|5| Front camera|Used to capture picture of the user|https://www.eetimes.com/document.asp?doc_id=1332274&page_number=2|
+|Sl.No.| __Electronic__ components used|Working principle identified|Links|remarks|
+|------|---------------------------------------------------------------------------------|----|-----|--|
+|1|Time of flight sensor|This sensor detects motion and senses presence. Once this sensor picks up motion it kick starts the other sensors|https://www.eetimes.com/document.asp?doc_id=1332274&page_number=1||
+|2| Dot projector|Projects infrared dots on the face to map depth and other features of the face in 3D|https://www.eetimes.com/document.asp?doc_id=1332274&page_number=1|A dot projector projects almost 30000 invisible dots on your face as an array of 173x173 dots.|
+|3| Infrared camera|Picks up information from the dots of the dot projector|https://www.eetimes.com/document.asp?doc_id=1332274&page_number=2|It catches the reflections of the dots and sends the data with with the depth and feature of the face is calculated|
+|4| Flood Illuminator|Helps to illuminate the picture being taken by the camera|https://www.eetimes.com/document.asp?doc_id=1332274&page_number=2|this thing is the reason that you can achieve brilliant blurred background in your photos|
+|5| camera|Used to capture picture|https://www.eetimes.com/document.asp?doc_id=1332274&page_number=2|7 mega pixel f/2.2 1080p HD at 30 fps|
+
+## In depth analysis of application
+
 
 ***
 ## Hand gesture controlled robot for military purpose
