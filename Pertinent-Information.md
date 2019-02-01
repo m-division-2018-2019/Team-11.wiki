@@ -59,13 +59,7 @@ Fig [5] - **Receiver Block Diagram**
 |1.| Accelerometer|At any point in space according to equivalence principle there exist a local inertial frame and an accelerometer measures the acceleration relative to that frame|https://en.wikipedia.org/wiki/Accelerometer|
 |2.|Gyroscope| It is a spinning wheel or disc in which the axis of rotation is free to assume any orientation by itself. When rotating, the orientation of this axis is unaffected by tilting or rotation of the mounting, according to the conservation of angular momentum. | https://en.wikipedia.org/wiki/Gyroscope|
 ***
-### Some images of _Gesture controlled bot_
 
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSs7vbabedd_a1OmfX4DBMW0qVkxgQ40zHY0JpVHr8_8bMDQtlJdA)
-Fig  [6]
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUYJzgFtykLW-unXB78nwjGnrCsdw7WMKzEgE0v3qzD3wBtgma)
-Fig  [7]
-***
 ## Gesture controlled smart home
 ![](https://user-images.githubusercontent.com/47135294/52074202-5d84ce80-25af-11e9-82ea-ffb558304c48.jpg)
 
