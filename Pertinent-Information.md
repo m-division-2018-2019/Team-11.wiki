@@ -7,10 +7,8 @@ Gesture based robots can use different technologies viz. _Accelerometer based se
  The **applications of gesture controlled bot** are:                     
 *  FaceID                                                         
 *  Hand gesture controlled robot for military purpose
-*  Gesture controlled car
+*  Gesture controlled toy
 *  Gesture based home automation system
-*  Arduino game controller 
-*  Gesture controlled toy [2] 
 
 ***
 ## FaceID
