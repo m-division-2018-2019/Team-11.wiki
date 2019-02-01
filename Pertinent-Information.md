@@ -5,13 +5,13 @@ Gesture based robots can use different technologies viz. _Accelerometer based se
 ***
 
  The **applications of gesture controlled bot** are:                     
-*  FaceID                                                         
+*  Gesture controlled face recognition                                                   
 *  Hand gesture controlled robot for military purpose
 *  Gesture controlled toy
 *  Gesture based home automation system
 
 ***
-## FaceID
+## Gesture Controlled Face Recognition
 ![](https://support.apple.com/library/content/dam/edam/applecare/images/en_US/iOS/ios12-iphone-x-face-id-hero.jpg)
 
 Fig [3]
