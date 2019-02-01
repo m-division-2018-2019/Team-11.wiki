@@ -76,7 +76,7 @@ Fig  [8]
 
 [2] https://create.arduino.cc/projecthub/projects/tags/gesture
 
-[3]
+[3] https://support.apple.com/en-jo/HT208109
 
  
 [4] https://www.electronicshub.org/hand-gesture-controlled-robot/
