@@ -23,8 +23,21 @@ Fig [3]
 |3| Infrared camera|Picks up information from the dots of the dot projector|https://www.eetimes.com/document.asp?doc_id=1332274&page_number=2|It catches the reflections of the dots and sends the data with with the depth and feature of the face is calculated|
 |4| Flood Illuminator|Helps to illuminate the picture being taken by the camera|https://www.eetimes.com/document.asp?doc_id=1332274&page_number=2|this thing is the reason that you can achieve brilliant blurred background in your photos|
 |5| camera|Used to capture picture|https://www.eetimes.com/document.asp?doc_id=1332274&page_number=2|7 mega pixel f/2.2 1080p HD at 30 fps|
+|6|processor|there are different processors for different companies. apple uses the A12 bionic processor's neural network that translates all the data recieved by the sensors into complex algorithms.|https://www.macworld.com/article/3225406/iphone-ipad/face-id-iphone-x-faq.html|think of it this way. the processor makes your face the key and then creates a really complex math problem around that key|
 
 ## In depth analysis of application
+The entire setup that is the collection of all of these sensors is called the "True Depth Camera system". From a security point of view it is much safer than fingerprint powered TouchID. it has an estimated failure rate of 1 in 1000000 attempts, whereas TouchID has a failure rate of 1 in 50000.All the face recognition data is stored locally on the device itself. when the device is locked all the data is wrapped up and the key is sent to the face recognition subsystem.When the faceID recognizes your face it gives the key to the device and your device is unlocked. Apart from the obvious safety applications gesture based face recognition can be used for some fun activities as well like
+## 1. Animoji
+
+![](https://images.idgesg.net/images/article/2017/09/animoji-iphone-x-100735945-large.jpg) 
+
+fig[4]
+
+## 2. Augmented Reality
+
+![](https://i2.wp.com/anith.com/wp-content/uploads/2017/09/pokemon-go-developer-says-iphone-x-barely-scratches-the-surface-for-ar.png?fit=1200%2C630&ssl=1)
+
+fig[5]
 
 
 ***
@@ -41,12 +54,12 @@ Fig [3]
 
 ![](https://www.electronicshub.org/wp-content/uploads/2015/12/Hand-Gesture-Controlled-Robot-Image-4.jpg)
 
- Fig [4] - **Transmitter Block Diagram** 
+ Fig [6] - **Transmitter Block Diagram** 
 
 
 ![](https://www.electronicshub.org/wp-content/uploads/2015/12/Hand-Gesture-Controlled-Robot-Image-5.jpg) 
 
-Fig [5] - **Receiver Block Diagram**
+Fig [7] - **Receiver Block Diagram**
 
 ***
 
@@ -91,6 +104,6 @@ Fig  [8]
 [6] https://www.google.com/search?q=images+of+gesture+controlled+robot&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjvk9HM_pXgAhWIPY8KHZpYAgMQ_AUIDigB&biw=1396&bih=686#imgrc=gxj1yLDlk59UqM:
 
 
-[7]https://www.google.com/searchq=images+of+gesture+controlled+robot&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjvk9HM_pXgAhWIPY8KHZpYAgMQ_AUIDigB&biw=1396&bih=686#imgrc=KyfzzgTnjW9QYM:
+[7]
 
 ***
