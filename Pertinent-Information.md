@@ -42,6 +42,23 @@ fig[5]
 
 
 ***
+
+## Gesture controlled automatic door opening system
+
+Probably the one of the most boring things in the world is to open doors. Especially if you are in a supermarket and you have bought 64 water melons(i don't know why) and are holding them in your hands(somehow); how do you open the door. Or you are rushing to the hospital and you are on a wheelchair, it's difficult. Automatically opening doors detect motion in front of them and open thus allowing the person to enter. These systems can employ various sensors like PIR Sensors or ultrasonic sensors or even pressure sensors. We have taken one such Arduino and PIR sensor based project.
+
+![](https://www.gu-automatic.de/wAssets/img/produkte/schiebetueren/weblication/wThumbnails/hmfft_00-c25ddd30bc38fc9g79de649edb12baa4@min640.jpg)
+
+### Hardware used: 
+
+|sl no.|Electrical components|Mechanical components|Image|Working|Links|Remarks|
+|-|-|-|-|-|-|-|
+|1.|Arduino UNO|-|![](https://www.robotistan.com/arduino-uno-r3-clone-with-usb-cable-usb-chip-ch340-21282-27-B.jpg)|This is a microcontroller that recieves the data from the PIR sensor and sends output signals accordingly to the motor driver|https://www.elprocus.com/automatic-door-opening-system-project-circuit/|The arduino can recieve sgnals in **Analog** or **Digital**. Analog means that it can take multiple values whereas digital has only two values **High** and **low**|
+|2.|PIR Sensor|-|![](https://www.electronicshub.org/wp-content/uploads/2018/01/Arduino-PIR-Sensor-Tutorial-PIR-Sensor-1.jpg)|There are two slots filled with IR sensitive material inside the PIR sensor. When there is no movement in front of the sensor both the slots recieve the same amount of radiations so the differential output is zero. When there is movement one of the slots receives more radiations than the other and thus the differential output is positive or negative as a result of which the door either opens or closes | https://www.electronicshub.org/automatic-door-opener-using-arduino/|PIR stands for Passive InfraRed which means that this sensor does not actually emit infrared radiations it just senses the radiations coming from other objects. Any object that is above -273 degrees Celsius(absolute zero) emits infrared rays. The PIR sensor can have a range of 7 metres and a viewing angle of 110 degrees. |
+
+
+***
+
 ## Hand gesture controlled robot for military purpose
 
 |Sl.No.|Electronic components used| Mechanical components used | Working principle | Links |
