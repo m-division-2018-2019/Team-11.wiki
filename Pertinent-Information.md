@@ -1,11 +1,12 @@
   #  Gesture controlled bot
  ## Introduction
  A _gesture controlled robot_ is a kind of robot which functions depending upon the signals given through hand gestures.Here one only needs to move  hand to _control_ robot._Interacting_ with the devices in 3Dspace is a special,almost a surreal kind of feeling and applications for gesture based input are limitless.    
-Gesture based robots can use different technologies viz. _Accelerometer based sensing_ (wired and wireless) or _image_ _processing._[1]
+Gesture based robots can use different technologies viz. _Accelerometer based sensing_ (wired and wireless) or _PIR Sensor/ ultrasonic sensor based_  or _image_ _processing._[1]
 ***
 
  The **applications of gesture controlled bot** are:                     
-*  Gesture controlled face recognition                                                   
+*  Gesture controlled face recognition  
+*  Gesture controlled automatic door opening system                                               
 *  Hand gesture controlled robot for military purpose
 *  Gesture controlled toy
 *  Gesture based home automation system
