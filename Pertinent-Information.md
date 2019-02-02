@@ -26,8 +26,8 @@ Fig 1.1 Gesture Controlled Face Recognition [2]
 |5| camera|Used to capture picture|https://www.eetimes.com/document.asp?doc_id=1332274&page_number=2 [7]|7 mega pixel f/2.2 1080p HD at 30 fps|
 |6|processor|there are different processors for different companies. apple uses the A12 bionic processor's neural network that translates all the data recieved by the sensors into complex algorithms.|https://www.macworld.com/article/3225406/iphone-ipad/face-id-iphone-x-faq.html [8]|think of it this way. the processor makes your face the key and then creates a really complex math problem around that key|
 
-## In depth analysis of application
-The entire setup that is the collection of all of these sensors is called the "True Depth Camera system". From a security point of view it is much safer than fingerprint powered TouchID. it has an estimated failure rate of 1 in 1000000 attempts, whereas TouchID has a failure rate of 1 in 50000.All the face recognition data is stored locally on the device itself. when the device is locked all the data is wrapped up and the key is sent to the face recognition subsystem.When the faceID recognizes your face it gives the key to the device and your device is unlocked.The cost of an iPhone X where all of these components are used is 89999 rupees. the cost of the individual parts is not exactly know but the cost of the total module can be estimated at about 30000 rupees.
+
+The entire setup that is the collection of all of these sensors is called the "True Depth Camera system". From a security point of view it is much safer than fingerprint powered TouchID. it has an estimated failure rate of 1 in 1000000 attempts, whereas TouchID has a failure rate of 1 in 50000.All the face recognition data is stored locally on the device itself. when the device is locked all the data is wrapped up and the key is sent to the face recognition subsystem.When the faceID recognizes your face it gives the key to the device and your device is unlocked.
 
 ![](https://d3nevzfk7ii3be.cloudfront.net/igi/ExZnVQMHjuCGbHth.medium)
 
