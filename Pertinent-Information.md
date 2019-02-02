@@ -5,57 +5,73 @@ Gesture based robots can use different technologies viz. _Accelerometer based se
 ***
 
  The **applications of gesture controlled bot** are:                     
-*  Gesture controlled face recognition  
-*  Gesture controlled automatic door opening system                                               
-*  Hand gesture controlled robot for military purpose
-*  Gesture controlled toy
-*  Gesture based home automation system
+1. Gesture controlled face recognition  
+2. Gesture controlled automatic door opening system                                               
+3. Hand gesture controlled robot for military purpose
+4. Gesture controlled toy
+5. Gesture based home automation system
 
 ***
-## Gesture Controlled Face Recognition
+## 1. Gesture Controlled Face Recognition
 ![](https://support.apple.com/library/content/dam/edam/applecare/images/en_US/iOS/ios12-iphone-x-face-id-hero.jpg)
 
-Fig [3]
+Fig 1.1 Gesture Controlled Face Recognition [2]
 
-|Sl.No.| __Electronic__ components used|Working principle identified|Links|remarks|
-|------|---------------------------------------------------------------------------------|----|-----|--|
-|1|Time of flight sensor|This sensor detects motion and senses presence. Once this sensor picks up motion it kick starts the other sensors|https://www.eetimes.com/document.asp?doc_id=1332274&page_number=1||
-|2| Dot projector|Projects infrared dots on the face to map depth and other features of the face in 3D|https://www.eetimes.com/document.asp?doc_id=1332274&page_number=1|A dot projector projects almost 30000 invisible dots on your face as an array of 173x173 dots.|
-|3| Infrared camera|Picks up information from the dots of the dot projector|https://www.eetimes.com/document.asp?doc_id=1332274&page_number=2|It catches the reflections of the dots and sends the data with with the depth and feature of the face is calculated|
-|4| Flood Illuminator|Helps to illuminate the picture being taken by the camera|https://www.eetimes.com/document.asp?doc_id=1332274&page_number=2|this thing is the reason that you can achieve brilliant blurred background in your photos|
-|5| camera|Used to capture picture|https://www.eetimes.com/document.asp?doc_id=1332274&page_number=2|7 mega pixel f/2.2 1080p HD at 30 fps|
-|6|processor|there are different processors for different companies. apple uses the A12 bionic processor's neural network that translates all the data recieved by the sensors into complex algorithms.|https://www.macworld.com/article/3225406/iphone-ipad/face-id-iphone-x-faq.html|think of it this way. the processor makes your face the key and then creates a really complex math problem around that key|
+|Sl.No.| __Electronic__ components used|Working principle identified|remarks|
+|------|---------------------------------------------------------------------------------|----|------|
+|1|Time of flight sensor|This sensor detects motion and senses presence. Once this sensor picks up motion it kick starts the other sensors [3]||
+|2| Dot projector|Projects infrared dots on the face to map depth and other features of the face in 3D [4]|A dot projector projects almost 30000 invisible dots on your face as an array of 173x173 dots.|
+|3| Infrared camera|Picks up information from the dots of the dot projector [5]|It catches the reflections of the dots and sends the data with with the depth and feature of the face is calculated|
+|4| Flood Illuminator|Helps to illuminate the picture being taken by the camera [6]|this thing is the reason that you can achieve brilliant blurred background in your photos|
+|5| camera|Used to capture picture [7]|7 mega pixel f/2.2 1080p HD at 30 fps|
+|6|processor|there are different processors for different companies. apple uses the A12 bionic processor's neural network that translates all the data recieved by the sensors into complex algorithms. [8]|think of it this way. the processor makes your face the key and then creates a really complex math problem around that key|
 
 ## In depth analysis of application
-The entire setup that is the collection of all of these sensors is called the "True Depth Camera system". From a security point of view it is much safer than fingerprint powered TouchID. it has an estimated failure rate of 1 in 1000000 attempts, whereas TouchID has a failure rate of 1 in 50000.All the face recognition data is stored locally on the device itself. when the device is locked all the data is wrapped up and the key is sent to the face recognition subsystem.When the faceID recognizes your face it gives the key to the device and your device is unlocked.The cost of an iPhone X where all of these components are used is 89999 rupees. the cost of the individual parts is not exactly know but can be estimated at about 30000 rupees. Apart from the obvious safety applications gesture based face recognition can be used for some fun activities as well like
-## 1. Animoji
+The entire setup that is the collection of all of these sensors is called the "True Depth Camera system". From a security point of view it is much safer than fingerprint powered TouchID. it has an estimated failure rate of 1 in 1000000 attempts, whereas TouchID has a failure rate of 1 in 50000.All the face recognition data is stored locally on the device itself. when the device is locked all the data is wrapped up and the key is sent to the face recognition subsystem.When the faceID recognizes your face it gives the key to the device and your device is unlocked.The cost of an iPhone X where all of these components are used is 89999 rupees. the cost of the individual parts is not exactly know but the cost of the total module can be estimated at about 30000 rupees.
+
+![](https://d3nevzfk7ii3be.cloudfront.net/igi/ExZnVQMHjuCGbHth.medium)
+
+Fig 1.2 Gesture Controlled Face Recognition [9]
+
+Apart from the obvious safety applications gesture based face recognition can be used for some fun activities as well like
+##  Animoji
 
 ![](https://images.idgesg.net/images/article/2017/09/animoji-iphone-x-100735945-large.jpg) 
 
-fig[4]
+fig 1.3 Gesture Controlled Face Recognition [10]
 
-## 2. Augmented Reality
+##  Augmented Reality
 
 ![](https://i2.wp.com/anith.com/wp-content/uploads/2017/09/pokemon-go-developer-says-iphone-x-barely-scratches-the-surface-for-ar.png?fit=1200%2C630&ssl=1)
 
-fig[5]
+fig 1.4 Gesture Controlled Face Recognition [11]
 
 
 ***
 
-## Gesture controlled automatic door opening system
+***
+
+## 2. Gesture controlled automatic door opening system
 
 Probably the one of the most boring things in the world is to open doors. Especially if you are in a supermarket and you have bought 64 water melons(i don't know why) and are holding them in your hands(somehow); how do you open the door. Or you are rushing to the hospital and you are on a wheelchair, it's difficult. Automatically opening doors detect motion in front of them and open thus allowing the person to enter. These systems can employ various sensors like PIR Sensors or ultrasonic sensors or even pressure sensors. We have taken one such Arduino and PIR sensor based project.
 
 ![](https://www.gu-automatic.de/wAssets/img/produkte/schiebetueren/weblication/wThumbnails/hmfft_00-c25ddd30bc38fc9g79de649edb12baa4@min640.jpg)
 
+Fig 2.1 Gesture controlled automatic door opening system [12]
+
 ### Hardware used: 
 
 |sl no.|Electrical components|Mechanical components|Image|Working|Links|Remarks|
 |-|-|-|-|-|-|-|
-|1.|Arduino UNO|-|![](https://www.robotistan.com/arduino-uno-r3-clone-with-usb-cable-usb-chip-ch340-21282-27-B.jpg)|This is a microcontroller that recieves the data from the PIR sensor and sends output signals accordingly to the motor driver|https://www.elprocus.com/automatic-door-opening-system-project-circuit/|The arduino can recieve sgnals in **Analog** or **Digital**. Analog means that it can take multiple values whereas digital has only two values **High** and **low**|
-|2.|PIR Sensor|-|![](https://www.electronicshub.org/wp-content/uploads/2018/01/Arduino-PIR-Sensor-Tutorial-PIR-Sensor-1.jpg)|There are two slots filled with IR sensitive material inside the PIR sensor. When there is no movement in front of the sensor both the slots recieve the same amount of radiations so the differential output is zero. When there is movement one of the slots receives more radiations than the other and thus the differential output is positive or negative as a result of which the door either opens or closes | https://www.electronicshub.org/automatic-door-opener-using-arduino/|PIR stands for Passive InfraRed which means that this sensor does not actually emit infrared radiations it just senses the radiations coming from other objects. Any object that is above -273 degrees Celsius(absolute zero) emits infrared rays. The PIR sensor can have a range of 7 metres and a viewing angle of 110 degrees. |
+|1.|Arduino UNO|-|![](https://www.robotistan.com/arduino-uno-r3-clone-with-usb-cable-usb-chip-ch340-21282-27-B.jpg) Fig 2.2 [13]|This is a microcontroller that recieves the data from the PIR sensor and sends output signals accordingly to the motor driver [14]||The arduino can recieve sgnals in **Analog** or **Digital**. Analog means that it can take multiple values whereas digital has only two values **High** and **low**|
+|2.|PIR Sensor|-|![](https://www.electronicshub.org/wp-content/uploads/2018/01/Arduino-PIR-Sensor-Tutorial-PIR-Sensor-1.jpg) Fig 2.3 [15]|There are two slots filled with IR sensitive material inside the PIR sensor. When there is no movement in front of the sensor both the slots recieve the same amount of radiations so the differential output is zero. When there is movement one of the slots receives more radiations than the other and thus the differential output is positive or negative as a result of which the door either opens or closes [16]| |PIR stands for Passive InfraRed which means that this sensor does not actually emit infrared radiations it just senses the radiations coming from other objects. Any object that is above -273 degrees Celsius(absolute zero) emits infrared rays. The PIR sensor can have a range of 7 metres and a viewing angle of 110 degrees. |
+|3.|-|L298N Motor Driver Module|![](https://www.electronicshub.org/wp-content/uploads/2018/01/Arduino-DC-Motor-Control-using-L298N-Motor-Driver-Module.jpg) Fig 2.4 [17]|When the signal in the D out pin of the PIR sensor gives **HIGH** output the arduino sends the signal to the motor to open the door. the motor derives lot more power than is needed by the arduino board this can damage the board. So to save it from the same a motor shield is used which is also called a motor driver. [18]||the arduino board works on a 5 V input whereas regular DC motors requires 6,12 or 24 volts.(depending on R.P.M)|
 
+### Final Word
+
+When the PIR Sensor detects any motion, its D out Pin will become HIGH. This pin is connected to the Arduino which will detect this HIGH Signal and understands that a person is approaching the door. Arduino then activates the L298N Motor Driver module to open the door. After some time the Arduino will once again activate the Motor Drive to close the door. The delay in the door closing can be programmed. And if a person is between the gates then the doors detect that and reopen.The estimated cost of building this prototype is around 2000 rupees.
+
+***
 
 ***
 
@@ -94,6 +110,8 @@ Fig [7] - **Receiver Block Diagram**
 |2.|Gyroscope| It is a spinning wheel or disc in which the axis of rotation is free to assume any orientation by itself. When rotating, the orientation of this axis is unaffected by tilting or rotation of the mounting, according to the conservation of angular momentum. | https://en.wikipedia.org/wiki/Gyroscope|
 ***
 
+***
+
 ## Gesture controlled smart home
 ![](https://user-images.githubusercontent.com/47135294/52074202-5d84ce80-25af-11e9-82ea-ffb558304c48.jpg)
 
@@ -104,9 +122,86 @@ Fig  [8]
  |1|Myo gesture control armband|-|It measures electrical activity from your muscles to detect five gestures made by your hands and it transmits the information over a Bluetooth smart connection to communicate with compatible devices|https://www.hackster.io/joaquim_silveira/gestured-controlled-smart-home-871ddf|
  |2|Arduino MKR1000|-|A piece of software or IDE that runs on your computer,used to write and upload computer code to the physical board|  https://www.hackster.io/joaquim_silveira/gestured-controlled-smart-home-871ddf|
  |3|-|DC motor|Whenever an current carrying conductor is placed in a conductor,it experiences a mechanical force|    https://www.hackster.io/joaquim_silveira/gestured-controlled-smart-home-871ddf|
-# References
+
+
+***
+
+***
+
+## References
 
 [1] https://www.roboversity.com/resources/What-is-gesture-based-robots
+
+[2] https://support.apple.com/library/content/dam/edam/applecare/images/en_US/iOS/ios12-iphone-x-face-id-hero.jpg
+
+[3] https://www.eetimes.com/document.asp?doc_id=1332274&page_number=1
+
+[4] https://www.eetimes.com/document.asp?doc_id=1332274&page_number=1
+
+[5] https://www.eetimes.com/document.asp?doc_id=1332274&page_number=2
+
+[6] https://www.eetimes.com/document.asp?doc_id=1332274&page_number=2
+
+[7] https://www.eetimes.com/document.asp?doc_id=1332274&page_number=2
+
+[8] https://www.macworld.com/article/3225406/iphone-ipad/face-id-iphone-x-faq.html
+
+[9] https://d3nevzfk7ii3be.cloudfront.net/igi/ExZnVQMHjuCGbHth.medium
+
+[10] https://images.idgesg.net/images/article/2017/09/animoji-iphone-x-100735945-large.jpg
+
+[11] https://i2.wp.com/anith.com/wp-content/uploads/2017/09/pokemon-go-developer-says-iphone-x-barely-scratches-the-surface-for-ar.png?fit=1200%2C630&ssl=1
+
+[12] https://www.gu-automatic.de/wAssets/img/produkte/schiebetueren/weblication/wThumbnails/hmfft_00-c25ddd30bc38fc9g79de649edb12baa4@min640.jpg
+
+[13] https://www.robotistan.com/arduino-uno-r3-clone-with-usb-cable-usb-chip-ch340-21282-27-B.jpg
+
+[14] https://www.elprocus.com/automatic-door-opening-system-project-circuit/
+
+[15] https://www.electronicshub.org/wp-content/uploads/2018/01/Arduino-PIR-Sensor-Tutorial-PIR-Sensor-1.jpg
+
+[16] https://www.electronicshub.org/automatic-door-opener-using-arduino/
+
+[17] https://www.electronicshub.org/wp-content/uploads/2018/01/Arduino-DC-Motor-Control-using-L298N-Motor-Driver-Module.jpg
+
+[18] https://www.electronicshub.org/automatic-door-opener-using-arduino/
+
+[19]
+
+[20]
+
+[21]
+
+[22]
+
+[23]
+
+*  https://www.eetimes.com/document.asp?doc_id=1332274&page_number=1 
+* https://www.eetimes.com/document.asp?doc_id=1332274&page_number=2
+* https://www.macworld.com/article/3225406/iphone-ipad/face-id-iphone-x-faq.html
+* https://github.com/m-division-2018-2019/Team-11/blob/master/FaceID_Security_Guide.pdf
+
+***
+
+[2] **Gesture Controlled Automatic Door Opening System**
+
+      1.) https://www.elprocus.com/automatic-door-opening-system-project-circuit/
+      2.) https://www.electronicshub.org/automatic-door-opener-using-arduino/
+      3.) https://www.electronicshub.org/automatic-door-opener-using-arduino/
+ 
+***
+
+[3] ### Hand Gesture Controlled Robot For Military Purpose
+
+
+
+
+[4]
+
+
+
+
+https://www.roboversity.com/resources/What-is-gesture-based-robots
 
 [2] https://create.arduino.cc/projecthub/projects/tags/gesture
 
