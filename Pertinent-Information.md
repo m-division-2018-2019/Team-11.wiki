@@ -10,8 +10,11 @@ Gesture based robots can use different technologies viz. _Accelerometer based se
 1. Gesture controlled face recognition  
 2. Gesture controlled automatic door opening system                                               
 3. Hand gesture controlled robot for military purpose
-4. Gesture controlled toy
-5. Gesture based home automation system
+4. Gesture controlled mouse
+5. Gesture based smart home
+6. Gesture based drone
+7. Gesture based car
+8. 
 
 ***
 ## 1. Gesture Controlled Face Recognition
@@ -72,7 +75,7 @@ Fig 2.1 Gesture controlled automatic door opening system [12]
 When the PIR Sensor detects any motion, its D out Pin will become HIGH. This pin is connected to the Arduino which will detect this HIGH Signal and understands that a person is approaching the door. Arduino then activates the L298N Motor Driver module to open the door. After some time the Arduino will once again activate the Motor Drive to close the door. The delay in the door closing can be programmed. And if a person is between the gates then the doors detect that and reopen.The estimated cost of building this prototype is around 2000 rupees.
 
 ***
-## Hand gesture controlled robot for military purpose
+##  3. Hand gesture controlled robot for military purpose
 
 |Sl.No.|Electronic components used| Mechanical components used | Working principle | Links |
 |------|----------|------|-------------------|-------|
@@ -85,27 +88,31 @@ When the PIR Sensor detects any motion, its D out Pin will become HIGH. This pin
 
 ![](https://www.electronicshub.org/wp-content/uploads/2015/12/Hand-Gesture-Controlled-Robot-Image-4.jpg)
 
- Fig [6] - **Transmitter Block Diagram** 
+ Fig [3.1] - **Transmitter Block Diagram** 
 
 
 ![](https://www.electronicshub.org/wp-content/uploads/2015/12/Hand-Gesture-Controlled-Robot-Image-5.jpg) 
 
-Fig [7] - **Receiver Block Diagram**
+Fig [3.2] - **Receiver Block Diagram**
 
 ***
-## Gesture controlled mouse
+## 4. Gesture controlled mouse
 
-|Sl.No|  _Electronic_ components used| _Mechanical_ Components used | Image |Working principle identified|Links|
-|-----|---------------------------------------|----------------------------|-----|
-|1.|  Arduino Uno| - | | An open-source electronics platform based on easy-to-use hardware and software.| https://www.arduino.cc/en/guide/introduction     | 
-|2.| LED| - | | When a suitable voltage is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons. | https://www.toppr.com/bytes/principles-of-led/ |
-|3.|Integrated circuit|- | | Decoder IC is associated with receiver.It converts serial data recieved by the link into parallel data.Address pins of encoder must be matched with address pins of decoder. Both the address pins must be ground | https://www.electronicshub.org/hand-gesture-controlled-robot/ed. |                                
-|4.| Resistor| - | | Ohm's Law:the current through a conductor between two points is directly proportional to the voltage across the two points.|https://en.wikipedia.org/wiki/Ohm%27s_law |
-|5.| - | Accelerometer  |  ![](https://www.elprocus.com/wp-content/uploads/2015/10/Accelerometer.jpg)   |At any point in space according to equivalence principle there exist a local inertial frame and an accelerometer measures the acceleration relative to that frame|https://en.wikipedia.org/wiki/Accelerometer|
-|6.| - | Gyroscope | |It is a spinning wheel or disc in which the axis of rotation is free to assume any orientation by itself. When rotating, the orientation of this axis is unaffected by tilting or rotation of the mounting, according to the conservation of angular momentum. | https://en.wikipedia.org/wiki/Gyroscope |
+![](http://www.circuitstoday.com/wp-content/uploads/2017/11/Air-Mouse-Circuit-Using-Arduino-Accelerometer.jpg)
+
+Fig 4.1 Prototype of gesture controlled mouse
+
+|Sl.No|  _Electronic_ components used| _Mechanical_ Components used | Image | Specification | Working principle identified|Links|
+|-----|---------------------------------------|----------------------------|-|----|---|---|
+|1.|  Arduino | - | ![](http://www.circuitstoday.com/wp-content/uploads/2018/02/Arduino-Nano-Pinout-1024x544.jpg)
+Fig [4.2] | Nano and Leonardo| Arduino Nano recieves data from accelerometer and Arduino Leonardo transmits the data | http://www.circuitstoday.com/gesture-controlled-mouse-air-mouse-using-arduino-accelerometer    | 
+|2.|RF Module|- | | ASK433 | Accelerometer sends the data through RF Communication and sends it to Arduino Nano. | https://www.electronicshub.org/hand-gesture-controlled-robot/ed. |                                
+|3.| Resistor| - | | |Ohm's Law:the current through a conductor between two points is directly proportional to the voltage across the two points.|https://en.wikipedia.org/wiki/Ohm%27s_law |
+|4.| - | Accelerometer  |  ![](https://www.elprocus.com/wp-content/uploads/2015/10/Accelerometer.jpg)
+Fig [4.3]   | MPU6050 |At any point in space according to equivalence principle there exist a local inertial frame and an accelerometer measures the acceleration relative to that frame|https://en.wikipedia.org/wiki/Accelerometer|
 ***
 
-## Gesture controlled smart home
+## 5. Gesture controlled smart home
 
 ![](https://user-images.githubusercontent.com/47135294/52074202-5d84ce80-25af-11e9-82ea-ffb558304c48.jpg)
 
@@ -119,7 +126,7 @@ Fig  [8]
 
 
 ***
-# 6.Gesture controlled drones.
+# 6. Gesture controlled drones.
 
 # Introduction
 
@@ -145,7 +152,7 @@ An  drone is an unmanned aerial vehicle applied to farming in order to help incr
 
 Agricultural drones let farmers see their fields from the sky. This bird's-eye view can reveal many issues such as irrigation problems, soil variation, and pest and fungal infestations. Multispectral images show a near-infrared view as well as a visual spectrum view. The combination shows the farmer the differences between healthy and unhealthy plants, a difference not always clearly visible to the naked eye. Thus, these views can assist in assessing crop growth and production[6.4]they are extensively used in military systems and construction etc.
 
-# 7.Gesture  controlled car
+# 7. Gesture  controlled car
 
 In this application the car motion is regulated through gestures.
  
@@ -165,7 +172,7 @@ In this application the car motion is regulated through gestures.
 
 [1] https://www.roboversity.com/resources/What-is-gesture-based-robots
 
-[2] https://support.apple.com/library/content/dam/edam/applecare/images/en_US/iOS/ios12-iphone-x-face-id-hero.jpg
+[1.1] https://support.apple.com/library/content/dam/edam/applecare/images/en_US/iOS/ios12-iphone-x-face-id-hero.jpg
 
 [3] https://www.eetimes.com/document.asp?doc_id=1332274&page_number=1
 
@@ -243,13 +250,18 @@ https://www.roboversity.com/resources/What-is-gesture-based-robots
 [3] https://support.apple.com/en-jo/HT208109
 
  
-[4] https://www.electronicshub.org/hand-gesture-controlled-robot/
+[3.1] https://www.electronicshub.org/hand-gesture-controlled-robot/
 
+[3.2] https://www.electronicshub.org/hand-gesture-controlled-robot/ 
 
-[5] https://www.electronicshub.org/hand-gesture-controlled-robot/ 
+[4.1] http://www.circuitstoday.com/wp-content/uploads/2017/11/Air-Mouse-Circuit-Using-Arduino-Accelerometer.jpg
 
+[4.2] http://www.circuitstoday.com/wp-content/uploads/2018/02/Arduino-Nano-Pinout-1024x544.jpg
 
-[6] https://www.google.com/search?q=images+of+gesture+controlled+robot&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjvk9HM_pXgAhWIPY8KHZpYAgMQ_AUIDigB&biw=1396&bih=686#imgrc=gxj1yLDlk59UqM:
+[4.3] https://www.elprocus.com/wp-content/uploads/2015/10/Accelerometer.jpg
+
+ 
+[] https://www.google.com/search?q=images+of+gesture+controlled+robot&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjvk9HM_pXgAhWIPY8KHZpYAgMQ_AUIDigB&biw=1396&bih=686#imgrc=gxj1yLDlk59UqM:
 
 
 [7]
