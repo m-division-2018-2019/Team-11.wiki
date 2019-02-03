@@ -154,9 +154,13 @@ An  drone is an unmanned aerial vehicle applied to farming in order to help incr
 
 Agricultural drones let farmers see their fields from the sky. This bird's-eye view can reveal many issues such as irrigation problems, soil variation, and pest and fungal infestations. Multispectral images show a near-infrared view as well as a visual spectrum view. The combination shows the farmer the differences between healthy and unhealthy plants, a difference not always clearly visible to the naked eye. Thus, these views can assist in assessing crop growth and production[6.4]they are extensively used in military systems and construction etc.
 
+# 7.Gesture  controlled car
 
-
-
+In this application the car motion is regulated through gestures.
+ 
+|sl.no|electrical component|mechanical component|working principle|link|
+|-----|--------------------|--------------------|-----------------|----| 
+|1|arduino uno and genuino uno|
 
 
 ## References
