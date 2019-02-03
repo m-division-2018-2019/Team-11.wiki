@@ -1,7 +1,9 @@
-![](https://www.google.com/imgres?imgurl=https%3A%2F%2Fwww.menkind.co.uk%2Fmedia%2Fcatalog%2Fproduct%2Fcache%2F4bfa87906ad51e03f514746895e87cfe%2Fm%2Fo%2Fmotion-drone1b-1000x1000.jpg&imgrefurl=https%3A%2F%2Fwww.menkind.co.uk%2Fmotion-control-drone&docid=m2mzaTmJ51P32M&tbnid=bHlUuQ1IE6wnJM%3A&vet=10ahUKEwiSmdee-p7gAhUPWX0KHR90AUwQMwhAKAAwAA..i&w=550&h=550&bih=577&biw=1366&q=gesture%20controlled%20drone%20uses&ved=0ahUKEwiSmdee-p7gAhUPWX0KHR90AUwQMwhAKAAwAA&iact=mrc&uact=8)  #  Gesture controlled bot
+![](https://www.google.com/imgres?imgurl=https%3A%2F%2Fwww.menkind.co.uk%2Fmedia%2Fcatalog%2Fproduct%2Fcache%2F4bfa87906ad51e03f514746895e87cfe%2Fm%2Fo%2Fmotion-drone1b-1000x1000.jpg&imgrefurl=https%3A%2F%2Fwww.menkind.co.uk%2Fmotion-control-drone&docid=m2mzaTmJ51P32M&tbnid=bHlUuQ1IE6wnJM%3A&vet=10ahUKEwiSmdee-p7gAhUPWX0KHR90AUwQMwhAKAAwAA..i&w=550&h=550&bih=577&biw=1366&q=gesture%20controlled%20drone%20uses&ved=0ahUKEwiSmdee-p7gAhUPWX0KHR90AUwQMwhAKAAwAA&iact=mrc&uact=8) 
+ #  Gesture controlled bot
  ## Introduction
  A _gesture controlled robot_ is a kind of robot which functions depending upon the signals given through hand gestures.Here one only needs to move  hand to _control_ robot._Interacting_ with the devices in 3Dspace is a special,almost a surreal kind of feeling and applications for gesture based input are limitless.    
 Gesture based robots can use different technologies viz. _Accelerometer based sensing_ (wired and wireless) or _PIR Sensor/ ultrasonic sensor based_  or _image_ _processing._[1]
+
 ***
 
  The **applications of gesture controlled bot** are:                     
@@ -49,8 +51,6 @@ fig 1.4 Gesture Controlled Face Recognition [11]
 
 ***
 
-***
-
 ## 2. Gesture controlled automatic door opening system
 
 Probably the one of the most boring things in the world is to open doors. Especially if you are in a supermarket and you have bought 64 water melons(i don't know why) and are holding them in your hands(somehow); how do you open the door. Or you are rushing to the hospital and you are on a wheelchair, it's difficult. Automatically opening doors detect motion in front of them and open thus allowing the person to enter. These systems can employ various sensors like PIR Sensors or ultrasonic sensors or even pressure sensors. We have taken one such Arduino and PIR sensor based project.
@@ -72,9 +72,6 @@ Fig 2.1 Gesture controlled automatic door opening system [12]
 When the PIR Sensor detects any motion, its D out Pin will become HIGH. This pin is connected to the Arduino which will detect this HIGH Signal and understands that a person is approaching the door. Arduino then activates the L298N Motor Driver module to open the door. After some time the Arduino will once again activate the Motor Drive to close the door. The delay in the door closing can be programmed. And if a person is between the gates then the doors detect that and reopen.The estimated cost of building this prototype is around 2000 rupees.
 
 ***
-
-***
-
 ## Hand gesture controlled robot for military purpose
 
 |Sl.No.|Electronic components used| Mechanical components used | Working principle | Links |
@@ -96,23 +93,20 @@ When the PIR Sensor detects any motion, its D out Pin will become HIGH. This pin
 Fig [7] - **Receiver Block Diagram**
 
 ***
+## Gesture controlled mouse
 
-|Sl.No|  _Electronic_ components used|Working principle identified|Links|
+|Sl.No|  _Electronic_ components used| _Mechanical_ Components used | Image |Working principle identified|Links|
 |-----|---------------------------------------|----------------------------|-----|
-|1.|  Arduino Uno|An open-source electronics platform based on easy-to-use hardware and software.|https://www.arduino.cc/en/guide/introduction     | 
-|2.| LED| When a suitable voltage is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons. | https://www.toppr.com/bytes/principles-of-led/ |
-|3.|Integrated circuit| Decoder IC is associated with receiver.It converts serial data recieved by the link into parallel data.Address pins of encoder must be matched with address pins of decoder. Both the address pins must be ground | https://www.electronicshub.org/hand-gesture-controlled-robot/ed. |                                
-|4.| Resistor|Ohm's Law:the current through a conductor between two points is directly proportional to the voltage across the two points.|https://en.wikipedia.org/wiki/Ohm%27s_law |
-***
-|Sl.No| _Mechanical_ components used|Working principle identified|Links|
-|-----|------------------------------|----------------------------|-----|
-|1.| Accelerometer|At any point in space according to equivalence principle there exist a local inertial frame and an accelerometer measures the acceleration relative to that frame|https://en.wikipedia.org/wiki/Accelerometer|
-|2.|Gyroscope| It is a spinning wheel or disc in which the axis of rotation is free to assume any orientation by itself. When rotating, the orientation of this axis is unaffected by tilting or rotation of the mounting, according to the conservation of angular momentum. | https://en.wikipedia.org/wiki/Gyroscope|
-***
-
+|1.|  Arduino Uno| - | | An open-source electronics platform based on easy-to-use hardware and software.| https://www.arduino.cc/en/guide/introduction     | 
+|2.| LED| - | | When a suitable voltage is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons. | https://www.toppr.com/bytes/principles-of-led/ |
+|3.|Integrated circuit|- | | Decoder IC is associated with receiver.It converts serial data recieved by the link into parallel data.Address pins of encoder must be matched with address pins of decoder. Both the address pins must be ground | https://www.electronicshub.org/hand-gesture-controlled-robot/ed. |                                
+|4.| Resistor| - | | Ohm's Law:the current through a conductor between two points is directly proportional to the voltage across the two points.|https://en.wikipedia.org/wiki/Ohm%27s_law |
+|5.| - | Accelerometer  |  ![](https://www.elprocus.com/wp-content/uploads/2015/10/Accelerometer.jpg)   |At any point in space according to equivalence principle there exist a local inertial frame and an accelerometer measures the acceleration relative to that frame|https://en.wikipedia.org/wiki/Accelerometer|
+|6.| - | Gyroscope | |It is a spinning wheel or disc in which the axis of rotation is free to assume any orientation by itself. When rotating, the orientation of this axis is unaffected by tilting or rotation of the mounting, according to the conservation of angular momentum. | https://en.wikipedia.org/wiki/Gyroscope |
 ***
 
 ## Gesture controlled smart home
+
 ![](https://user-images.githubusercontent.com/47135294/52074202-5d84ce80-25af-11e9-82ea-ffb558304c48.jpg)
 
 Fig  [8]
@@ -125,20 +119,17 @@ Fig  [8]
 
 
 ***
-
-***
 # 6.Gesture controlled drones.
+
 # Introduction
-They are UAVs (Unmanned Aerial Vehicles). However, they are more commonly known as drones.
 
-Drones are used in situations where manned flight is considered too risky or difficult. They provide troops with a 24-hour "eye in the sky", seven days a week. Each aircraft can stay aloft for up to 17 hours at a time, loitering over an area and sending back real-time imagery of activities on the ground[6.1].
-
+They are UAVs (Unmanned Aerial Vehicles). However, they are more commonly known as drones.Drones are used in situations where manned flight is considered too risky or difficult. They provide troops with a 24-hour "eye in the sky", seven days a week. Each aircraft can stay aloft for up to 17 hours at a time, loitering over an area and sending back real-time imagery of activities on the ground[6.1].
 
 
 # Working principle:
 An accelerometer will be fixed over on the hand that will detect the movement of the body, then it sends the signal to the microcontroller. That signal will be sent to the drone with the help of telemetry.[6.3]
 
-| sl.no | electronic component | working principle | link | mechanical component | working principle | links |
+| Sl.no | Electronic Component | Working principle | Link | Mechanical component | Working Principle | Links |
 |-----|--------------------|-----------------|----|--------------------|-----------------|-----|
 | 1 |ESC |An ESC can be a separate unit which lumps into the throttle receiver control channel or united into the receiver itself, as is the situation in most toy-grade R/C vehicles. Some R/C producers that connect exclusive hobbyist electronics in their entry-level vehicles, containers or aircraft use involved electronics that combine the two  on a sole circuit board. | https://www.elprocus.com/electronic-speed-control-esc-working-applications/ |propeller| The spinning of the quadcopter propeller blades push air down. All forces come in pairs (Newtons Third Law), which means for every action force there is an equal (in size) and opposite (in direction) reaction force. Therefore, as the rotor pushes down on the air, the air pushes up on the rotor|https://www.dronezon.com/learn-about-drones-quadcopters/how-a-quadcopter-works-with-propellers-and-motors-direction-design-explained|
 |2|acclerometer|Some accelerometers use the piezoelectric effect - they contain microscopic crystal structures that get stressed by accelerative forces, which causes a voltage to be generated. Another way to do it is by sensing changes in capacitance. If you have two microstructures next to each other, they have a certain capacitance between them. If an accelerative force moves one of the structures, then the capacitance will change. Add some circuitry to convert from capacitance to voltage, and you will get an accelerometer. There are even more methods, including use of the piezoresistive effect, hot air bubbles, and light. Analog style accelerometers output a continuous voltage that is proportional to acceleration. E.g. 2.5V for 0g, 2.6V for 0.5g, 2.7V for 1g. Digital accelerometers usually use pulse width modulation (PWM) for their output. This means there will be a square wave of a certain frequency, and the amount of time the voltage is high will be proportional to the amount of acceleration.|https://www.dimensionengineering.com/info/accelerometers |servo motors|Servo motor works on PWM (Pulse width modulation) principle, means its angle of rotation is controlled by the duration of applied pulse to its Control PIN. Basically servo motor is made up of DC motor which is controlled by a variable resistor (potentiometer) and some gears. High speed force of DC motor is converted into torque by Gears. We know that WORK= FORCE X DISTANCE, in DC motor Force is less and distance (speed) is high and in Servo, force is High and distance is less. Potentiometer is connected to the output shaft of the Servo, to calculate the angle and stop the DC motor on required angle.|https://circuitdigest.com/article/servo-motor-basics|
@@ -161,7 +152,7 @@ In this application the car motion is regulated through gestures.
 |sl.no|electronic component|mechanical component|working principle|link|
 |-----|--------------------|--------------------|-----------------|----| 
 |1|arduino uno and genuino uno|-|This is a microcontroller that recieves the data from the PIR sensor and sends output signals accordingly to the motor driver|https://www.elprocus.com/automatic-door-opening-system-project-circuit/ |
-|2|-|GY-521 MPU-6050 3 Axis Gyroscope+_Acclerometer module |There are many different ways to make an accelerometer! Some accelerometers use the piezoelectric effect - they contain microscopic crystal structures that get stressed by accelerative forces, which causes a voltage to be generated. Another way to do it is by sensing changes in capacitance. If you have two microstructures next to each other, they have a certain capacitance between them. If an accelerative force moves one of the structures, then the capacitance will change. Add some circuitry to convert from capacitance to voltage, and you will get an accelerometer. There are even more methods, including use of the piezoresistive effect, hot air bubbles, and light. When the gyroscope is applied with external torques or rotations about the given axis, the orientation can be measured by a precession phenomenon. When an object rotating about an axis is applied with external torque along a direction perpendicular to the rotational axis, the precession occurs.|https://www.google.com/search?q=gyroscope+working+principle&oq=gyrosc&aqs=chrome.1.69i59l2j69i57j69i61j0l2.9964j0j4&sourceid=chrome&ie=UTF-8|
+|2|-|GY-521 MPU-6050 3 Axis Gyroscope+_Acclerometer module |There are many different ways to make an accelerometer! Some accelerometers use the piezoelectric effect - they contain microscopic crystal structures that get stressed by accelerative forces, which causes a voltage to be generated. Another way to do it is by sensing changes in capacitance. If you have two microstructures next to each other, they have a certain capacitance between them. If an accelerative force moves one of the structures, then the capacitance will change. Add some circuitry to convert from capacitance to voltage, and you will get an accelerometer. There are even more methods, including use of the piezoresistive effect, hot air bubbles, and light. When the gyroscope is applied with external torques or rotations about the given axis, the orientation can be measured by a precession phenomenon. When an object rotating about an axis is applied with external torque along a direction perpendicular to the rotational axis, the precession occurs.| https://www.google.com/search?q=gyroscope+working+principle&oq=gyrosc&aqs=chrome.1.69i59l2j69i57j69i61j0l2.9964j0j4&sourceid=chrome&ie=UTF-8|
 |3|-|Texas instruments dual H-bridge motor drivers L293D|When the motor is directly connected to the o/p of the above ICs then, they might damaged. To overcome this problem, a motor control circuit is required, which can act as a bridge between the above motors and ICs (integrated circuits). |https://www.elprocus.com/h-bridge-motor-control-circuit-using-l293d-ic/ |
 |4|3.7v LiPo battery and 9v battery|-|A battery works on the oxidation and reduction reaction of an electrolyte with metals. ... As a result of the oxidation reaction, one electrode gets negatively charged called cathode and due to the reduction reaction, another electrode gets positively charged called anode.|https://www.electrical4u.com/battery-working-principle-of-batteries/ |
 
