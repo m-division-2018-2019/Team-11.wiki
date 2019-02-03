@@ -158,9 +158,16 @@ Agricultural drones let farmers see their fields from the sky. This bird's-eye v
 
 In this application the car motion is regulated through gestures.
  
-|sl.no|electrical component|mechanical component|working principle|link|
+|sl.no|electronic component|mechanical component|working principle|link|
 |-----|--------------------|--------------------|-----------------|----| 
-|1|arduino uno and genuino uno|
+|1|arduino uno and genuino uno|-|This is a microcontroller that recieves the data from the PIR sensor and sends output signals accordingly to the motor driver|https://www.elprocus.com/automatic-door-opening-system-project-circuit/ |
+|2|-|GY-521 MPU-6050 3 Axis Gyroscope+_Acclerometer module |There are many different ways to make an accelerometer! Some accelerometers use the piezoelectric effect - they contain microscopic crystal structures that get stressed by accelerative forces, which causes a voltage to be generated. Another way to do it is by sensing changes in capacitance. If you have two microstructures next to each other, they have a certain capacitance between them. If an accelerative force moves one of the structures, then the capacitance will change. Add some circuitry to convert from capacitance to voltage, and you will get an accelerometer. There are even more methods, including use of the piezoresistive effect, hot air bubbles, and light. When the gyroscope is applied with external torques or rotations about the given axis, the orientation can be measured by a precession phenomenon. When an object rotating about an axis is applied with external torque along a direction perpendicular to the rotational axis, the precession occurs.|https://www.google.com/search?q=gyroscope+working+principle&oq=gyrosc&aqs=chrome.1.69i59l2j69i57j69i61j0l2.9964j0j4&sourceid=chrome&ie=UTF-8|
+|3|-|Texas instruments dual H-bridge motor drivers L293D|When the motor is directly connected to the o/p of the above ICs then, they might damaged. To overcome this problem, a motor control circuit is required, which can act as a bridge between the above motors and ICs (integrated circuits). |https://www.elprocus.com/h-bridge-motor-control-circuit-using-l293d-ic/ |
+|4|3.7v LiPo battery and 9v battery|-|A battery works on the oxidation and reduction reaction of an electrolyte with metals. ... As a result of the oxidation reaction, one electrode gets negatively charged called cathode and due to the reduction reaction, another electrode gets positively charged called anode.|https://www.electrical4u.com/battery-working-principle-of-batteries/ |
+
+
+
+
 
 
 ## References
