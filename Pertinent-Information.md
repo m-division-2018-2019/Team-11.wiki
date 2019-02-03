@@ -104,12 +104,10 @@ Fig 4.1 Prototype of gesture controlled mouse
 
 |Sl.No|  _Electronic_ components used| _Mechanical_ Components used | Image | Specification | Working principle identified|Links|
 |-----|---------------------------------------|----------------------------|-|----|---|---|
-|1.|  Arduino | - | ![](http://www.circuitstoday.com/wp-content/uploads/2018/02/Arduino-Nano-Pinout-1024x544.jpg)
-Fig [4.2] | Nano and Leonardo| Arduino Nano recieves data from accelerometer and Arduino Leonardo transmits the data | http://www.circuitstoday.com/gesture-controlled-mouse-air-mouse-using-arduino-accelerometer    | 
+|1.|  Arduino | - | ![](http://www.circuitstoday.com/wp-content/uploads/2018/02/Arduino-Nano-Pinout-1024x544.jpg)Fig [4.2] | Nano and Leonardo| Arduino Nano recieves data from accelerometer and Arduino Leonardo transmits the data | http://www.circuitstoday.com/gesture-controlled-mouse-air-mouse-using-arduino-accelerometer    | 
 |2.|RF Module|- | | ASK433 | Accelerometer sends the data through RF Communication and sends it to Arduino Nano. | https://www.electronicshub.org/hand-gesture-controlled-robot/ed. |                                
 |3.| Resistor| - | | |Ohm's Law:the current through a conductor between two points is directly proportional to the voltage across the two points.|https://en.wikipedia.org/wiki/Ohm%27s_law |
-|4.| - | Accelerometer  |  ![](https://www.elprocus.com/wp-content/uploads/2015/10/Accelerometer.jpg)
-Fig [4.3]   | MPU6050 |At any point in space according to equivalence principle there exist a local inertial frame and an accelerometer measures the acceleration relative to that frame|https://en.wikipedia.org/wiki/Accelerometer|
+|4.| - | Accelerometer  |  ![](https://www.elprocus.com/wp-content/uploads/2015/10/Accelerometer.jpg)Fig [4.3]   | MPU6050 |At any point in space according to equivalence principle there exist a local inertial frame and an accelerometer measures the acceleration relative to that frame|https://en.wikipedia.org/wiki/Accelerometer|
 ***
 
 ## 5. Gesture controlled smart home
