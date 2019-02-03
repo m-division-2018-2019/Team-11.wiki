@@ -121,6 +121,8 @@ Fig  [8]
  |1|Myo gesture control armband|-|It measures electrical activity from your muscles to detect five gestures made by your hands and it transmits the information over a Bluetooth smart connection to communicate with compatible devices|https://www.hackster.io/joaquim_silveira/gestured-controlled-smart-home-871ddf|![](https://user-images.githubusercontent.com/47135294/52180624-ae463280-280e-11e9-98ce-3ccd236fd75e.png)
  |2|Arduino MKR1000|-|A piece of software or IDE that runs on your computer,used to write and upload computer code to the physical board|  https://www.hackster.io/joaquim_silveira/gestured-controlled-smart-home-871ddf|![](https://user-images.githubusercontent.com/47135294/52180712-beaadd00-280f-11e9-959b-7fbc60ebc386.jpg)
  |3|-|DC motor|Whenever an current carrying conductor is placed in a conductor,it experiences a mechanical force|    https://www.hackster.io/joaquim_silveira/gestured-controlled-smart-home-871ddf|![](https://user-images.githubusercontent.com/47135294/52180730-05003c00-2810-11e9-8663-257a36b57290.png)
+
+  ![](https://user-images.githubusercontent.com/47135294/52181044-4ba36580-2813-11e9-8bad-3fecbbeaee46.gif)
   
   
 
