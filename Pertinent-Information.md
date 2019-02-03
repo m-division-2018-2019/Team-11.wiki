@@ -119,7 +119,7 @@ Fig  [8]
  |Sl.no|  _electronic_ componenets used|Mechanical componenets|Working principle|Link|Image|
  |------|-------------------------------------|---------------------------------|------------------------------|--------|------------------|
  |1|Myo gesture control armband|-|It measures electrical activity from your muscles to detect five gestures made by your hands and it transmits the information over a Bluetooth smart connection to communicate with compatible devices|https://www.hackster.io/joaquim_silveira/gestured-controlled-smart-home-871ddf|![](https://user-images.githubusercontent.com/47135294/52180624-ae463280-280e-11e9-98ce-3ccd236fd75e.png)
- |2|Arduino MKR1000|-|A piece of software or IDE that runs on your computer,used to write and upload computer code to the physical board|  https://www.hackster.io/joaquim_silveira/gestured-controlled-smart-home-871ddf|
+ |2|Arduino MKR1000|-|A piece of software or IDE that runs on your computer,used to write and upload computer code to the physical board|  https://www.hackster.io/joaquim_silveira/gestured-controlled-smart-home-871ddf|![]((https://user-images.githubusercontent.com/47135294/52180712-beaadd00-280f-11e9-959b-7fbc60ebc386.jpg)
  |3|-|DC motor|Whenever an current carrying conductor is placed in a conductor,it experiences a mechanical force|    https://www.hackster.io/joaquim_silveira/gestured-controlled-smart-home-871ddf|
 
 
