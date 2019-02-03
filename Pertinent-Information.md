@@ -1,4 +1,4 @@
-![](https://www.google.com/imgres?imgurl=https%3A%2F%2Fwww.menkind.co.uk%2Fmedia%2Fcatalog%2Fproduct%2Fcache%2F4bfa87906ad51e03f514746895e87cfe%2Fm%2Fo%2Fmotion-drone1b-1000x1000.jpg&imgrefurl=https%3A%2F%2Fwww.menkind.co.uk%2Fmotion-control-drone&docid=m2mzaTmJ51P32M&tbnid=bHlUuQ1IE6wnJM%3A&vet=10ahUKEwiSmdee-p7gAhUPWX0KHR90AUwQMwhAKAAwAA..i&w=550&h=550&bih=577&biw=1366&q=gesture%20controlled%20drone%20uses&ved=0ahUKEwiSmdee-p7gAhUPWX0KHR90AUwQMwhAKAAwAA&iact=mrc&uact=8) 
+****![](https://www.google.com/imgres?imgurl=https%3A%2F%2Fwww.menkind.co.uk%2Fmedia%2Fcatalog%2Fproduct%2Fcache%2F4bfa87906ad51e03f514746895e87cfe%2Fm%2Fo%2Fmotion-drone1b-1000x1000.jpg&imgrefurl=https%3A%2F%2Fwww.menkind.co.uk%2Fmotion-control-drone&docid=m2mzaTmJ51P32M&tbnid=bHlUuQ1IE6wnJM%3A&vet=10ahUKEwiSmdee-p7gAhUPWX0KHR90AUwQMwhAKAAwAA..i&w=550&h=550&bih=577&biw=1366&q=gesture%20controlled%20drone%20uses&ved=0ahUKEwiSmdee-p7gAhUPWX0KHR90AUwQMwhAKAAwAA&iact=mrc&uact=8) 
  #  Gesture controlled bot
  ## Introduction
  A _gesture controlled robot_ is a kind of robot which functions depending upon the signals given through hand gestures.Here one only needs to move  hand to _control_ robot._Interacting_ with the devices in 3Dspace is a special,almost a surreal kind of feeling and applications for gesture based input are limitless.    
@@ -125,7 +125,8 @@ Fig  [8]
   ![](https://user-images.githubusercontent.com/47135294/52181044-4ba36580-2813-11e9-8bad-3fecbbeaee46.gif)
 
 ## INTRODUCTION:
-######  The term robot is coming from the Czech word robota, which means, "Forced labor".Most common manufacturing robot is the Robotic Arm,which is a mechanical arm,usually programmable which perform the same function or similar to the human arm.It is made of seven metal segment,joined by six joints.An industrial robot with six joints closely resembles a human arm and it has equivalent of a shoulder,an elbow,and a wrist.
+
+
   
   
 
