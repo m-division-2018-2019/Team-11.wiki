@@ -136,7 +136,7 @@ Drones are used in situations where manned flight is considered too risky or dif
 
 
 # Working principle:
-An accelerometer will be fixed over on the hand that will detect the movement of the body, then it sends the signal to the microcontroller. That signal will be sent to the drone with the help of telemetry.
+An accelerometer will be fixed over on the hand that will detect the movement of the body, then it sends the signal to the microcontroller. That signal will be sent to the drone with the help of telemetry.[6.3]
 
 | sl.no | electronic component | working principle | link | mechanical component | working principle | links |
 |-----|--------------------|-----------------|----|--------------------|-----------------|-----|
@@ -147,6 +147,12 @@ An accelerometer will be fixed over on the hand that will detect the movement of
 |6|Battery|The electrolyte is a chemical medium that allows the flow of electrical charge between the cathode and anode. When a device is connected to a battery — a light bulb or an electric circuit — chemical reactions occur on the electrodes that create a flow of electrical energy to the device|https://engineering.mit.edu/engage/ask-an-engineer/how-does-a-battery-work/ | Bluetooth|Bluetooth works by the simple principle of sending and receiving data in the form of radio waves. Every Bluetooth enabled device has a card-like attachment known as the Bluetooth adapter. It is this Bluetooth adapter that sends and receives data. A Bluetooth adapter has a particular range of connection. One electronic adaptor can notice another Bluetooth device only if the second device is present within the range of the first device. When they are within the range, they can strike up a connection between themselves. Striking up of connection between two Bluetooth devices are known as paring of devices.|https://www.indiastudychannel.com/resources/150970-How-Does-Bluetooth-Work-Working-Principle-In-Simple-Terms.aspx| 
 |7|GPS|The working/operation of Global positioning system is based on the ‘trilateration’ mathematical principle. The position is determined from the distance measurements to satellites. From the figure, the four satellites are used to determine the position of the receiver on the earth. The target location is confirmed by the 4th satellite. And three satellites are used to trace the location place. A fourth satellite is used to confirm the target location of each of those space vehicles. Global positioning system consists of satellite, control station and monitor station and receiver. The GPS receiver takes the information from the satellite and uses the method of triangulation to determine a user’s exact position.|https://www.elprocus.com/how-gps-system-works/ |-|-|-|
 
+# Applications:
+
+An agricultural drone by Agridrones that can carry up to 25Kg. Certified by the Civil Aviation Authority of Israel.
+An  drone is an unmanned aerial vehicle applied to farming in order to help increase crop production and monitor crop growth. Sensors and digital imaging capabilities can give farmers a richer picture of their fields. This information may prove useful in improving crop yields and farm efficiency.
+
+Agricultural drones let farmers see their fields from the sky. This bird's-eye view can reveal many issues such as irrigation problems, soil variation, and pest and fungal infestations. Multispectral images show a near-infrared view as well as a visual spectrum view. The combination shows the farmer the differences between healthy and unhealthy plants, a difference not always clearly visible to the naked eye. Thus, these views can assist in assessing crop growth and production[6.4]they are extensively used in military systems and construction etc.
 
 
 
@@ -225,7 +231,8 @@ An accelerometer will be fixed over on the hand that will detect the movement of
 
 6.
 [6.1]https://www.bbc.com/news/world-south-asia-10713898
-
+[6.3]https://www.skyfilabs.com/project-ideas/gesture-controlled-drone
+[6.4]https://en.wikipedia.org/wiki/Agricultural_drone
 
 https://www.roboversity.com/resources/What-is-gesture-based-robots
 
