@@ -13,17 +13,17 @@
 
 ***
 
-|sl no.|Questions such as| this question helps the designers to|
+|sl no.|Questions such as| this question helps the designers to establish|
 |-|-|-|
-|1|||
-|2|||
-|3|||
-|4|||
-|5|||
-|6|||
-|7|||
-|8|||
-
+|1|Do you  want a mobile Bot or a stationary one? |Objective|
+|2|how do you want to be interacting with your bot?|objective|
+|3|How long do you plan to operate this bot at a stretch?|Objective|
+|4|What Should be the dimensions of the bot?|constraint|
+|5|how quickly do you need this project completed?|constraint|
+|6|What type of surface should the bot be able to navigate?|objective|
+|7|Do you want it to be able to carry some payload?|function|
+|8|how much should the bot weigh?|constraint|
+|9|What is the budget for this bot?|constraint|
 
 ***
 
