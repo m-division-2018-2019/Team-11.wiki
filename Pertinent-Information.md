@@ -125,7 +125,7 @@ Fig  [8]
   ![](https://user-images.githubusercontent.com/47135294/52181044-4ba36580-2813-11e9-8bad-3fecbbeaee46.gif)
 
 ## INTRODUCTION:
-### The term robot is coming from the Czech word robota, which means, "Forced labor".Most common manufacturing robot is the Robotic Arm,which is a mechanical arm,usually programmable which perform the same function or similar to the human arm.It is made of seven metal segment,joined by six joints.An industrial robot with six joints closely resembles a human arm and it has equivalent of a shoulder,an elbow,and a wrist.
+######  The term robot is coming from the Czech word robota, which means, "Forced labor".Most common manufacturing robot is the Robotic Arm,which is a mechanical arm,usually programmable which perform the same function or similar to the human arm.It is made of seven metal segment,joined by six joints.An industrial robot with six joints closely resembles a human arm and it has equivalent of a shoulder,an elbow,and a wrist.
   
   
 
