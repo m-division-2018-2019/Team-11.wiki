@@ -1,4 +1,4 @@
-  #  Gesture controlled bot
+![](https://www.google.com/imgres?imgurl=https%3A%2F%2Fwww.menkind.co.uk%2Fmedia%2Fcatalog%2Fproduct%2Fcache%2F4bfa87906ad51e03f514746895e87cfe%2Fm%2Fo%2Fmotion-drone1b-1000x1000.jpg&imgrefurl=https%3A%2F%2Fwww.menkind.co.uk%2Fmotion-control-drone&docid=m2mzaTmJ51P32M&tbnid=bHlUuQ1IE6wnJM%3A&vet=10ahUKEwiSmdee-p7gAhUPWX0KHR90AUwQMwhAKAAwAA..i&w=550&h=550&bih=577&biw=1366&q=gesture%20controlled%20drone%20uses&ved=0ahUKEwiSmdee-p7gAhUPWX0KHR90AUwQMwhAKAAwAA&iact=mrc&uact=8)  #  Gesture controlled bot
  ## Introduction
  A _gesture controlled robot_ is a kind of robot which functions depending upon the signals given through hand gestures.Here one only needs to move  hand to _control_ robot._Interacting_ with the devices in 3Dspace is a special,almost a surreal kind of feeling and applications for gesture based input are limitless.    
 Gesture based robots can use different technologies viz. _Accelerometer based sensing_ (wired and wireless) or _PIR Sensor/ ultrasonic sensor based_  or _image_ _processing._[1]
@@ -49,6 +49,8 @@ fig 1.4 Gesture Controlled Face Recognition [11]
 
 ***
 
+***
+
 ## 2. Gesture controlled automatic door opening system
 
 Probably the one of the most boring things in the world is to open doors. Especially if you are in a supermarket and you have bought 64 water melons(i don't know why) and are holding them in your hands(somehow); how do you open the door. Or you are rushing to the hospital and you are on a wheelchair, it's difficult. Automatically opening doors detect motion in front of them and open thus allowing the person to enter. These systems can employ various sensors like PIR Sensors or ultrasonic sensors or even pressure sensors. We have taken one such Arduino and PIR sensor based project.
@@ -95,6 +97,21 @@ Fig [7] - **Receiver Block Diagram**
 
 ***
 
+|Sl.No|  _Electronic_ components used|Working principle identified|Links|
+|-----|---------------------------------------|----------------------------|-----|
+|1.|  Arduino Uno|An open-source electronics platform based on easy-to-use hardware and software.|https://www.arduino.cc/en/guide/introduction     | 
+|2.| LED| When a suitable voltage is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons. | https://www.toppr.com/bytes/principles-of-led/ |
+|3.|Integrated circuit| Decoder IC is associated with receiver.It converts serial data recieved by the link into parallel data.Address pins of encoder must be matched with address pins of decoder. Both the address pins must be ground | https://www.electronicshub.org/hand-gesture-controlled-robot/ed. |                                
+|4.| Resistor|Ohm's Law:the current through a conductor between two points is directly proportional to the voltage across the two points.|https://en.wikipedia.org/wiki/Ohm%27s_law |
+***
+|Sl.No| _Mechanical_ components used|Working principle identified|Links|
+|-----|------------------------------|----------------------------|-----|
+|1.| Accelerometer|At any point in space according to equivalence principle there exist a local inertial frame and an accelerometer measures the acceleration relative to that frame|https://en.wikipedia.org/wiki/Accelerometer|
+|2.|Gyroscope| It is a spinning wheel or disc in which the axis of rotation is free to assume any orientation by itself. When rotating, the orientation of this axis is unaffected by tilting or rotation of the mounting, according to the conservation of angular momentum. | https://en.wikipedia.org/wiki/Gyroscope|
+***
+
+***
+
 ## Gesture controlled smart home
 ![](https://user-images.githubusercontent.com/47135294/52074202-5d84ce80-25af-11e9-82ea-ffb558304c48.jpg)
 
@@ -108,11 +125,20 @@ Fig  [8]
 
 
 ***
+
+***
 # 6.Gesture controlled drones.
 # Introduction
 They are UAVs (Unmanned Aerial Vehicles). However, they are more commonly known as drones.
 
-Drones are used in situations where manned flight is considered too risky or difficult. They provide troops with a 24-hour "eye in the sky", seven days a week. Each aircraft can stay aloft for up to 17 hours at a time, loitering over an area and sending back real-time imagery of activities on the ground[1].
+Drones are used in situations where manned flight is considered too risky or difficult. They provide troops with a 24-hour "eye in the sky", seven days a week. Each aircraft can stay aloft for up to 17 hours at a time, loitering over an area and sending back real-time imagery of activities on the ground[6.1].
+
+
+
+# Working principle:
+An accelerometer will be fixed over on the hand that will detect the movement of the body, then it sends the signal to the microcontroller. That signal will be sent to the drone with the help of telemetry.
+
+
 
 ## References
 
@@ -185,7 +211,7 @@ Drones are used in situations where manned flight is considered too risky or dif
 [4]
 
 6.
-[1]https://www.bbc.com/news/world-south-asia-10713898
+[6.1]https://www.bbc.com/news/world-south-asia-10713898
 
 
 https://www.roboversity.com/resources/What-is-gesture-based-robots
