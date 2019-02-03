@@ -127,6 +127,11 @@ Fig  [8]
 ***
 
 ***
+# 6.Gesture controlled drones.
+# Introduction
+They are UAVs (Unmanned Aerial Vehicles). However, they are more commonly known as drones.
+
+Drones are used in situations where manned flight is considered too risky or difficult. They provide troops with a 24-hour "eye in the sky", seven days a week. Each aircraft can stay aloft for up to 17 hours at a time, loitering over an area and sending back real-time imagery of activities on the ground[1].
 
 ## References
 
@@ -198,7 +203,8 @@ Fig  [8]
 
 [4]
 
-
+6.
+[1]https://www.bbc.com/news/world-south-asia-10713898
 
 
 https://www.roboversity.com/resources/What-is-gesture-based-robots
