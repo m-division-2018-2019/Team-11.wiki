@@ -204,6 +204,8 @@ In this application the car motion is regulated through gestures. See more here 
 |3|-|Texas instruments dual H-bridge motor drivers L293D|When the motor is directly connected to the o/p of the above ICs then, they might damaged. To overcome this problem, a motor control circuit is required, which can act as a bridge between the above motors and ICs (integrated circuits). | https://www.elprocus.com/h-bridge-motor-control-circuit-using-l293d-ic |
 |4|3.7v LiPo battery and 9v battery|-|A battery works on the oxidation and reduction reaction of an electrolyte with metals. ... As a result of the oxidation reaction, one electrode gets negatively charged called cathode and due to the reduction reaction, another electrode gets positively charged called anode. |https://www.electrical4u.com/battery-working-principle-of-batteries/  |
 
+# [8] Gesture controlled room lights:
+
 |sl.no|mechanical component |electrical components| working principle|links|images|
 |-----|-------------------|------------------|----------------------------------------|-------------|-----------------|
 |1|-|Arduino UNO|This is a microcontroller that recieves the data from the PIR sensor and sends output signals accordingly to the motor driver|https://www.electronicshub.org/automatic-room-lights-using-arduino-pir-sensor/|
