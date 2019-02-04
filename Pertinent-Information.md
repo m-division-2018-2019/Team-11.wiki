@@ -129,6 +129,11 @@ The robotic arm can be characterized into 6 major categories based on mechanical
 
 ## [1] Cartesian robot:
   It has three joints which coincide with standard X-Y-Z Cartesian axes.
+![](https://user-images.githubusercontent.com/47135294/52213035-f3707000-28b3-11e9-9e5f-b41169008201.png)
+## [2] Cylindrical robot:
+  It has a number of joints that rotate on cylindrical axes,which rotate on one fixed rod.
+
+
 
 
 
