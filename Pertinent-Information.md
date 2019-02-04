@@ -135,6 +135,9 @@ The robotic arm can be characterized into 6 major categories based on mechanical
 ![](https://user-images.githubusercontent.com/47135294/52213314-d4bea900-28b4-11e9-9cec-efd3ae13c5a9.png)
 ## [3] Spherical or polar arm:
  They are those with joints that allow it full rotation throughout a spherical range.
+![](https://user-images.githubusercontent.com/47135294/52213647-ad1c1080-28b5-11e9-9a8f-31e0b3bd0adf.png)
+## [4] SCARA robot:
+ These robots have two parallel rotary joints to allow full movement throughout a plane,typically for pick and place work.
 
 
 
