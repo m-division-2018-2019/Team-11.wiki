@@ -138,6 +138,9 @@ The robotic arm can be characterized into 6 major categories based on mechanical
 ![](https://user-images.githubusercontent.com/47135294/52213647-ad1c1080-28b5-11e9-9a8f-31e0b3bd0adf.png)
 ## [4] SCARA robot:
  These robots have two parallel rotary joints to allow full movement throughout a plane,typically for pick and place work.
+![](https://user-images.githubusercontent.com/47135294/52213860-49461780-28b6-11e9-8e4f-e345c662cd7d.png)
+## [5] Articulated robots:
+ Most commonly used configuration because of their flexibility in reaching any part of the working envelope.Mostly used in such complex application as welding,drilling and soldering operations.
 
 
 
