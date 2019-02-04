@@ -111,11 +111,7 @@ Fig 4.1 Prototype of gesture controlled mouse
 |4.| - | Accelerometer  |  ![](https://www.elprocus.com/wp-content/uploads/2015/10/Accelerometer.jpg)Fig [4.3]   | MPU6050 |At any point in space according to equivalence principle there exist a local inertial frame and an accelerometer measures the acceleration relative to that frame|https://en.wikipedia.org/wiki/Accelerometer|
 ***
 
-## 5. Gesture controlled smart home
-
-![](https://user-images.githubusercontent.com/47135294/52074202-5d84ce80-25af-11e9-82ea-ffb558304c48.jpg)
-
-Fig  [8]
+## 5. Gesture controlled robot arm:-
 
  |Sl.no|  _electronic_ componenets used|Mechanical componenets|Working principle|Link|Image|
  |------|-------------------------------------|---------------------------------|------------------------------|--------|------------------|
@@ -126,6 +122,15 @@ Fig  [8]
   ![](https://user-images.githubusercontent.com/47135294/52181044-4ba36580-2813-11e9-8bad-3fecbbeaee46.gif)
 
 ## INTRODUCTION:
+The term robot is coming from Czech word robota,which means,"forced labour".Most common manufacturing robot is the robotic Arm,which is a mechanical arm,usually programmable which perform the same function or similar to the human arm.The robotic arm usually made up of seven metal segment,joined by six joints.An industrial robot with six joints closely resembles a human arm and it is equivalent of a shoulder,an elbow,and a wrist.
+
+## Types of robotic arm:-
+The robotic arm can be characterized into 6 major categories based on mechanical structure.
+
+## [1] Cartesian robot:
+  It has three joints which coincide with standard X-Y-Z Cartesian axes.
+
+
 
 
   
