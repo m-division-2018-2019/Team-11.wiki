@@ -138,7 +138,7 @@ Fig  [8]
 
 They are UAVs (Unmanned Aerial Vehicles). However, they are more commonly known as drones.Drones are used in situations where manned flight is considered too risky or difficult. They provide troops with a 24-hour "eye in the sky", seven days a week. Each aircraft can stay aloft for up to 17 hours at a time, loitering over an area and sending back real-time imagery of activities on the ground[6.1].
 
-
+![](http://techstartups.com/wp-content/uploads/2017/02/Handrone-on-TechStartups.com_.png)
 
 
 
