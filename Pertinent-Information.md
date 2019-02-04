@@ -193,7 +193,7 @@ Agricultural drones let farmers see their fields from the sky. This bird's-eye v
 
 # 7. Gesture  controlled car
 
-In this application the car motion is regulated through gestures.
+In this application the car motion is regulated through gestures. See more here https://youtu.be/rejZmqRrKMc [7.1]
 
 ![](https://i.ytimg.com/vi/rejZmqRrKMc/maxresdefault.jpg)
 
@@ -281,9 +281,12 @@ In this application the car motion is regulated through gestures.
 
 6.
 [6.1]https://www.bbc.com/news/world-south-asia-10713898
+
 [6.3]https://www.skyfilabs.com/project-ideas/gesture-controlled-drone
+
 [6.4]https://en.wikipedia.org/wiki/Agricultural_drone
 
+[7.1] https://youtu.be/rejZmqRrKMc
 https://www.roboversity.com/resources/What-is-gesture-based-robots
 
 [2] https://create.arduino.cc/projecthub/projects/tags/gesture
