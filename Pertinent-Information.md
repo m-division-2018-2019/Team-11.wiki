@@ -132,6 +132,10 @@ The robotic arm can be characterized into 6 major categories based on mechanical
 ![](https://user-images.githubusercontent.com/47135294/52213035-f3707000-28b3-11e9-9e5f-b41169008201.png)
 ## [2] Cylindrical robot:
   It has a number of joints that rotate on cylindrical axes,which rotate on one fixed rod.
+![](https://user-images.githubusercontent.com/47135294/52213314-d4bea900-28b4-11e9-9cec-efd3ae13c5a9.png)
+## [3] Spherical or polar arm:
+ They are those with joints that allow it full rotation throughout a spherical range.
+
 
 
 
