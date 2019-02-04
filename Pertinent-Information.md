@@ -212,6 +212,24 @@ In this application the car motion is regulated through gestures. See more here 
 |2|-|PIR sensor|PIR stands for Passive InfraRed which means that this sensor does not actually emit infrared radiations it just senses the radiations coming from other objects. Any object that is above -273 degrees Celsius(absolute zero) emits infrared rays. The PIR sensor can have a range of 7 metres and a viewing angle of 110 degrees|https://www.electronicshub.org/automatic-room-lights-using-arduino-pir-sensor/|![](https://user-images.githubusercontent.com/47135294/52224717-b36ab680-28ce-11e9-8143-ce9dbb3364f6.png)|
 |3|-|Relay module|The relay is the device that open or closes the contacts to cause the operation of the other electric control. It detects the undesirable condition with an assigned area and gives the commands to the circuit breaker to disconnect the affected area through ON or OFF|https://www.electronicshub.org/automatic-room-lights-using-arduino-pir-sensor/|![](https://user-images.githubusercontent.com/47135294/52224830-02b0e700-28cf-11e9-956f-14ee3926a72d.png)|
 
+## Working:
+ Initially, when there is no human movement, the PIR Sensor doesn’t detect any person and its OUT pin stays LOW. As the person enters the room, the change in infrared radiation in the room is detected by the PIR Sensor.
+As a result, the output of the PIR Sensor becomes HIGH. Since the Data OUT of the PIR Sensor is connected to Digital Pin 8 of Arduino, whenever it becomes HIGH, Arduino will activate the relay by making the relay pin LOW (as the relay module is an active LOW module).
+This will turn the Light ON. The light stays turned ON as long as there is movement in front of the sensor.
+If the person takes a nap or leaves the room, the IR Radiation will become stable (there will be no change) and hence, the Data OUT of the PIR Sensor will become LOW. This in turn will make the Arduino to turn OFF the relay (make the relay pin HIGH) and the room light will be turned OFF.
+
+## Applications:
+  A few applications of the Automatic Room Lights concept. Some of them are:  
+Garage Lights
+Bathroom Lights
+Hand Dryers
+Toilet Flushers
+Security Lights
+
+
+
+
+
 
 
 
