@@ -141,6 +141,15 @@ The robotic arm can be characterized into 6 major categories based on mechanical
 ![](https://user-images.githubusercontent.com/47135294/52213860-49461780-28b6-11e9-8e4f-e345c662cd7d.png)
 ## [5] Articulated robots:
  Most commonly used configuration because of their flexibility in reaching any part of the working envelope.Mostly used in such complex application as welding,drilling and soldering operations.
+![](https://user-images.githubusercontent.com/47135294/52214339-662f1a80-28b7-11e9-9bda-79e65fd97f07.jpg)
+## Applications:
+ Robotic arms are typically used for industrial applications.The application is the type of work robot is designed to do.
+Different applications will have different requirements.Below are some of its applications:
+* Welding robot
+* Material handling robot
+* Palletizing robot
+* Painting robot
+* Assembly robot
 
 
 
