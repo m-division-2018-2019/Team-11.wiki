@@ -206,6 +206,8 @@ In this application the car motion is regulated through gestures. See more here 
 
 # [8] Gesture controlled room lights:
 
+![](https://user-images.githubusercontent.com/47135294/52226143-27f32480-28d2-11e9-87ca-4b531b0d2548.jpg)
+
 |sl.no|mechanical component |electrical components| working principle|links|images|
 |-----|-------------------|------------------|----------------------------------------|-------------|-----------------|
 |1|-|Arduino UNO|This is a microcontroller that recieves the data from the PIR sensor and sends output signals accordingly to the motor driver|https://www.electronicshub.org/automatic-room-lights-using-arduino-pir-sensor/|![](https://user-images.githubusercontent.com/47135294/52224065-1b200200-28cd-11e9-9bbd-339eaa593097.png)|
