@@ -208,7 +208,7 @@ In this application the car motion is regulated through gestures. See more here 
 
 |sl.no|mechanical component |electrical components| working principle|links|images|
 |-----|-------------------|------------------|----------------------------------------|-------------|-----------------|
-|1|-|Arduino UNO|This is a microcontroller that recieves the data from the PIR sensor and sends output signals accordingly to the motor driver|https://www.electronicshub.org/automatic-room-lights-using-arduino-pir-sensor/|
+|1|-|Arduino UNO|This is a microcontroller that recieves the data from the PIR sensor and sends output signals accordingly to the motor driver|https://www.electronicshub.org/automatic-room-lights-using-arduino-pir-sensor/|![](https://user-images.githubusercontent.com/47135294/52224065-1b200200-28cd-11e9-9bbd-339eaa593097.png)|
 |2|-|PIR sensor|PIR stands for Passive InfraRed which means that this sensor does not actually emit infrared radiations it just senses the radiations coming from other objects. Any object that is above -273 degrees Celsius(absolute zero) emits infrared rays. The PIR sensor can have a range of 7 metres and a viewing angle of 110 degrees|https://www.electronicshub.org/automatic-room-lights-using-arduino-pir-sensor/|
 |3|-|Relay module|The relay is the device that open or closes the contacts to cause the operation of the other electric control. It detects the undesirable condition with an assigned area and gives the commands to the circuit breaker to disconnect the affected area through ON or OFF|https://www.electronicshub.org/automatic-room-lights-using-arduino-pir-sensor/|
 
