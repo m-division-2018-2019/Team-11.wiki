@@ -274,15 +274,13 @@ Security Lights
 
 [18] https://www.electronicshub.org/automatic-door-opener-using-arduino/
 
-[19]
+[19] https://www.hackster.io/joaquim_silveira/gestured-controlled-smart-home-871ddf
 
-[20]
+[20] https://www.electronicshub.org/automatic-room-lights-using-arduino-pir-sensor/
 
-[21]
+[21]  https://www.hackster.io/joaquim_silveira/gestured-controlled-smart-home-871ddf
 
-[22]
-
-[23]
+[22] https://www.electronicshub.org/automatic-room-lights-using-arduino-pir-sensor/
 
 *  https://www.eetimes.com/document.asp?doc_id=1332274&page_number=1 
 * https://www.eetimes.com/document.asp?doc_id=1332274&page_number=2
