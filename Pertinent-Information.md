@@ -166,6 +166,8 @@ Agricultural drones let farmers see their fields from the sky. This bird's-eye v
 
 In this application the car motion is regulated through gestures.
 
+![](https://i.ytimg.com/vi/rejZmqRrKMc/maxresdefault.jpg)
+
 |sl.no|electronic component|mechanical component|working principle|link|
 |-----|--------------------|--------------------|-----------------|----| 
 |1|arduino uno and genuino uno| - | This is a microcontroller that recieves the data from the PIR sensor and sends output signals accordingly to the motor driver| https://www.elprocus.com/automatic-door-opening-system-project-circuit/ |
