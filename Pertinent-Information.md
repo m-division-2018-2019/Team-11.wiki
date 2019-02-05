@@ -111,7 +111,83 @@ Fig 4.1 Prototype of gesture controlled mouse
 |4.| - | Accelerometer  |  ![](https://www.elprocus.com/wp-content/uploads/2015/10/Accelerometer.jpg)Fig [4.3]   | MPU6050 |At any point in space according to equivalence principle there exist a local inertial frame and an accelerometer measures the acceleration relative to that frame|https://en.wikipedia.org/wiki/Accelerometer|
 ***
 
-## 5. Gesture controlled robot arm:-
+
+
+
+  
+  
+
+
+***
+# 5. Gesture controlled drones.
+
+# Introduction
+
+They are UAVs (Unmanned Aerial Vehicles). However, they are more commonly known as drones.Drones are used in situations where manned flight is considered too risky or difficult. They provide troops with a 24-hour "eye in the sky", seven days a week. Each aircraft can stay aloft for up to 17 hours at a time, loitering over an area and sending back real-time imagery of activities on the ground[6.1].
+
+![](http://techstartups.com/wp-content/uploads/2017/02/Handrone-on-TechStartups.com_.png)
+
+
+
+# Working principle:
+An accelerometer will be fixed over on the hand that will detect the movement of the body, then it sends the signal to the microcontroller. That signal will be sent to the drone with the help of telemetry.[6.3]
+
+| Sl.no | Electronic Component | Working principle | Link | Mechanical component | Working Principle | Links |
+|-----|--------------------|-----------------|----|--------------------|-----------------|-----|
+| 1 |ESC |An ESC can be a separate unit which lumps into the throttle receiver control channel or united into the receiver itself, as is the situation in most toy-grade R/C vehicles. Some R/C producers that connect exclusive hobbyist electronics in their entry-level vehicles, containers or aircraft use involved electronics that combine the two  on a sole circuit board. | https://www.elprocus.com/electronic-speed-control-esc-working-applications/ |propeller| The spinning of the quadcopter propeller blades push air down. All forces come in pairs (Newtons Third Law), which means for every action force there is an equal (in size) and opposite (in direction) reaction force. Therefore, as the rotor pushes down on the air, the air pushes up on the rotor|https://www.dronezon.com/learn-about-drones-quadcopters/how-a-quadcopter-works-with-propellers-and-motors-direction-design-explained|
+|2|acclerometer|Some accelerometers use the piezoelectric effect - they contain microscopic crystal structures that get stressed by accelerative forces, which causes a voltage to be generated. Another way to do it is by sensing changes in capacitance. If you have two microstructures next to each other, they have a certain capacitance between them. If an accelerative force moves one of the structures, then the capacitance will change. Add some circuitry to convert from capacitance to voltage, and you will get an accelerometer. There are even more methods, including use of the piezoresistive effect, hot air bubbles, and light. Analog style accelerometers output a continuous voltage that is proportional to acceleration. E.g. 2.5V for 0g, 2.6V for 0.5g, 2.7V for 1g. Digital accelerometers usually use pulse width modulation (PWM) for their output. This means there will be a square wave of a certain frequency, and the amount of time the voltage is high will be proportional to the amount of acceleration.|https://www.dimensionengineering.com/info/accelerometers |servo motors|Servo motor works on PWM (Pulse width modulation) principle, means its angle of rotation is controlled by the duration of applied pulse to its Control PIN. Basically servo motor is made up of DC motor which is controlled by a variable resistor (potentiometer) and some gears. High speed force of DC motor is converted into torque by Gears. We know that WORK= FORCE X DISTANCE, in DC motor Force is less and distance (speed) is high and in Servo, force is High and distance is less. Potentiometer is connected to the output shaft of the Servo, to calculate the angle and stop the DC motor on required angle.|https://circuitdigest.com/article/servo-motor-basics|
+|3|Gyroscope|When the gyroscope is applied with external torques or rotations about the given axis, the orientation can be measured by a precession phenomenon. When an object rotating about an axis is applied with external torque along a direction perpendicular to the rotational axis, the precession occurs.|https://www.azosensors.com/article.aspx?ArticleID=252|telemetry|telemetry works in the following way: Sensors at the source measure either electrical data (such as voltage or current) or physical data (such as temperature or pressure). These measurements are converted to specific electrical voltages. A multiplexer combines the voltages, along with timing data, into a single data stream for transmission to a remote receiver. Upon reception, the data stream is separated into its original components and the data is displayed and processed according to user specifications|https://whatis.techtarget.com/definition/telemetry|
+|4|Magnetometer|The Hall Effect principle states that when a current carrying conductor is placed in a magnetic field, a voltage will be generated perpendicular to the direction of the field and the flow of current.|https://www.engineersgarage.com/articles/magnetometer|Barometer|Torricellian barometers. Photo: A Torricellian barometer (sometimes called a mercury barometer) is an inverted (upside-down) glass tube standing in a bath of mercury. Air pressure pushes down on the surface of the mercury, making some rise up the tube. The greater the air pressure, the higher the mercury rises.|https://www.explainthatstuff.com/barometers.html|
+|6|Battery|The electrolyte is a chemical medium that allows the flow of electrical charge between the cathode and anode. When a device is connected to a battery — a light bulb or an electric circuit — chemical reactions occur on the electrodes that create a flow of electrical energy to the device|https://engineering.mit.edu/engage/ask-an-engineer/how-does-a-battery-work/ | Bluetooth|Bluetooth works by the simple principle of sending and receiving data in the form of radio waves. Every Bluetooth enabled device has a card-like attachment known as the Bluetooth adapter. It is this Bluetooth adapter that sends and receives data. A Bluetooth adapter has a particular range of connection. One electronic adaptor can notice another Bluetooth device only if the second device is present within the range of the first device. When they are within the range, they can strike up a connection between themselves. Striking up of connection between two Bluetooth devices are known as paring of devices.|https://www.indiastudychannel.com/resources/150970-How-Does-Bluetooth-Work-Working-Principle-In-Simple-Terms.aspx| 
+|7|GPS|The working/operation of Global positioning system is based on the ‘trilateration’ mathematical principle. The position is determined from the distance measurements to satellites. From the figure, the four satellites are used to determine the position of the receiver on the earth. The target location is confirmed by the 4th satellite. And three satellites are used to trace the location place. A fourth satellite is used to confirm the target location of each of those space vehicles. Global positioning system consists of satellite, control station and monitor station and receiver. The GPS receiver takes the information from the satellite and uses the method of triangulation to determine a user’s exact position.|https://www.elprocus.com/how-gps-system-works/ |-|-|-|
+
+# Applications:
+
+An agricultural drone by Agridrones that can carry up to 25Kg. Certified by the Civil Aviation Authority of Israel.
+An  drone is an unmanned aerial vehicle applied to farming in order to help increase crop production and monitor crop growth. Sensors and digital imaging capabilities can give farmers a richer picture of their fields. This information may prove useful in improving crop yields and farm efficiency.
+
+Agricultural drones let farmers see their fields from the sky. This bird's-eye view can reveal many issues such as irrigation problems, soil variation, and pest and fungal infestations. Multispectral images show a near-infrared view as well as a visual spectrum view. The combination shows the farmer the differences between healthy and unhealthy plants, a difference not always clearly visible to the naked eye. Thus, these views can assist in assessing crop growth and production[6.4]they are extensively used in military systems and construction etc.
+
+# 6. Gesture  controlled car
+
+In this application the car motion is regulated through gestures. See more here https://youtu.be/rejZmqRrKMc [7.1]
+
+![](https://i.ytimg.com/vi/rejZmqRrKMc/maxresdefault.jpg)
+
+|sl.no|electronic component|mechanical component|working principle|link|
+|-----|--------------------|--------------------|-----------------|----| 
+|1|arduino uno and genuino uno| - | This is a microcontroller that recieves the data from the PIR sensor and sends output signals accordingly to the motor driver| https://www.elprocus.com/automatic-door-opening-system-project-circuit/ |
+|2|-|GY-521 MPU-6050 3 Axis Gyroscope+_Acclerometer module |There are many different ways to make an accelerometer! Some accelerometers use the piezoelectric effect - they contain microscopic crystal structures that get stressed by accelerative forces, which causes a voltage to be generated. Another way to do it is by sensing changes in capacitance. If you have two microstructures next to each other, they have a certain capacitance between them. If an accelerative force moves one of the structures, then the capacitance will change. Add some circuitry to convert from capacitance to voltage, and you will get an accelerometer. There are even more methods, including use of the piezoresistive effect, hot air bubbles, and light. When the gyroscope is applied with external torques or rotations about the given axis, the orientation can be measured by a precession phenomenon. When an object rotating about an axis is applied with external torque along a direction perpendicular to the rotational axis, the precession occurs.| https://www.google.com/search?q=gyroscope+working+principle&oq=gyrosc&aqs=chrome.1.69i59l2j69i57j69i61j0l2.9964j0j4&sourceid=chrome&ie=UTF-8|
+|3|-|Texas instruments dual H-bridge motor drivers L293D|When the motor is directly connected to the o/p of the above ICs then, they might damaged. To overcome this problem, a motor control circuit is required, which can act as a bridge between the above motors and ICs (integrated circuits). | https://www.elprocus.com/h-bridge-motor-control-circuit-using-l293d-ic |
+|4|3.7v LiPo battery and 9v battery|-|A battery works on the oxidation and reduction reaction of an electrolyte with metals. ... As a result of the oxidation reaction, one electrode gets negatively charged called cathode and due to the reduction reaction, another electrode gets positively charged called anode. |https://www.electrical4u.com/battery-working-principle-of-batteries/  |
+
+# [7] Gesture controlled room lights:
+
+![](https://user-images.githubusercontent.com/47135294/52226143-27f32480-28d2-11e9-87ca-4b531b0d2548.jpg)
+
+|sl.no|mechanical component |electrical components| working principle|links|images|
+|-----|-------------------|------------------|----------------------------------------|-------------|-----------------|
+|1|-|Arduino UNO|This is a microcontroller that recieves the data from the PIR sensor and sends output signals accordingly to the motor driver|https://www.electronicshub.org/automatic-room-lights-using-arduino-pir-sensor/|![](https://user-images.githubusercontent.com/47135294/52224065-1b200200-28cd-11e9-9bbd-339eaa593097.png)|
+|2|-|PIR sensor|PIR stands for Passive InfraRed which means that this sensor does not actually emit infrared radiations it just senses the radiations coming from other objects. Any object that is above -273 degrees Celsius(absolute zero) emits infrared rays. The PIR sensor can have a range of 7 metres and a viewing angle of 110 degrees|https://www.electronicshub.org/automatic-room-lights-using-arduino-pir-sensor/|![](https://user-images.githubusercontent.com/47135294/52224717-b36ab680-28ce-11e9-8143-ce9dbb3364f6.png)|
+|3|-|Relay module|The relay is the device that open or closes the contacts to cause the operation of the other electric control. It detects the undesirable condition with an assigned area and gives the commands to the circuit breaker to disconnect the affected area through ON or OFF|https://www.electronicshub.org/automatic-room-lights-using-arduino-pir-sensor/|![](https://user-images.githubusercontent.com/47135294/52224830-02b0e700-28cf-11e9-956f-14ee3926a72d.png)|
+
+## Working:
+ Initially, when there is no human movement, the PIR Sensor doesn’t detect any person and its OUT pin stays LOW. As the person enters the room, the change in infrared radiation in the room is detected by the PIR Sensor.
+As a result, the output of the PIR Sensor becomes HIGH. Since the Data OUT of the PIR Sensor is connected to Digital Pin 8 of Arduino, whenever it becomes HIGH, Arduino will activate the relay by making the relay pin LOW (as the relay module is an active LOW module).
+This will turn the Light ON. The light stays turned ON as long as there is movement in front of the sensor.
+If the person takes a nap or leaves the room, the IR Radiation will become stable (there will be no change) and hence, the Data OUT of the PIR Sensor will become LOW. This in turn will make the Arduino to turn OFF the relay (make the relay pin HIGH) and the room light will be turned OFF.
+
+## Applications:
+  A few applications of the Automatic Room Lights concept. Some of them are:  
+Garage Lights
+Bathroom Lights
+Hand Dryers
+Toilet Flushers
+Security Lights
+
+
+
+## 8. Gesture controlled robot arm:-
 
  |Sl.no|  _electronic_ componenets used|Mechanical componenets|Working principle|Link|Image|
  |------|-------------------------------------|---------------------------------|------------------------------|--------|------------------|
@@ -153,80 +229,6 @@ Different applications will have different requirements.Below are some of its ap
 
 
 
-
-
-
-
-  
-  
-
-
-***
-# 6. Gesture controlled drones.
-
-# Introduction
-
-They are UAVs (Unmanned Aerial Vehicles). However, they are more commonly known as drones.Drones are used in situations where manned flight is considered too risky or difficult. They provide troops with a 24-hour "eye in the sky", seven days a week. Each aircraft can stay aloft for up to 17 hours at a time, loitering over an area and sending back real-time imagery of activities on the ground[6.1].
-
-![](http://techstartups.com/wp-content/uploads/2017/02/Handrone-on-TechStartups.com_.png)
-
-
-
-# Working principle:
-An accelerometer will be fixed over on the hand that will detect the movement of the body, then it sends the signal to the microcontroller. That signal will be sent to the drone with the help of telemetry.[6.3]
-
-| Sl.no | Electronic Component | Working principle | Link | Mechanical component | Working Principle | Links |
-|-----|--------------------|-----------------|----|--------------------|-----------------|-----|
-| 1 |ESC |An ESC can be a separate unit which lumps into the throttle receiver control channel or united into the receiver itself, as is the situation in most toy-grade R/C vehicles. Some R/C producers that connect exclusive hobbyist electronics in their entry-level vehicles, containers or aircraft use involved electronics that combine the two  on a sole circuit board. | https://www.elprocus.com/electronic-speed-control-esc-working-applications/ |propeller| The spinning of the quadcopter propeller blades push air down. All forces come in pairs (Newtons Third Law), which means for every action force there is an equal (in size) and opposite (in direction) reaction force. Therefore, as the rotor pushes down on the air, the air pushes up on the rotor|https://www.dronezon.com/learn-about-drones-quadcopters/how-a-quadcopter-works-with-propellers-and-motors-direction-design-explained|
-|2|acclerometer|Some accelerometers use the piezoelectric effect - they contain microscopic crystal structures that get stressed by accelerative forces, which causes a voltage to be generated. Another way to do it is by sensing changes in capacitance. If you have two microstructures next to each other, they have a certain capacitance between them. If an accelerative force moves one of the structures, then the capacitance will change. Add some circuitry to convert from capacitance to voltage, and you will get an accelerometer. There are even more methods, including use of the piezoresistive effect, hot air bubbles, and light. Analog style accelerometers output a continuous voltage that is proportional to acceleration. E.g. 2.5V for 0g, 2.6V for 0.5g, 2.7V for 1g. Digital accelerometers usually use pulse width modulation (PWM) for their output. This means there will be a square wave of a certain frequency, and the amount of time the voltage is high will be proportional to the amount of acceleration.|https://www.dimensionengineering.com/info/accelerometers |servo motors|Servo motor works on PWM (Pulse width modulation) principle, means its angle of rotation is controlled by the duration of applied pulse to its Control PIN. Basically servo motor is made up of DC motor which is controlled by a variable resistor (potentiometer) and some gears. High speed force of DC motor is converted into torque by Gears. We know that WORK= FORCE X DISTANCE, in DC motor Force is less and distance (speed) is high and in Servo, force is High and distance is less. Potentiometer is connected to the output shaft of the Servo, to calculate the angle and stop the DC motor on required angle.|https://circuitdigest.com/article/servo-motor-basics|
-|3|Gyroscope|When the gyroscope is applied with external torques or rotations about the given axis, the orientation can be measured by a precession phenomenon. When an object rotating about an axis is applied with external torque along a direction perpendicular to the rotational axis, the precession occurs.|https://www.azosensors.com/article.aspx?ArticleID=252|telemetry|telemetry works in the following way: Sensors at the source measure either electrical data (such as voltage or current) or physical data (such as temperature or pressure). These measurements are converted to specific electrical voltages. A multiplexer combines the voltages, along with timing data, into a single data stream for transmission to a remote receiver. Upon reception, the data stream is separated into its original components and the data is displayed and processed according to user specifications|https://whatis.techtarget.com/definition/telemetry|
-|4|Magnetometer|The Hall Effect principle states that when a current carrying conductor is placed in a magnetic field, a voltage will be generated perpendicular to the direction of the field and the flow of current.|https://www.engineersgarage.com/articles/magnetometer|Barometer|Torricellian barometers. Photo: A Torricellian barometer (sometimes called a mercury barometer) is an inverted (upside-down) glass tube standing in a bath of mercury. Air pressure pushes down on the surface of the mercury, making some rise up the tube. The greater the air pressure, the higher the mercury rises.|https://www.explainthatstuff.com/barometers.html|
-|6|Battery|The electrolyte is a chemical medium that allows the flow of electrical charge between the cathode and anode. When a device is connected to a battery — a light bulb or an electric circuit — chemical reactions occur on the electrodes that create a flow of electrical energy to the device|https://engineering.mit.edu/engage/ask-an-engineer/how-does-a-battery-work/ | Bluetooth|Bluetooth works by the simple principle of sending and receiving data in the form of radio waves. Every Bluetooth enabled device has a card-like attachment known as the Bluetooth adapter. It is this Bluetooth adapter that sends and receives data. A Bluetooth adapter has a particular range of connection. One electronic adaptor can notice another Bluetooth device only if the second device is present within the range of the first device. When they are within the range, they can strike up a connection between themselves. Striking up of connection between two Bluetooth devices are known as paring of devices.|https://www.indiastudychannel.com/resources/150970-How-Does-Bluetooth-Work-Working-Principle-In-Simple-Terms.aspx| 
-|7|GPS|The working/operation of Global positioning system is based on the ‘trilateration’ mathematical principle. The position is determined from the distance measurements to satellites. From the figure, the four satellites are used to determine the position of the receiver on the earth. The target location is confirmed by the 4th satellite. And three satellites are used to trace the location place. A fourth satellite is used to confirm the target location of each of those space vehicles. Global positioning system consists of satellite, control station and monitor station and receiver. The GPS receiver takes the information from the satellite and uses the method of triangulation to determine a user’s exact position.|https://www.elprocus.com/how-gps-system-works/ |-|-|-|
-
-# Applications:
-
-An agricultural drone by Agridrones that can carry up to 25Kg. Certified by the Civil Aviation Authority of Israel.
-An  drone is an unmanned aerial vehicle applied to farming in order to help increase crop production and monitor crop growth. Sensors and digital imaging capabilities can give farmers a richer picture of their fields. This information may prove useful in improving crop yields and farm efficiency.
-
-Agricultural drones let farmers see their fields from the sky. This bird's-eye view can reveal many issues such as irrigation problems, soil variation, and pest and fungal infestations. Multispectral images show a near-infrared view as well as a visual spectrum view. The combination shows the farmer the differences between healthy and unhealthy plants, a difference not always clearly visible to the naked eye. Thus, these views can assist in assessing crop growth and production[6.4]they are extensively used in military systems and construction etc.
-
-# 7. Gesture  controlled car
-
-In this application the car motion is regulated through gestures. See more here https://youtu.be/rejZmqRrKMc [7.1]
-
-![](https://i.ytimg.com/vi/rejZmqRrKMc/maxresdefault.jpg)
-
-|sl.no|electronic component|mechanical component|working principle|link|
-|-----|--------------------|--------------------|-----------------|----| 
-|1|arduino uno and genuino uno| - | This is a microcontroller that recieves the data from the PIR sensor and sends output signals accordingly to the motor driver| https://www.elprocus.com/automatic-door-opening-system-project-circuit/ |
-|2|-|GY-521 MPU-6050 3 Axis Gyroscope+_Acclerometer module |There are many different ways to make an accelerometer! Some accelerometers use the piezoelectric effect - they contain microscopic crystal structures that get stressed by accelerative forces, which causes a voltage to be generated. Another way to do it is by sensing changes in capacitance. If you have two microstructures next to each other, they have a certain capacitance between them. If an accelerative force moves one of the structures, then the capacitance will change. Add some circuitry to convert from capacitance to voltage, and you will get an accelerometer. There are even more methods, including use of the piezoresistive effect, hot air bubbles, and light. When the gyroscope is applied with external torques or rotations about the given axis, the orientation can be measured by a precession phenomenon. When an object rotating about an axis is applied with external torque along a direction perpendicular to the rotational axis, the precession occurs.| https://www.google.com/search?q=gyroscope+working+principle&oq=gyrosc&aqs=chrome.1.69i59l2j69i57j69i61j0l2.9964j0j4&sourceid=chrome&ie=UTF-8|
-|3|-|Texas instruments dual H-bridge motor drivers L293D|When the motor is directly connected to the o/p of the above ICs then, they might damaged. To overcome this problem, a motor control circuit is required, which can act as a bridge between the above motors and ICs (integrated circuits). | https://www.elprocus.com/h-bridge-motor-control-circuit-using-l293d-ic |
-|4|3.7v LiPo battery and 9v battery|-|A battery works on the oxidation and reduction reaction of an electrolyte with metals. ... As a result of the oxidation reaction, one electrode gets negatively charged called cathode and due to the reduction reaction, another electrode gets positively charged called anode. |https://www.electrical4u.com/battery-working-principle-of-batteries/  |
-
-# [8] Gesture controlled room lights:
-
-![](https://user-images.githubusercontent.com/47135294/52226143-27f32480-28d2-11e9-87ca-4b531b0d2548.jpg)
-
-|sl.no|mechanical component |electrical components| working principle|links|images|
-|-----|-------------------|------------------|----------------------------------------|-------------|-----------------|
-|1|-|Arduino UNO|This is a microcontroller that recieves the data from the PIR sensor and sends output signals accordingly to the motor driver|https://www.electronicshub.org/automatic-room-lights-using-arduino-pir-sensor/|![](https://user-images.githubusercontent.com/47135294/52224065-1b200200-28cd-11e9-9bbd-339eaa593097.png)|
-|2|-|PIR sensor|PIR stands for Passive InfraRed which means that this sensor does not actually emit infrared radiations it just senses the radiations coming from other objects. Any object that is above -273 degrees Celsius(absolute zero) emits infrared rays. The PIR sensor can have a range of 7 metres and a viewing angle of 110 degrees|https://www.electronicshub.org/automatic-room-lights-using-arduino-pir-sensor/|![](https://user-images.githubusercontent.com/47135294/52224717-b36ab680-28ce-11e9-8143-ce9dbb3364f6.png)|
-|3|-|Relay module|The relay is the device that open or closes the contacts to cause the operation of the other electric control. It detects the undesirable condition with an assigned area and gives the commands to the circuit breaker to disconnect the affected area through ON or OFF|https://www.electronicshub.org/automatic-room-lights-using-arduino-pir-sensor/|![](https://user-images.githubusercontent.com/47135294/52224830-02b0e700-28cf-11e9-956f-14ee3926a72d.png)|
-
-## Working:
- Initially, when there is no human movement, the PIR Sensor doesn’t detect any person and its OUT pin stays LOW. As the person enters the room, the change in infrared radiation in the room is detected by the PIR Sensor.
-As a result, the output of the PIR Sensor becomes HIGH. Since the Data OUT of the PIR Sensor is connected to Digital Pin 8 of Arduino, whenever it becomes HIGH, Arduino will activate the relay by making the relay pin LOW (as the relay module is an active LOW module).
-This will turn the Light ON. The light stays turned ON as long as there is movement in front of the sensor.
-If the person takes a nap or leaves the room, the IR Radiation will become stable (there will be no change) and hence, the Data OUT of the PIR Sensor will become LOW. This in turn will make the Arduino to turn OFF the relay (make the relay pin HIGH) and the room light will be turned OFF.
-
-## Applications:
-  A few applications of the Automatic Room Lights concept. Some of them are:  
-Garage Lights
-Bathroom Lights
-Hand Dryers
-Toilet Flushers
-Security Lights
 
 
 
