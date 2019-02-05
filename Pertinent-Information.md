@@ -278,6 +278,14 @@ Different applications will have different requirements.Below are some of its ap
 
 [18] https://www.electronicshub.org/automatic-door-opener-using-arduino/
 
+[19]  https://www.electronicshub.org/hand-gesture-controlled-robot/
+
+[20] https://www.electronicshub.org/hand-gesture-controlled-robot/ 
+
+[21]
+
+[22]
+
 [19] https://www.hackster.io/joaquim_silveira/gestured-controlled-smart-home-871ddf
 
 [20] https://www.electronicshub.org/automatic-room-lights-using-arduino-pir-sensor/
