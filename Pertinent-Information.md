@@ -17,9 +17,12 @@ Gesture based robots can use different technologies viz. _Accelerometer based se
 
 ***
 ## 1. Gesture Controlled Face Recognition
-![](https://support.apple.com/library/content/dam/edam/applecare/images/en_US/iOS/ios12-iphone-x-face-id-hero.jpg)
+
+![Fig 1.1 Gesture Controlled Face Recognition [2]](https://support.apple.com/library/content/dam/edam/applecare/images/en_US/iOS/ios12-iphone-x-face-id-hero.jpg)
 
 Fig 1.1 Gesture Controlled Face Recognition [2]
+
+
 
 |Sl.No.| __Electronic__ components used|Working principle identified|Links|remarks|
 |------|---------------------------------------------------------------------------------|----|---|---|
