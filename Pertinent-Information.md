@@ -121,14 +121,13 @@ Fig 21 Prototype of gesture controlled mouse
 
 # Introduction
 
-They are UAVs (Unmanned Aerial Vehicles). However, they are more commonly known as drones.Drones are used in situations where manned flight is considered too risky or difficult. They provide troops with a 24-hour "eye in the sky", seven days a week. Each aircraft can stay aloft for up to 17 hours at a time, loitering over an area and sending back real-time imagery of activities on the ground[6.1].
+They are UAVs (Unmanned Aerial Vehicles). However, they are more commonly known as drones.Drones are used in situations where manned flight is considered too risky or difficult. They provide troops with a 24-hour "eye in the sky", seven days a week. Each aircraft can stay aloft for up to 17 hours at a time, loitering over an area and sending back real-time imagery of activities on the ground[24].
 
 ![](http://techstartups.com/wp-content/uploads/2017/02/Handrone-on-TechStartups.com_.png)
-
-
+fig 5.1 gesture controlled drone[25]
 
 # Working principle:
-An accelerometer will be fixed over on the hand that will detect the movement of the body, then it sends the signal to the microcontroller. That signal will be sent to the drone with the help of telemetry.[6.3]
+An accelerometer will be fixed over on the hand that will detect the movement of the body, then it sends the signal to the microcontroller. That signal will be sent to the drone with the help of telemetry.[26]
 
 | Sl.no | Electronic Component | Working principle | Link | Mechanical component | Working Principle | Links |
 |-----|--------------------|-----------------|----|--------------------|-----------------|-----|
@@ -144,13 +143,15 @@ An accelerometer will be fixed over on the hand that will detect the movement of
 An agricultural drone by Agridrones that can carry up to 25Kg. Certified by the Civil Aviation Authority of Israel.
 An  drone is an unmanned aerial vehicle applied to farming in order to help increase crop production and monitor crop growth. Sensors and digital imaging capabilities can give farmers a richer picture of their fields. This information may prove useful in improving crop yields and farm efficiency.
 
-Agricultural drones let farmers see their fields from the sky. This bird's-eye view can reveal many issues such as irrigation problems, soil variation, and pest and fungal infestations. Multispectral images show a near-infrared view as well as a visual spectrum view. The combination shows the farmer the differences between healthy and unhealthy plants, a difference not always clearly visible to the naked eye. Thus, these views can assist in assessing crop growth and production[6.4]they are extensively used in military systems and construction etc.
+Agricultural drones let farmers see their fields from the sky. This bird's-eye view can reveal many issues such as irrigation problems, soil variation, and pest and fungal infestations. Multispectral images show a near-infrared view as well as a visual spectrum view. The combination shows the farmer the differences between healthy and unhealthy plants, a difference not always clearly visible to the naked eye. Thus, these views can assist in assessing crop growth and production.they are extensively used in military systems and construction etc.[27]
 
 # 6. Gesture  controlled car
 
-In this application the car motion is regulated through gestures. See more here https://youtu.be/rejZmqRrKMc [7.1]
+In this application the car motion is regulated through gestures[28]. See more here https://youtu.be/rejZmqRrKMc [29]
 
 ![](https://i.ytimg.com/vi/rejZmqRrKMc/maxresdefault.jpg)
+
+FIG 6.1 gesture controlled car[30]
 
 |sl.no|electronic component|mechanical component|working principle|link|
 |-----|--------------------|--------------------|-----------------|----| 
@@ -286,13 +287,19 @@ Different applications will have different requirements.Below are some of its ap
 
 [23]  https://www.elprocus.com/wp-content/uploads/2015/10/Accelerometer.jpg
 
+[24]https://www.bbc.com/news/world-south-asia-10713898
 
+[25]https://techstartups.com/2017/02/21/handrone-gesture-controlled-drone/
 
+[26]https://www.skyfilabs.com/project-ideas/gesture-controlled-drone
 
+[27]https://en.wikipedia.org/wiki/Agricultural_drone
 
+[28]https://www.roboversity.com/resources/What-is-gesture-based-robots
 
+[29]https://youtu.be/rejZmqRrKMc
 
-
+[30]https://www.youtube.com/watch?v=rejZmqRrKMc
 
 [19] https://www.hackster.io/joaquim_silveira/gestured-controlled-smart-home-871ddf
 
