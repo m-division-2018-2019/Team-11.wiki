@@ -1,5 +1,3 @@
-![](https://www.google.com/imgresimgurl=https%3A%2F%2Fwww.menkind.co.uk%2Fmedia%2Fcatalog%2Fproduct%2Fcache%2F4bfa87906ad51e03f514746895e87cfe%2Fm%2Fo%2Fmotion-drone1b-1000x1000.jpg&imgrefurl=https%3A%2F%2Fwww.menkind.co.uk%2Fmotion-control-drone&docid=m2mzaTmJ51P32M&tbnid=bHlUuQ1IE6wnJM%3A&vet=10ahUKEwiSmdee-p7gAhUPWX0KHR90AUwQMwhAKAAwAA..i&w=550&h=550&bih=577&biw=1366&q=gesture%20controlled%20drone%20uses&ved=0ahUKEwiSmdee-p7gAhUPWX0KHR90AUwQMwhAKAAwAA&iact=mrc&uact=8) 
-
  #  Gesture controlled bot
  ## Introduction
  A _gesture controlled robot_ is a kind of robot which functions depending upon the signals given through hand gestures.Here one only needs to move  hand to _control_ robot._Interacting_ with the devices in 3Dspace is a special,almost a surreal kind of feeling and applications for gesture based input are limitless.    
@@ -89,26 +87,26 @@ When the PIR Sensor detects any motion, its D out Pin will become HIGH. This pin
 
 ![](https://www.electronicshub.org/wp-content/uploads/2015/12/Hand-Gesture-Controlled-Robot-Image-4.jpg)
 
- Fig [3.1] - **Transmitter Block Diagram** 
+ Fig [19] - **Transmitter Block Diagram** 
 
 
 ![](https://www.electronicshub.org/wp-content/uploads/2015/12/Hand-Gesture-Controlled-Robot-Image-5.jpg) 
 
-Fig [3.2] - **Receiver Block Diagram**
+Fig [20] - **Receiver Block Diagram**
 
 ***
 ## 4. Gesture controlled mouse
 
 ![](http://www.circuitstoday.com/wp-content/uploads/2017/11/Air-Mouse-Circuit-Using-Arduino-Accelerometer.jpg)
 
-Fig 4.1 Prototype of gesture controlled mouse
+Fig 21 Prototype of gesture controlled mouse
 
 |Sl.No|  _Electronic_ components used| _Mechanical_ Components used | Image | Specification | Working principle identified|Links|
 |-----|---------------------------------------|----------------------------|-|----|---|---|
-|1.|  Arduino | - | ![](http://www.circuitstoday.com/wp-content/uploads/2018/02/Arduino-Nano-Pinout-1024x544.jpg)Fig [4.2] | Nano and Leonardo| Arduino Nano recieves data from accelerometer and Arduino Leonardo transmits the data | http://www.circuitstoday.com/gesture-controlled-mouse-air-mouse-using-arduino-accelerometer    | 
+|1.|  Arduino | - | ![](http://www.circuitstoday.com/wp-content/uploads/2018/02/Arduino-Nano-Pinout-1024x544.jpg)Fig [22] | Nano and Leonardo| Arduino Nano recieves data from accelerometer and Arduino Leonardo transmits the data | http://www.circuitstoday.com/gesture-controlled-mouse-air-mouse-using-arduino-accelerometer    | 
 |2.|RF Module|- | | ASK433 | Accelerometer sends the data through RF Communication and sends it to Arduino Nano. | https://www.electronicshub.org/hand-gesture-controlled-robot/ed. |                                
 |3.| Resistor| - | | |Ohm's Law:the current through a conductor between two points is directly proportional to the voltage across the two points.|https://en.wikipedia.org/wiki/Ohm%27s_law |
-|4.| - | Accelerometer  |  ![](https://www.elprocus.com/wp-content/uploads/2015/10/Accelerometer.jpg)Fig [4.3]   | MPU6050 |At any point in space according to equivalence principle there exist a local inertial frame and an accelerometer measures the acceleration relative to that frame|https://en.wikipedia.org/wiki/Accelerometer|
+|4.| - | Accelerometer  |  ![](https://www.elprocus.com/wp-content/uploads/2015/10/Accelerometer.jpg)Fig [23]   | MPU6050 |At any point in space according to equivalence principle there exist a local inertial frame and an accelerometer measures the acceleration relative to that frame|https://en.wikipedia.org/wiki/Accelerometer|
 ***
 
 
@@ -282,9 +280,19 @@ Different applications will have different requirements.Below are some of its ap
 
 [20] https://www.electronicshub.org/hand-gesture-controlled-robot/ 
 
-[21]
+[21] http://www.circuitstoday.com/wp-content/uploads/2017/11/Air-Mouse-Circuit-Using-Arduino-Accelerometer.jpg
 
-[22]
+[22] http://www.circuitstoday.com/wp-content/uploads/2018/02/Arduino-Nano-Pinout-1024x544.jpg
+
+[23]  https://www.elprocus.com/wp-content/uploads/2015/10/Accelerometer.jpg
+
+
+
+
+
+
+
+
 
 [19] https://www.hackster.io/joaquim_silveira/gestured-controlled-smart-home-871ddf
 
