@@ -10,10 +10,10 @@ Gesture based robots can use different technologies viz. _Accelerometer based se
 2. Gesture controlled automatic door opening system                                               
 3. Hand gesture controlled robot for military purpose
 4. Gesture controlled mouse
-5. Gesture based smart home
-6. Gesture based drone
-7. Gesture based car
-8. 
+5. Gesture based drone
+6. Gesture based car
+7. Gesture Controlled Room Lights
+8. Gesture Controlled Robot arm
 
 ***
 ## 1. Gesture Controlled Face Recognition
@@ -301,11 +301,11 @@ Different applications will have different requirements.Below are some of its ap
 
 [30]https://www.youtube.com/watch?v=rejZmqRrKMc
 
-[19] https://www.hackster.io/joaquim_silveira/gestured-controlled-smart-home-871ddf
+[31] https://www.hackster.io/joaquim_silveira/gestured-controlled-smart-home-871ddf
 
-[20] https://www.electronicshub.org/automatic-room-lights-using-arduino-pir-sensor/
+[32] https://www.electronicshub.org/automatic-room-lights-using-arduino-pir-sensor/
 
-[21]  https://www.hackster.io/joaquim_silveira/gestured-controlled-smart-home-871ddf
+[33]  https://www.hackster.io/joaquim_silveira/gestured-controlled-smart-home-871ddf
 
-[22] https://www.electronicshub.org/automatic-room-lights-using-arduino-pir-sensor/
+[34] https://www.electronicshub.org/automatic-room-lights-using-arduino-pir-sensor/
 
