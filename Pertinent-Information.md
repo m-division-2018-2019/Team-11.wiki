@@ -166,7 +166,7 @@ FIG 6.1 gesture controlled car[30]
 # [7] Gesture controlled room lights:
 
 ![](https://user-images.githubusercontent.com/47135294/52226143-27f32480-28d2-11e9-87ca-4b531b0d2548.jpg)
- fig 7.1
+ fig 7.1 [34]
 
 |sl.no|mechanical component |electrical components| working principle|links|images|
 |-----|-------------------|------------------|----------------------------------------|-------------|-----------------|
@@ -199,7 +199,7 @@ Security Lights
  |3|-|DC motor|Whenever an current carrying conductor is placed in a conductor,it experiences a mechanical force|    https://www.hackster.io/joaquim_silveira/gestured-controlled-smart-home-871ddf|![](https://user-images.githubusercontent.com/47135294/52180730-05003c00-2810-11e9-8663-257a36b57290.png)
 
   ![](https://user-images.githubusercontent.com/47135294/52181044-4ba36580-2813-11e9-8bad-3fecbbeaee46.gif)
-  fig 8.1
+  fig 8.1 [33]
 
 ## INTRODUCTION:
 The term robot is coming from Czech word robota,which means,"forced labour".Most common manufacturing robot is the robotic Arm,which is a mechanical arm,usually programmable which perform the same function or similar to the human arm.The robotic arm usually made up of seven metal segment,joined by six joints.An industrial robot with six joints closely resembles a human arm and it is equivalent of a shoulder,an elbow,and a wrist.
@@ -210,23 +210,23 @@ The robotic arm can be characterized into 6 major categories based on mechanical
 ## [1] Cartesian robot:
   It has three joints which coincide with standard X-Y-Z Cartesian axes.
 ![](https://user-images.githubusercontent.com/47135294/52213035-f3707000-28b3-11e9-9e5f-b41169008201.png)
- fig 8.2
+ fig 8.2 [32]
 ## [2] Cylindrical robot:
   It has a number of joints that rotate on cylindrical axes,which rotate on one fixed rod.
 ![](https://user-images.githubusercontent.com/47135294/52213314-d4bea900-28b4-11e9-9cec-efd3ae13c5a9.png)
- fig 8.3
+ fig 8.3 [32]
 ## [3] Spherical or polar arm:
  They are those with joints that allow it full rotation throughout a spherical range.
 ![](https://user-images.githubusercontent.com/47135294/52213647-ad1c1080-28b5-11e9-9a8f-31e0b3bd0adf.png)
- fig 8.4
+ fig 8.4 [32]
 ## [4] SCARA robot:
  These robots have two parallel rotary joints to allow full movement throughout a plane,typically for pick and place work.
 ![](https://user-images.githubusercontent.com/47135294/52213860-49461780-28b6-11e9-8e4f-e345c662cd7d.png)
-fig 8.5
+fig 8.5 [32]
 ## [5] Articulated robots:
  Most commonly used configuration because of their flexibility in reaching any part of the working envelope.Mostly used in such complex application as welding,drilling and soldering operations.
 ![](https://user-images.githubusercontent.com/47135294/52214339-662f1a80-28b7-11e9-9bda-79e65fd97f07.jpg)
-fig 8.6
+fig 8.6 [32]
 ## Applications:
  Robotic arms are typically used for industrial applications.The application is the type of work robot is designed to do.
 Different applications will have different requirements.Below are some of its applications:
@@ -313,7 +313,7 @@ Different applications will have different requirements.Below are some of its ap
 
 [31] https://www.hackster.io/joaquim_silveira/gestured-controlled-smart-home-871ddf
 
-[32] https://www.electronicshub.org/automatic-room-lights-using-arduino-pir-sensor/
+[32] https://www.quora.com/What-are-the-applications-of-a-robotic-arm
 
 [33]  https://www.hackster.io/joaquim_silveira/gestured-controlled-smart-home-871ddf
 
