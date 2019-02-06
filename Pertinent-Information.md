@@ -71,7 +71,7 @@ Fig 2.1 Gesture controlled automatic door opening system [12]
 
 ### Final Word
 
-When the PIR Sensor detects any motion, its D out Pin will become HIGH. This pin is connected to the Arduino which will detect this HIGH Signal and understands that a person is approaching the door. Arduino then activates the L298N Motor Driver module to open the door. After some time the Arduino will once again activate the Motor Drive to close the door. The delay in the door closing can be programmed. And if a person is between the gates then the doors detect that and reopen.The estimated cost of building this prototype is around 2000 rupees.
+When the PIR Sensor detects any motion, its D out Pin will become HIGH. This pin is connected to the Arduino which will detect this HIGH Signal and understands that a person is approaching the door. Arduino then activates the L298N Motor Driver module to open the door. After some time the Arduino will once again activate the Motor Drive to close the door. The delay in the door closing can be programmed. And if a person is between the gates then the doors detect that and reopen.
 
 ***
 ##  3. Hand gesture controlled robot for military purpose
