@@ -1,5 +1,5 @@
 ### Designers: 
-* Sneha Majjiguda
+* Sneha Majjigudda
 * Sushma Gummadi
 * Suprit Chinchansur
 * Sumit kumar singh
