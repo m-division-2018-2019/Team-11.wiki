@@ -48,8 +48,8 @@ Step 1: Prepare a list of design objectives
 
 |Sl no.|Objectives|
 |-|-|
-|1| Weight should be distributed well so its stable and doesn't topple easily|
-|2| Should be able to run on smooth and rough surfaces|
+|1| it should not topple easily|
+|2| Should be able to move on smooth and rough surfaces|
 |3| Should be able to damage other bots|
 |4| It should look good |
 |5| It should be agile and fast|
@@ -61,7 +61,7 @@ Priority among various objectives is set through a technique called Pair-wise Co
 |Objectives|Safety|Durable|Ease of use|Affordable|Total|
 |----------|----|----|----|---|--|
 |Agile and fast| **** |1|1|1|3|
-|Run on smooth and rough surfaces|0| **** |0|1|1|
+|move on smooth and rough surfaces|0| **** |0|1|1|
 |Stable and doesn't topple easily|0|1| **** |1|2|
 |Good looks|0|0|0| **** |0|
 
@@ -88,21 +88,23 @@ Make a war bot. It should be fast and agile. It should not topple easily on bein
 1. Bot should cost less than Rs.6000.
 2. The dimensions of the bot should not be more than 2 m x 1.5 m x  1.2 m.
 3. The bot should be able to show all the functions before the 4th of May,2019.
+4. The bot should be able to be operated from upto a minimum of 2 m.   
+5. The bot should be able to attain a speed of 5 cm per second.
 
 ## Problem definition version 1.2
 
-Make a war bot. It should be fast and agile. It should not topple easily on being hit by another bot. The bot should be able to handle smooth and rough surfaces. It should be aesthetically pleasing as well. The bot should not cost more than 6000 rupees. It should not be more than 2 m x 1.5 m x  1.2 m in dimension. The war bot needs to be able to show all functions before 4th of May, 2019.
+Make a war bot. It should be fast and agile. It should not topple easily on being hit by another bot. The bot should be able to handle smooth and rough surfaces. It should be aesthetically pleasing as well. The bot should not cost more than 6000 rupees. It should not be more than 2 m x 1.5 m x  1.2 m in dimension. The war bot needs to be able to show all functions before 4th of May, 2019. The bot should be able to be operated from upto a minimum of 2 m. The bot should be able to attain a speed of 5 cm per second.
 
 ***
 
 ### 3. Establish Functions 
 
 1. It should be gesture controlled.
-2. It should have a weapon to hit the other bots with.
-3. Should have a mechanism to topple other bots.
-4. Should have a chopping mechanism to cut through the other bot.
-5. Should have a hard covering to protect it's components and defend itself.
+2. It should be able to hit the other bots.
+3. Should be able to topple other bots.
+4. Should be able to cut the other bot.
+5. Should be able to defend itself.
 
 ## Problem Definition Version 1.3
 
-Make a war bot. It should be fast and agile. It should not topple easily on being hit by another bot. The bot should be able to handle smooth and rough surfaces. It should be aesthetically pleasing as well. The bot should not cost more than 6000 rupees. It should not be more than  2 m x 1.5 m x  1.2 m in dimension. The war bot needs to be ready before 4th of May, 2019. The bot should be gesture controlled. It should have a weapon to damage the other bots. The easiest way to defeat a bot is to topple them. So the bot should have a mechanism to topple the opponent. It should have a chopping mechanism to cut through the other bot. The bot should have a hard covering to protect it's component and defend itself.
+Make a war bot. It should be fast and agile. It should not topple easily on being hit by another bot. The bot should be able to handle smooth and rough surfaces. It should be aesthetically pleasing as well. The bot should not cost more than 6000 rupees. It should not be more than  2 m x 1.5 m x  1.2 m in dimension. The war bot needs to be ready before 4th of May, 2019. The bot should be able to be operated from upto a minimum of 2 m. The bot should be able to attain a speed of 5 cm per second. The bot should be gesture controlled. It should be able to hit other bots. It should be able to topple the other bots. The bot should be able to cut the other bots. the bot should be able to defend itself. 
