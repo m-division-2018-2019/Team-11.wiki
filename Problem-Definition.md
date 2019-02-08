@@ -86,12 +86,12 @@ Make a war bot. It should be fast and agile. It should not topple easily on bein
 ### 2. Identify the constraints 
 
 1. Bot should cost less than Rs.6000 to make.
-2. The dimensions of the bot should not be more than 1 feet x 1 feet x  1 feet.
+2. The dimensions of the bot should not be more than 2 m x 1.5 m x  1.2 m.
 3. The bot should be able to show all the functions before the 4th of May,2019.
 
 ## Problem definition version 1.2
 
-Make a war bot. It should be fast and agile. It should not topple easily on being hit by another bot. The bot should be able to handle smooth and rough surfaces. It should be aesthetically pleasing as well. The bot should not cost more than 6000 rupees. It should be 1 feet x 1 feet x  1 feet. The war bot needs to be able to show all functions before 4th of May, 2019.
+Make a war bot. It should be fast and agile. It should not topple easily on being hit by another bot. The bot should be able to handle smooth and rough surfaces. It should be aesthetically pleasing as well. The bot should not cost more than 6000 rupees. It should be not be more than 2 m x 1.5 m x  1.2 m in dimension. The war bot needs to be able to show all functions before 4th of May, 2019.
 
 ***
 
@@ -105,4 +105,4 @@ Make a war bot. It should be fast and agile. It should not topple easily on bein
 
 ## Problem Definition Version 1.3
 
-Make a war bot. It should be fast and agile. It should not topple easily on being hit by another bot. The bot should be able to handle smooth and rough surfaces. It should be aesthetically pleasing as well. The bot should not cost more than 6000 rupees. It should be 1 feet x 1 feet x  1 feet. The war bot needs to be ready before 4th of May, 2019. The bot should be gesture controlled. It should have a weapon to damage the other bots. The easiest way to defeat a bot is to topple them. So the bot should have a mechanism to topple the opponent. It should have a chopping mechanism to cut through the other bot. The bot should have a hard covering to protect it's component and defend itself.
+Make a war bot. It should be fast and agile. It should not topple easily on being hit by another bot. The bot should be able to handle smooth and rough surfaces. It should be aesthetically pleasing as well. The bot should not cost more than 6000 rupees. It should not be more than  2 m x 1.5 m x  1.2 m in dimension. The war bot needs to be ready before 4th of May, 2019. The bot should be gesture controlled. It should have a weapon to damage the other bots. The easiest way to defeat a bot is to topple them. So the bot should have a mechanism to topple the opponent. It should have a chopping mechanism to cut through the other bot. The bot should have a hard covering to protect it's component and defend itself.
