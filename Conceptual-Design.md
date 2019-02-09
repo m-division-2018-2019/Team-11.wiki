@@ -7,6 +7,8 @@ Make a war bot. It should be fast and agile. It should not topple easily on bein
 |gesture|movement|
 |power supply|heat and vibration|
 
+![](https://github.com/m-division-2018-2019/Team-11/blob/master/blackbox.jpeg)
+
 ## Task 2.3 List the functions of system.
 1.It should be gesture controlled.
 
