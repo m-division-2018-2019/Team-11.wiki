@@ -9,15 +9,25 @@ Make a war bot. It should be fast and agile. It should not topple easily on bein
 
 ## Task 2.3 List the functions of system.
 1.It should be gesture controlled.
+
 2.It should topple other bots.
+
 3.It should hit other bots.
+
 4.It should chop other bots.
+
 5.It should defend itself.
+
 6.It should communicate with the user whose inputting the gestures.
+
 
 ## Task 2.3.2:Write the glass box representation of the system in terms of functional blocks .
 
 
+## Task 2.4: Complete the morphological chart by exploring the other alternatives means of achieving the functions.
+|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
+|---------|------|------|------|------|
+ 
 
 
  
