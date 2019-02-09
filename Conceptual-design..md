@@ -1,7 +1,7 @@
 # Task 2.1: Problem definition
 Make a war bot. It should be fast and agile. It should not topple easily on being hit by another bot. The bot should be able to handle smooth and rough surfaces. It should be aesthetically pleasing as well. The bot should not cost more than 6000 rupees. It should not be more than 2 m x 1.5 m x 1.2 m in dimension. The war bot needs to be ready before 4th of May, 2019. The bot should be able to be operated from upto a minimum of 2 m. The bot should be able to attain a speed of 5 cm per second. The bot should be gesture controlled. It should be able to hit other bots. It should be able to topple the other bots. The bot should be able to cut the other bots. The bot should be able to defend itself.
 
-# Task 2.2:List the inputs and outputs of the system
+# Task 2.2:List the inputs and outputs of the system and represent black box model.
 |Input|Output|
 |-----|------|
 |gesture|movement|
