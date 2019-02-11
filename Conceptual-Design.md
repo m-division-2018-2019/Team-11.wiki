@@ -29,12 +29,11 @@ Make a war bot. It should be fast and agile. It should not topple easily on bein
 ## Task 2.4: Complete the morphological chart by exploring the other alternatives means of achieving the functions.
 |Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |---------|------|------|------|------|
-|Gesture  | Haptic sensor |Flux sensing |infrared gesture sensing|microsoft kinect|
+|Gesture  | Haptic sensor |Flux sensing |infrared gesture sensor|microsoft kinect|
 |Communication| RF Module | Wifi | Bluetooth | GSM |
 |Topple | Fork | Inclined platform| Claw| Cylindrical Actuator |
-|Chop| Axe | Rotating gear| Rotating blades||
-|Defend |Rotating blades |produting na
-ils| Water sprinkler |memory foam|
+|Chop| Axe | Rotating gear| Rotating blades|chain saw|
+|Defend |Rotating blades |produting nails| Water sprinkler |memory foam|
  
 
 
