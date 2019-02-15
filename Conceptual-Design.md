@@ -22,13 +22,11 @@ Make a war bot. It should be fast and agile. It should not topple easily on bein
 
 6.It should communicate with the user whose inputting the gestures.
 
-
- ![](https://github.com/m-division-2018-2019/Team-11/blob/master/function%20tree.jpeg?raw=true)
-
+![](https://github.com/m-division-2018-2019/Team-11/blob/master/TREE.jpeg?raw=true)
+ 
 ## Task 2.3.2:Write the glass box representation of the system in terms of functional blocks .
 
 
-![Glass Box](https://github.com/m-division-2018-2019/Team-11/blob/master/Screenshot%20(8).png)
 
 ## Task 2.4: Complete the morphological chart by exploring the other alternatives means of achieving the functions.
 |Functions|Mean 1|Mean 2|Mean 3|Mean 4|
