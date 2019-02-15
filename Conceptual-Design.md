@@ -10,17 +10,16 @@ Make a war bot. It should be fast and agile. It should not topple easily on bein
 ![](https://github.com/m-division-2018-2019/Team-11/blob/master/blackbox.jpeg)
 
 ## Task 2.3 List the functions of system.
+
 1.It should be gesture controlled.
 
 2.It should topple other bots.
 
-3.It should hit other bots.
+3.It should damage other bots.
 
-4.It should chop other bots.
+4.It should defend itself.
 
-5.It should defend itself.
 
-6.It should communicate with the user whose inputting the gestures.
 
 ![](https://github.com/m-division-2018-2019/Team-11/blob/master/TREE.jpeg?raw=true)
  
@@ -35,7 +34,7 @@ Make a war bot. It should be fast and agile. It should not topple easily on bein
 |Communication| RF Module | Wifi | Bluetooth | GSM |
 |Topple | Fork | Inclined platform| Claw| Cylindrical Actuator |
 |hit| Axe | Rotating gear| Rotating blades|chain saw|
-|Defend |spikes |produting nails| Water sprinkler |memory foam|
+|Defend |spikes |protruding nails| Water sprinkler |memory foam|
  
 
 
