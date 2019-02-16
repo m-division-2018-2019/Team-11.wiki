@@ -21,10 +21,11 @@
 
 |DESIGN IDEA NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
 |---------------|---------|-----------|-------------|
-| |fast and agile| | | |
-| |move on smooth and rough surfaces| | | |
-| |should not topple easily| | | |
-| |good looks| | | |
+|2 |fast and agile|+10 |Because its a four wheel drive. | 
+|2 |move on smooth and rough surfaces| -8|Belt is better than wheel. | 
+|2|should not topple easily|+18 | Because its much heavier.| 
+|2 |good looks|+7 |It looks aggresive.| 
+
 
 
 |DESIGN IDEA NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
