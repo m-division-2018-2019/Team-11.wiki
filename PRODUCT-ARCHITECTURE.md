@@ -30,16 +30,10 @@
 
 |DESIGN IDEA NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
 |---------------|---------|-----------|-------------|
-| |fast and agile| | | |
-| |move on smooth and rough surfaces| | | |
-| |should not topple easily| | | |
-| |good looks| | | |
+|3 |fast and agile|-10 |As less number of actuators are used. | 
+|3 |move on smooth and rough surfaces| -8|Belt is better than wheels. | 
+|3|should not topple easily|-9 |because of higher centre of gravity. | 
+|3|good looks|-7 |It looks less aggressive. | 
 
 
-|DESIGN IDEA NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
-|---------------|---------|-----------|-------------|
-| |fast and agile| | | |
-| |move on smooth and rough surfaces| | | |
-| |should not topple easily| | | |
-| |good looks| | | |
- 
+
