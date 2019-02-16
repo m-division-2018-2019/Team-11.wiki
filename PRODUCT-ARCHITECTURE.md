@@ -8,3 +8,37 @@
 |negative score|-|-18|-8|-34|- |
 |positive score|- |16|35|0|- |
 |Total|- |-2|27|-34|- |
+
+## The best idea selected is design idea 2.
+
+|DESIGN IDEA NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
+|---------------|---------|-----------|-------------|
+|1 |fast and agile|-10|Belt movement is quicker than wheel and pivot. | 
+|1 |move on smooth and rough surfaces|-8 |Belt can easily traverse over rough surfaces. | 
+|1 |should not topple easily|+9 |Because of the movable nature of upper part of bot. | 
+|1 |good looks|+7 |It looks clean. | 
+
+
+|DESIGN IDEA NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
+|---------------|---------|-----------|-------------|
+| |fast and agile| | | |
+| |move on smooth and rough surfaces| | | |
+| |should not topple easily| | | |
+| |good looks| | | |
+
+
+|DESIGN IDEA NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
+|---------------|---------|-----------|-------------|
+| |fast and agile| | | |
+| |move on smooth and rough surfaces| | | |
+| |should not topple easily| | | |
+| |good looks| | | |
+
+
+|DESIGN IDEA NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
+|---------------|---------|-----------|-------------|
+| |fast and agile| | | |
+| |move on smooth and rough surfaces| | | |
+| |should not topple easily| | | |
+| |good looks| | | |
+ 
