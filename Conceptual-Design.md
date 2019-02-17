@@ -25,7 +25,7 @@ Make a war bot. It should be fast and agile. It should not topple easily on bein
  
 ## Task 2.3.2:Write the glass box representation of the system in terms of functional blocks .
 
-
+![](https://github.com/m-division-2018-2019/Team-11/blob/master/glass_box.png)
 
 ## Task 2.4: Complete the morphological chart by exploring the other alternatives means of achieving the functions.
 |Functions|Mean 1|Mean 2|Mean 3|Mean 4|
