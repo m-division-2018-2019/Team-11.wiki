@@ -32,9 +32,8 @@ Make a war bot. It should be fast and agile. It should not topple easily on bein
 |---------|------|------|------|------|
 |Gesture  | Haptic sensor |Flux sensing |infrared gesture sensor|voice controlled|
 |Communication| RF Module | Wifi | Bluetooth | GSM |
-|Topple | Fork | Inclined platform| Claw| Cylindrical Actuator |
-|hit| Axe | Rotating gear| Rotating blades|chain saw|
-|Defend |spikes |protruding nails| Water sprinkler |memory foam|
+|Damage| Fork | Axe| Rotating blades| rotating cutter |
+|Defend |spikes |protruding nails| Water sprinkler |rotating gear|
  
 
 
