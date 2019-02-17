@@ -13,7 +13,7 @@ Make a war bot. It should be fast and agile. It should not topple easily on bein
 
 1.It should be gesture controlled.
 
-2.It should topple other bots.
+2.Should have omnidirectional motion
 
 3.It should damage other bots.
 
