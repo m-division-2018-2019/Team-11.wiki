@@ -30,11 +30,11 @@ Make a war bot. It should be fast and agile. It should not topple easily on bein
 ## Task 2.4: Complete the morphological chart by exploring the other alternatives means of achieving the functions.
 |Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |---------|------|------|------|------|
-|Gesture  | Haptic sensor(2) |Flux sensing(1) |infrared gesture sensor(3)|sound controlled(4)|
-|Communication| RF Module (2)| Wifi (1)| Bluetooth(4) | GSM(3) |
-|Movement|Wheels(2)|belt(4)|pivot(1)|Roller(3)|
-|Damage| Fork(2) | Axe(4)| Rotating blades(1)| rotating cutter(3) |
-|Defend |spikes(2) |protruding nails(3)| Water sprinkler(4) |rotating gear(1)|
+|Gesture  | Haptic sensor|Flux sensing |infrared gesture sensor|sound controlled|
+|Communication| RF Module | Wifi | Bluetooth | GSM|
+|Movement|Wheels|belt|pivot|Roller|
+|Damage| Fork| Axe| Rotating blades| rotating cutter |
+|Defend |spikes|protruding nails| Water sprinkler|rotating gear|
  
 ## Concept Designs
 
@@ -65,3 +65,9 @@ Make a war bot. It should be fast and agile. It should not topple easily on bein
 ![](https://lh3.googleusercontent.com/HHsby21wsgvzFZOU_1FZw-KTi27nzJSkIpuikj_dQC1gtAU70oBr3BWonDh-9wqj631Ssgf7GR7UgQjpHbstsCwrE9eadoGDmgghhU3SdAOuBO9kWMrMqa7Xs1ut0Ocz5KRObbh8fVS3RaTb7p85bH2mfo-Hh8Jgngyrgleb9em_7AZalEmf4lGyEE5iTPUuUSJGNTw677wCcZ7FZUP43K99AcZf6ry0SFUs-cyfvFcN8gPAXHwTCA76We2Nnc9F8iYK4eC3H3uTx_6DCRpL0u2P4KXUvjK4Xp9kHkMuRd9wVrZJnF2anDi2LMRHazbPpUT8jSCx9vWqqws7oGgiBxBsfwYYRc87rI6awGpNJWVMOcIvk_5NUwf3xpxS7-yJJr8L6F_P97y8XqZvN5Ry0dZy4FwcuK4S3_7aPRjndYo9-xQyLHY5jfsm27qcNax7TwdvPg_izE9wT_LZPYALmIuio1ME9-2HgL3f8SKfsbmoNU9JedPgBrccpP8KlGKJM45cfc_-_OCIB1jJNyS9VRCEuhEu0gsEjuSG1OBiBz6wJeOEDhXKzL6XgrXOj7nqQ1psjK6IpWB0_w8yll7ppFBXkjFKf09ruOIuViU78eQtFZlmobZ8-SYv5E40oYQFJ4KiNxXOvBBwczJpCwLtS_jJtWXz9rc=w1206-h904-no)
 
 ***
+
+### Design 5
+
+
+### Design 6
+
