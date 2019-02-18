@@ -25,7 +25,7 @@ Make a war bot. It should be fast and agile. It should not topple easily on bein
  
 ## Task 2.3.2:Write the glass box representation of the system in terms of functional blocks .
 
-![](https://github.com/m-division-2018-2019/Team-11/blob/master/glass_box.png)
+![](https://github.com/m-division-2018-2019/Team-11/blob/master/Screenshot%20(12).png)
 
 ## Task 2.4: Complete the morphological chart by exploring the other alternatives means of achieving the functions.
 |Functions|Mean 1|Mean 2|Mean 3|Mean 4|
@@ -33,8 +33,8 @@ Make a war bot. It should be fast and agile. It should not topple easily on bein
 |Gesture  | Haptic sensor|Flux sensing |infrared gesture sensor|sound controlled|
 |Communication| RF Module | Wifi | Bluetooth | GSM|
 |Movement|Wheels|belt|pivot|Roller|
-|Damage| Fork| Axe| Rotating blades| rotating cutter |
-|Defend |spikes|protruding nails| Water sprinkler|rotating gear|
+|Damage| Fork| Hammer| Rotating blades| Tesla Coils |
+|Defend |spikes on a belt|protruding nails| Water sprinkler|rotating gear|
  
 ## Concept Designs
 
@@ -66,12 +66,6 @@ Make a war bot. It should be fast and agile. It should not topple easily on bein
 
 ***
 
-### Design 5
-
-![](https://github.com/m-division-2018-2019/Team-11/blob/master/d1.jpeg)
-
-
-***
 
 
 
