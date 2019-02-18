@@ -70,6 +70,11 @@ Make a war bot. It should be fast and agile. It should not topple easily on bein
 
 ![](https://github.com/m-division-2018-2019/Team-11/blob/master/d1.jpeg)
 
+
+***
+
 ### Design 6
 
 ![](https://github.com/m-division-2018-2019/Team-11/blob/master/2d.jpeg)
+
+***
