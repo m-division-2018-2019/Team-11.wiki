@@ -49,8 +49,7 @@ Make a war bot. It should be fast and agile. It should not topple easily on bein
 
 ### Design 2
 
-![](https://lh3.googleusercontent.com/w1xqreRWTZDQikmETKbkc5vM_IeqdnjBBbSrJqsIW3YTes0nJtCugjL_wRnNDBQ44c67ZmHkvBqnfiy-1XqZcHZ2RvAMGQC0t4Aw14XdP0B0z8TZxvH4k4zZExOpeb5oh6HuY83IWrCK2R3XQp16u39TeAkguF_mk6ZMGeMOg1nKpb2v-Ywhlw_Ero6oSCbB_ziv3TqLaAOP6F7MoarAlL3m0vWEPBnfSPqVTjQe_JnjYCrB1hVEHAWZu-II5ETOG4tpUHKo1d1sdyUqs7QB9O0jGYXJCljGc1vkfSPBQYB7OBJstJ7O-cc59Mmr28TXgF4l1O8MC4QQEe4eQ6wjE2g8y2CeIaOal4Vsgm8Cex4nZAZCZoW4LV0EmmE_c3Qaov7IoUYoSzEs3Kvxfx5Gl6n9ZDQTeT1KOvJFXrMLtsazuYQ7sV9kf-24pTkhpmyN7yJqIPgViFBC7rge_ZvHejVv_LVhfqkWGBNVgW_7bLn6tmzTI8pPgNWF5W8Ud8ysjKH09YrQXPeWb0TvMSzTqzNW_LUfeLeuJ1BTF5H8ormwmFygbQnyPtAzF54nI4SPK8gYvgpW2L6uXFPIGwOSFDe7L8C4tqobNFuZIPnRXOPODOy0qg9ggWgrj4xHph9blEd1tegoF2CujoA0K5j_SUSLRkdpfd4=w1274-h904-no)
-
+![](https://github.com/m-division-2018-2019/Team-11/blob/master/d2.jpeg)
 
 ***
 
