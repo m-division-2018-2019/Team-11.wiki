@@ -16,40 +16,40 @@
 ## sub system 1:
 |interactions|sub system 2|sub system 3|sub system 4|
 |------------|------------|------------|------------|
-|energy interaction||||
-|data interaction||||
-|material interaction||||
-|spatial interaction||||
+|energy interaction|0|0|0|
+|data interaction|1|1|1|
+|material interaction|0|0|0|
+|spatial interaction|0|0|0|
 
 Explanation:
 
 ## sub system 2:
 |interactions|sub system 1|sub system 3|sub system 4|
 |------------|------------|------------|------------|
-|energy interaction||||
-|data interaction||||
-|material interaction||||
-|spatial interaction||||
+|energy interaction|0|1|1|
+|data interaction|1|0|0|
+|material interaction|0|0|0|
+|spatial interaction|0|1|1|
 
 Explanation:
 
 ## sub system 3:
 |interactions|sub system 1|sub system 2|sub system 4|
 |------------|------------|------------|------------|
-|energy interaction||||
-|data interaction||||
-|material interaction||||
-|spatial interaction||||
+|energy interaction|0|1|0|
+|data interaction|1|0|0|
+|material interaction|0|0|0|
+|spatial interaction|0|1|0|
 
 Explanation:
 
 ## sub system 4:
 |interactions|sub system 1|sub system 2|sub system 3|
 |------------|------------|------------|------------|
-|energy interaction||||
-|data interaction||||
-|material interaction||||
-|spatial interaction||||
+|energy interaction|0|1|0|
+|data interaction|1|0|0|
+|material interaction|0|0|0|
+|spatial interaction|0|1|0|
 
 Explanation:
 
