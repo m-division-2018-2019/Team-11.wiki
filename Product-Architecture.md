@@ -43,7 +43,7 @@ Explanation:
 
 Explanation:
 
-## sub system 4:
+## Sub system 4:
 |interactions|sub system 1|sub system 2|sub system 3|
 |------------|------------|------------|------------|
 |energy interaction|0|1|0|
