@@ -21,7 +21,7 @@ Design and build a bot suitable in war environment which is fast, agile and shou
 
 
 
-![](https://github.com/m-division-2018-2019/Team-11/blob/master/TREE.jpeg?raw=true)
+
  
 ## Task 2.3.2:Write the glass box representation of the system in terms of functional blocks .
 
