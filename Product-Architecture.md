@@ -13,7 +13,7 @@
 
 # Interaction details:
 
-## sub system 1:
+## Sub system 1:
 |interactions|sub system 2|sub system 3|sub system 4|
 |------------|------------|------------|------------|
 |energy interaction|0|0|0|
@@ -23,7 +23,7 @@
 
 Explanation:
 
-## sub system 2:
+## Sub system 2:
 |interactions|sub system 1|sub system 3|sub system 4|
 |------------|------------|------------|------------|
 |energy interaction|0|1|1|
@@ -33,7 +33,7 @@ Explanation:
 
 Explanation:
 
-## sub system 3:
+## Sub system 3:
 |interactions|sub system 1|sub system 2|sub system 4|
 |------------|------------|------------|------------|
 |energy interaction|0|1|0|
