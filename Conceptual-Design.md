@@ -31,14 +31,21 @@ Design and build a bot suitable in war environment which is fast, agile and shou
 ## Task 2.4: Complete the morphological chart by exploring the other alternatives means of achieving the functions.
 |Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |---------|------|------|------|------|
-|Gesture  | Haptic sensor|Flux sensing |infrared gesture sensor|sound controlled|
-|Movement|Wheels|belt|pivot|Roller|
+|Gesture  | Haptic sensor|Flux sensing |infrared gesture sensor|sound controlled sensor|
+|Movement|Wheel and belt|belt|pivot|Roller|
 |Damage| Fork| Hammer| Rotating blades| Tesla Coils |
 |Defend |spikes on a belt|protruding nails| Water sprinkler|rotating gear|
  
 ## Concept Designs
 
 ### Design 1
+
+|sl.no|components|
+|-----|----------|
+|1|flux sensor|
+|2|pivot|
+|3|rotating blades|
+|4|protruding nails|
 
 ![](https://lh3.googleusercontent.com/oGqnsgGAJNfVhkY779jwdlJt4lk_Aoj3HP28j1RcVw4osTQrPXQqKLem3S7Nv5_G-qdOHsp2KeVn_KSZC7IuQt2ERyTSN9HYpiL-14S_txHzdI5MYH2IU0vxB_9CTV6QTky-hjl-2_yzzewrQR0e__iThf-f96OW8jM_fg80gpb9gRr5lAzxv0erpv9JQ_5fypSihIolgmx3_GG2toF4DS9MIDUogXxwyEeTXyH8bXYhu_PC6vYnNrzmgybwa2T6VXytGhFULszEph0mFmaDJ9FpbXd0WuUJfhuFeAkeT9cJftYZoi2Dp4mwYvTze_B_VmDOGalcrhyDfzQrBjY16rfdWpBg0DN3L79Mtr56m2MM6Zo4B4agPitz6OZxAALaQzVqW2ZYRLOo02X0HbkXamgdTq9NjxakJ9C_gmLTaeYt6yVFGkYhfkLNDRnJwddYA0UztESGD2xSU1cNGSghNFZjBphBGt_1kfcnoAR5FON7SekomGCMtdrBKmfkWWhSy4UkqF5MZgbiOXceKS5Yp2XDCLQsOAq22uDz_t-WzfIX8QwdFix_qAFvlUoB2CsP3b9xA9qjQ71Gpn5D8COPwoNDA41WlMhaKwG-HxL8SVZrosgr1OHeUb0p9GfF-qOcifPW16bvzGy0HFuuO72kOy1wWei_8Gs=w1206-h904-no)
 
@@ -49,17 +56,38 @@ Design and build a bot suitable in war environment which is fast, agile and shou
 
 ### Design 2
 
+|sl.no|components|
+|-----|----------|
+|1|haptic sensor|
+|2|belt|
+|3|fork|
+|4|spikes on belt|
+
 ![](https://github.com/m-division-2018-2019/Team-11/blob/master/d2.jpeg)
 
 ***
 
 ### Design 3
 
+|sl.no|components|
+|-----|----------|
+|1|infrared gesture sensor|
+|2|roller|
+|3|tesla coils|
+|4|rotating gear|
+
 ![](https://lh3.googleusercontent.com/mR5hH7krpluhu9whhY-oev5xIgv3oXC_dVpnWY2IKTrM2-4wjVtcW7K1d1eCD-VaNjjk-vjTxJHRp1LEzoqAfhrjF4zjYj_77X9hVk7tz77mCDRLFojROHcHBHa8VTOwC4SiT_driuplAXfCD18Sz_Oz0mSPZy9M67Br6iuDb6CEiTw85M8A1ncJnttN9FkAMbbLRuKRqSpFpGEjPA2lzObk16mCXx-I6Y9naLzSbFjS-yTkydV_xXETrLrbqzGhgSx2yrxZIt6U6V040woZlCTpiDAw3-djpTs3chvWwkIDsLeyftYV_FwLrPFH8Qv3lsamk3Gat11nUc6PBPDs7ATL5yQemt-37TzBRUMXpexm19AIE6-snH7yJeFZgZfprhGQ824dlD2fnHy8f-nJeimE2glZMfaTs8wE04vZn1Sy7RKmQtlx_0ZmW6fwQBOeB1wlIqRjXQxUC_AyYd0zlARn1pYpMeRWtlFAwic-xY2820s08H7uTupy0GqXsT5XksJesOjR6MWGcrioJanY5IlVBl1VGyuBSo_GgK4QC04kLuIvXIWEiqpDZ5T-Qa3E5iIxIupv8jSZ6qrBhLf_kqOgrBbIz5Y_YWIntob4FRKUJ8bfpgKPUlURweRfjix9DYlHhf08GuUCFHUSvoUeEn1Xo4YBvW0=w1206-h904-no)
 
 ***
 
 ### Design 4
+
+|sl.no|components|
+|-----|----------|
+|1|sound controlled module|
+|2|wheel and belt|
+|3|hammer|
+|4|water sprinkler|
 
 ![](https://lh3.googleusercontent.com/HHsby21wsgvzFZOU_1FZw-KTi27nzJSkIpuikj_dQC1gtAU70oBr3BWonDh-9wqj631Ssgf7GR7UgQjpHbstsCwrE9eadoGDmgghhU3SdAOuBO9kWMrMqa7Xs1ut0Ocz5KRObbh8fVS3RaTb7p85bH2mfo-Hh8Jgngyrgleb9em_7AZalEmf4lGyEE5iTPUuUSJGNTw677wCcZ7FZUP43K99AcZf6ry0SFUs-cyfvFcN8gPAXHwTCA76We2Nnc9F8iYK4eC3H3uTx_6DCRpL0u2P4KXUvjK4Xp9kHkMuRd9wVrZJnF2anDi2LMRHazbPpUT8jSCx9vWqqws7oGgiBxBsfwYYRc87rI6awGpNJWVMOcIvk_5NUwf3xpxS7-yJJr8L6F_P97y8XqZvN5Ry0dZy4FwcuK4S3_7aPRjndYo9-xQyLHY5jfsm27qcNax7TwdvPg_izE9wT_LZPYALmIuio1ME9-2HgL3f8SKfsbmoNU9JedPgBrccpP8KlGKJM45cfc_-_OCIB1jJNyS9VRCEuhEu0gsEjuSG1OBiBz6wJeOEDhXKzL6XgrXOj7nqQ1psjK6IpWB0_w8yll7ppFBXkjFKf09ruOIuViU78eQtFZlmobZ8-SYv5E40oYQFJ4KiNxXOvBBwczJpCwLtS_jJtWXz9rc=w1206-h904-no)
 
