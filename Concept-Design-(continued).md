@@ -21,9 +21,9 @@
 |Should not topple easily|9|+|+|-|DATUM|
 |Move on smooth and rough surfaces|8|-|-|-|DATUM|
 |Good looks|7|+|+|-|DATUM|
-|negative score|-|-18|-8|-34|- |
+|negative score|-|-18|0|-34|- |
 |positive score|- |16|26|0|- |
-|Total|- |-2|18|-34|- |
+|Total|- |-2|26|-34|- |
 
 ## The best idea selected is design idea 2.
 
@@ -38,7 +38,7 @@
 |DESIGN IDEA NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
 |---------------|---------|-----------|-------------|
 |2 |fast and agile|+10 |Because its a four wheel drive. | 
-|2 |move on smooth and rough surfaces| -8|Belt is better than wheel. | 
+|2 |move on smooth and rough surfaces| 0|belt is good for all terrain movement. | 
 |2|should not topple easily|+18 | Because its much heavier.| 
 |2 |good looks|+7 |It looks aggresive.| 
 
