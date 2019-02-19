@@ -7,7 +7,7 @@
 
 ![](https://github.com/m-division-2018-2019/Team-11/blob/master/units.png)
 
-# Component Hirarchy
+# Component Hierarchy
 
 
 
