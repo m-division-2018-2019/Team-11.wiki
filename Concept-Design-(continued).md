@@ -19,7 +19,7 @@
 |----------|-----------|--------|--------|--------|--------|
 |Fast and agile|10|-|+|-|DATUM|
 |Should not topple easily|9|+|+|-|DATUM|
-|Move on smooth and rough surfaces|8|-|-|-|DATUM|
+|Move on smooth and rough surfaces|8|-|0|-|DATUM|
 |Good looks|7|+|+|-|DATUM|
 |negative score|-|-18|0|-34|- |
 |positive score|- |16|26|0|- |
