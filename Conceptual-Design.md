@@ -31,7 +31,6 @@ Design and build a bot suitable in war environment which is fast, agile and shou
 |Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |---------|------|------|------|------|
 |Gesture  | Haptic sensor|Flux sensing |infrared gesture sensor|sound controlled|
-|Communication| RF Module | Wifi | Bluetooth | GSM|
 |Movement|Wheels|belt|pivot|Roller|
 |Damage| Fork| Hammer| Rotating blades| Tesla Coils |
 |Defend |spikes on a belt|protruding nails| Water sprinkler|rotating gear|
@@ -66,5 +65,19 @@ Design and build a bot suitable in war environment which is fast, agile and shou
 ***
 
 
+***
+
+## REJECTED DESIGNS
 
 
+***
+
+![](https://github.com/m-division-2018-2019/Team-11/blob/master/2d.jpeg)
+
+
+***
+
+![](https://github.com/m-division-2018-2019/Team-11/blob/master/d1.jpeg)
+
+
+***
