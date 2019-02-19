@@ -79,23 +79,21 @@ Rank the objectives in order of decreasing value of importance
 
 ## Problem Definition version 1.1
 
-Make a war bot. It should be fast and agile. It should not topple easily on being hit by another bot. The bot should be able to handle smooth and rough surfaces. It should be aesthetically pleasing as well.
-
+Design and build a bot suitable in war environment which is fast, agile and should not topple easily on being hit by another bot. The bot should be able to move on smooth as well on odd terrain surfaces. It should be aesthetically pleasing as well.
 ***
 
 ### 2. Identify the constraints 
 
 1. Bot should cost less than Rs.6000.
 2. The dimensions of the bot should not be more than 2 m x 1.5 m x  1.2 m.
-3. The bot should be able to show all the functions before the 4th of May,2019.
+3. The bot should be able to show all the functions before 4th of April,2019.
 4. The bot should be able to be operated from upto a minimum of 2 m.   
 5. The bot should be able to attain a speed of 5 cm per second.
 
 ## Problem definition version 1.2
 
-Make a war bot. It should be fast and agile. It should not topple easily on being hit by another bot. The bot should be able to handle smooth and rough surfaces. It should be aesthetically pleasing as well. The bot should not cost more than 6000 rupees. It should not be more than 2 m x 1.5 m x  1.2 m in dimension. The war bot needs to be able to show all functions before 4th of May, 2019. The bot should be able to be operated from upto a minimum of 2 m. The bot should be able to attain a speed of 5 cm per second.
-
 ***
+Design and build a bot suitable in war environment which is fast, agile and should not topple easily on being hit by another bot. The bot should be able to move on smooth as well on odd terrain surfaces. It should be aesthetically pleasing as well. The bot should not cost more than 6000 rupees. It should not be more than 2 m x 1.5 m x 1.2 m in dimension. The war bot needs to be ready before 4th of April, 2019. The bot should be able to be operated from up to a minimum of 2 m. The bot should be able to attain a speed of 5 cm per second.
 
 ### 3. Establish Functions 
 
@@ -107,4 +105,4 @@ Make a war bot. It should be fast and agile. It should not topple easily on bein
 
 ## Problem Definition Version 1.3
 
-Make a war bot. It should be fast and agile. It should not topple easily on being hit by another bot. The bot should be able to handle smooth and rough surfaces. It should be aesthetically pleasing as well. The bot should not cost more than 6000 rupees. It should not be more than  2 m x 1.5 m x  1.2 m in dimension. The war bot needs to be ready before 4th of May, 2019. The bot should be able to be operated from upto a minimum of 2 m. The bot should be able to attain a speed of 5 cm per second. The bot should be gesture controlled. It should be able to hit other bots. It should be able to topple the other bots. The bot should be able to cut the other bots. the bot should be able to defend itself. 
+Design and build a bot suitable in war environment which is fast, agile and should not topple easily on being hit by another bot. The bot should be able to move on smooth as well on odd terrain surfaces. It should be aesthetically pleasing as well. The bot should not cost more than 6000 rupees. It should not be more than 2 m x 1.5 m x 1.2 m in dimension. The war bot needs to be ready before 4th of April, 2019. The bot should be able to be operated from up to a minimum of 2 m. The bot should be able to attain a speed of 5 cm per second. The bot should be gesture controlled. It should be able to hit other bots. It should be able to topple the other bots. The bot should be able to cut the other bots. The bot should be able to defend itself.
