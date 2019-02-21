@@ -26,7 +26,7 @@ Design and build a bot suitable in war environment which is fast, agile and shou
  
 ## Task 2.3.2:Write the glass box representation of the system in terms of functional blocks .
 
-![](https://github.com/m-division-2018-2019/Team-11/blob/master/Unit.png)
+![](https://github.com/m-division-2018-2019/Team-11/blob/master/gbox.png)
 
 ## Task 2.4: Complete the morphological chart by exploring the other alternatives means of achieving the functions.
 |Functions|Mean 1|Mean 2|Mean 3|Mean 4|
