@@ -9,7 +9,7 @@
 
 # Component Hierarchy
 
-
+![](https://github.com/m-division-2018-2019/Team-11/blob/master/Screenshot%20(2).png)
 
 # Interaction details:
 
