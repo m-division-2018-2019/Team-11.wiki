@@ -1,11 +1,11 @@
 # Glass Box
 
-![](https://github.com/m-division-2018-2019/Team-11/blob/master/Screenshot%20(12).png)
+![](https://github.com/m-division-2018-2019/Team-11/blob/master/gbox.png)
 
 
 # Subsystems
 
-![](https://github.com/m-division-2018-2019/Team-11/blob/master/units.png)
+![](https://github.com/m-division-2018-2019/Team-11/blob/master/Unit.png)
 
 # Component Hierarchy
 
