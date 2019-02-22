@@ -3,7 +3,7 @@
 1. Fast and Agile
 2. Should not get toppled easily
 3. Should be able to move on smooth and rough surfaces
-4. good looks
+4. Good looks
 
 # Weightage Table
 
@@ -29,27 +29,27 @@
 
 |DESIGN IDEA NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
 |---------------|---------|-----------|-------------|
-|1 |fast and agile|-10|Belt movement is quicker than wheel and pivot. | 
-|1 |move on smooth and rough surfaces|-8 |Belt can easily traverse over rough surfaces. | 
+|1 |Fast and Agile|-10|Belt movement is quicker than wheel and pivot. | 
+|1 |Move on smooth and rough surfaces|-8 |Belt can easily traverse over rough surfaces. | 
 |1 |Should not get toppled easily|+9 |Because of the movable nature of upper part of bot. | 
-|1 |good looks|+7 |It looks good | 
+|1 |Good looks|+7 |It looks good | 
 
 
 |DESIGN IDEA NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
 |---------------|---------|-----------|-------------|
-|2 |fast and agile|+10 |Because its a four wheel drive. | 
-|2 |move on smooth and rough surfaces| 0|belt is good for all terrain movement. | 
+|2 |Fast and agile|+10 |Because its a four wheel drive. | 
+|2 |Move on smooth and rough surfaces| 0|belt is good for all terrain movement. | 
 |2 |Should not get toppled easily|+18 | Because its much heavier.| 
-|2 |good looks|+7 |It looks more aggresive.| 
+|2 |Good looks|+7 |It looks more aggresive.| 
 
 
 
 |DESIGN IDEA NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
 |---------------|---------|-----------|-------------|
-|3 |fast and agile|-10 |As less number of actuators are used. | 
-|3 |move on smooth and rough surfaces| -8|Belt is better than wheels. | 
+|3 |Fast and agile|-10 |As less number of actuators are used. | 
+|3 |Move on smooth and rough surfaces| -8|Belt is better than wheels. | 
 |3 |Should not get toppled easily|-9 |because of higher centre of gravity. | 
-|3 |good looks|-7 |It looks less aggressive. | 
+|3 |Good looks|-7 |It looks less aggressive. | 
 
 
 
