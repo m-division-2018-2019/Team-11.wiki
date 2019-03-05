@@ -1,5 +1,9 @@
 ## FLOW CHART
 
+![](https://github.com/m-division-2018-2019/Team-11/blob/master/fcdefend.jpeg?raw=true)
+
+## CIRCUIT
+
 ![](https://github.com/m-division-2018-2019/Team-11/blob/master/defense2.jpeg?raw=true)
 
 
