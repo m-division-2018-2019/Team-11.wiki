@@ -1,7 +1,10 @@
 ## FLOW CHART
 
 ![](https://github.com/m-division-2018-2019/Team-11/blob/master/damagefc.jpeg?raw=true)
+ 
+## CIRCUIT
 
+![](https://github.com/m-division-2018-2019/Team-11/blob/master/comm.jpeg?raw=true)
 
 ## BILL OF MATERIALS
 |PART NAME |MATERIAL|DESCRIPTION |QUANTITY|FABRICATION PROCESS|
