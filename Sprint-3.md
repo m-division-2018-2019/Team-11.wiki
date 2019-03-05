@@ -1,0 +1,7 @@
+# BILL OF MATERIALS
+|PART NAME |MATERIAL|DESCRIPTION |QUANTITY|FABRICATION PROCESS|
+|----------|--------|-----------|---------|-------------------|
+|dc motor|-|60 rpm|1|-||
+|relay|-|2 channel relay|1|-|
+|lipo battery|-|7.4 v|1|-|
+|jumper wires| | | |-|
