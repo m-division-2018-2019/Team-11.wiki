@@ -5,4 +5,4 @@
 |relay|-|2 channel relay|1|-|
 |metal gear servo|-|specification-MG995|1|-|
 |lipo battery|-|7.4 v|1|-|
-|jumper wires| | | |-|
+|jumper wires| | |15 |-|
