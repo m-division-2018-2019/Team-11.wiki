@@ -29,5 +29,10 @@
 |breadboard|plastic |full size solders less breadboard ,2 split power buses,10 columns and 63 rows|1|-|
 |connecting wires|-|pvc coated copper wire| |-|
 |jumper wires|-|male to female ,male to male connectors| |-|
+|dc motor|-|60 rpm|1|-||
+|relay|-|2 channel relay|1|-|
+|metal gear servo|-|specification-MG995|1|-|
+|lipo battery|-|7.4 v|1|-|
+|jumper wires| | |15 |-|
 
 
