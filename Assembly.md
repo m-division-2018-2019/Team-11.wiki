@@ -14,5 +14,7 @@
 
 ## BILL OF MATERIALS
 
+|part|material|description|quantity|
+|----|--------|-----------|--------|
 
 
