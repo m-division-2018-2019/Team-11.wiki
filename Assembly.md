@@ -10,7 +10,7 @@
 
 ## CIRCUIT
 
-
+![](https://github.com/m-division-2018-2019/Team-11/blob/master/systemcrt.jpeg?raw=true)
 
 ## BILL OF MATERIALS
 
