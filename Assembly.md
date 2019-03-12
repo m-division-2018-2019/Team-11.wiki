@@ -18,17 +18,15 @@
 |---------|---------|-----------|--------|-------------------|
 |HC-05 Bluetooth Module|-|-|1|-|
 |Capacitive touch sensor-IC |-|specification-(TTP223B)|1|-|
-|arduino mega|-|mega2560|1|-|
-|Jumper wires|-|-|40|-|
+|Arduino Mega|-|mega2560|1|-|
 |Chassis| | |1|-|
-|dc geared motors|-|60 rpm |4|-|
-|nuts and bolts|metal| | |-|
-|track belt|plastic | |2|-|
-|breadboard|plastic |full size solders less breadboard ,2 split power buses,10 columns and 63 rows|1|-|
-|connecting wires|-|pvc coated copper wire| |-|
-|jumper wires|-|male to female ,male to male connectors| |-|
-|dc motor|-|60 rpm|2|-||
-|relay|-|2 channel relay|3|-|
-|metal gear servo|-|specification-MG995|1|-|
-|lipo battery|-|7.4 v|3|-|
+|DC Geared motors|-|60 rpm |6|-|
+|Nuts and Bolts|metal| | |-|
+|Track belt|plastic | |2|-|
+|Breadboard|plastic |full size solders less breadboard ,2 split power buses,10 columns and 63 rows|1|-|
+|Connecting wires|-|pvc coated copper wire| |-|
+|Jumper wires|-|male to female ,male to male connectors| |-|
+|Relay|-|4 channel relay|3|-|
+|Metal gear servo|-|specification-MG995|1|-|
+|Lipo battery|-|7.4 v|1|-|
 
