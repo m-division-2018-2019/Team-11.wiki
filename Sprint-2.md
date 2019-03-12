@@ -6,6 +6,8 @@
 
 ## CIRCUIT
 
+![](https://github.com/m-division-2018-2019/Team-11/blob/master/movementcrt.jpeg?raw=true)
+
 ## BILL OF MATERIALS
 |PART NAME|MATERIAL|DESCRIPTION|QUANTITY|FABRICTION PROCESS|
 |---------|--------|-----------|--------|------------------|
