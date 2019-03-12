@@ -5,7 +5,7 @@
 ![](https://github.com/m-division-2018-2019/Team-11/blob/master/movementfc.jpeg?raw=true)
 
 ## CIRCUIT
-![](https://github.com/m-division-2018-2019/Team-11/blob/master/crct%20movmnt.jpeg?raw=true)
+
 ## BILL OF MATERIALS
 |PART NAME|MATERIAL|DESCRIPTION|QUANTITY|FABRICTION PROCESS|
 |---------|--------|-----------|--------|------------------|
