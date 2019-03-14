@@ -4,10 +4,9 @@
 ## FLOW CHART
 
 
-## 3D DESIGN
+## CAD DESIGN
 
-![](https://github.com/m-division-2018-2019/Team-11/blob/master/Screenshot%20(16).png?raw=true)
- 
+![](https://github.com/m-division-2018-2019/Team-11/blob/master/hammer.jpeg?raw=true)
 ## CIRCUIT
 
 ![](https://github.com/m-division-2018-2019/Team-11/blob/master/comm.jpeg?raw=true)
