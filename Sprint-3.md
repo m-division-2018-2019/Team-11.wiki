@@ -1,6 +1,8 @@
+# DAMAGE SYSTEM
+## Owner Name - Sushma
+
 ## FLOW CHART
 
-![](https://github.com/m-division-2018-2019/Team-11/blob/master/damagefc.jpeg?raw=true)
 
 ## 3D DESIGN
 
@@ -13,8 +15,8 @@
 ## BILL OF MATERIALS
 |PART NAME |MATERIAL|DESCRIPTION |QUANTITY|FABRICATION PROCESS|
 |----------|--------|-----------|---------|-------------------|
-|dc motor|-|60 rpm|1|-||
-|relay|-|2 channel relay|1|-|
-|metal gear servo|-|specification-MG995|1|-|
-|lipo battery|-|7.4 v|1|-|
-|jumper wires| | |15 |-|
+|DC motor|-|60 rpm|1|-||
+|Relay|-|2 channel relay|1|-|
+|Metal gear servo|-|specification-MG995|1|-|
+|Lipo battery|-|7.4 v|1|-|
+|Jumper wires| | |15 |-|
