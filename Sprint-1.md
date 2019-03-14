@@ -1,5 +1,5 @@
 # COMMUNICATION SYSTEM
-## OWNER NAME - Sumit Kumar Singh
+## OWNER NAME - Sumit 
 ## FLOW CHART
  
 
