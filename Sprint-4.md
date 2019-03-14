@@ -1,6 +1,9 @@
+# DEFENCE SYSTEM
+## Owner name - Suprit
+
 ## FLOW CHART
 
-![](https://github.com/m-division-2018-2019/Team-11/blob/master/fcdefend.jpeg?raw=true)
+
 
 ## CIRCUIT
 
@@ -10,7 +13,7 @@
 # BILL OF MATERIALS
 |PART NAME |MATERIAL|DESCRIPTION |QUANTITY|FABRICATION PROCESS|
 |----------|--------|-----------|---------|-------------------|
-|dc motor|-|60 rpm|1|-||
-|relay|-|2 channel relay|1|-|
-|lipo battery|-|7.4 v|1|-|
-|jumper wires| | | 14|-|
+|DC motor|-|60 rpm|1|-||
+|Relay|-|2 channel relay|1|-|
+|Lipo battery|-|7.4 v|1|-|
+|Jumper wires| | | 14|-|
