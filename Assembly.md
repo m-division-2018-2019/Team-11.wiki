@@ -1,6 +1,6 @@
 ## FLOW CHART
 
-![](https://github.com/m-division-2018-2019/Team-11/blob/master/Screenshot%20(18).png?raw=true)
+![](https://github.com/m-division-2018-2019/Team-11/blob/master/system_fc.jpeg)
 
 
 ## 3D DESIGN
