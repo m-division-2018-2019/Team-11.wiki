@@ -10,15 +10,14 @@
 
 ## CIRCUIT
 
-![](https://github.com/m-division-2018-2019/Team-11/blob/master/systemcrt.jpeg?raw=true)
+
 
 ## BILL OF MATERIALS
 
 |PART NAME| MATERIAL|DESCRIPTION|QUANTITY|FABRICATION PROCESS|
 |---------|---------|-----------|--------|-------------------|
-|RF Module|-|Encoder IC HT12E Decoder IC HT12D|1|-|
-|Capacitive touch sensor-IC |-|specification-(TTP223B)|1|-|
-|Arduino Mega|-|mega2560|1|-|
+|RF Module transciever|-|NRF24L01|1|-|
+|Arduino Mega|-|mega2560|2|-|
 |Chassis| | |1|-|
 |DC Geared motors|-|60 rpm |6|-|
 |Nuts and Bolts|metal| | |-|
