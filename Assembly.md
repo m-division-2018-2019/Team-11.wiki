@@ -16,7 +16,7 @@
 
 |PART NAME| MATERIAL|DESCRIPTION|QUANTITY|FABRICATION PROCESS|
 |---------|---------|-----------|--------|-------------------|
-|HC-05 Bluetooth Module|-|-|1|-|
+|RF Module|-|Encoder IC HT12E Decoder IC HT12D|1|-|
 |Capacitive touch sensor-IC |-|specification-(TTP223B)|1|-|
 |Arduino Mega|-|mega2560|1|-|
 |Chassis| | |1|-|
