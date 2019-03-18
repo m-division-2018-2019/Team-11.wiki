@@ -7,16 +7,14 @@
 ## CIRCUIT
 
 
-## CAD DESIGN
-
 
 
 ##  BILL OF MATERIALS
 |PART NAME| MATERIAL|DESCRIPTION|QUANTITY|FABRICATION PROCESS|
 |---------|---------|-----------|--------|-------------------|
 |RF Module|-|Encoder IC HT12E Decoder IC HT12D|1|-|
-|Lipo battery|-|7.4v|1|-|
-|Arduino Mega|-|mega2560|2|-|
-|IR Sensor|-|-|-|-|
-|Jumper wires|-|-|11|-|
+|power bank|-|5.1 v 2.1 A|1|-|
+|Arduino nano|-||1|-|
+|IR Sensor|-|-|4|-|
+|Jumper wires|-|-||-|
 
