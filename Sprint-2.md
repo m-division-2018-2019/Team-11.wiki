@@ -20,7 +20,7 @@
 |Chassis| | |1|-|
 |DC geared motors|-|60 rpm |4|-|
 |Nuts and Bolts|metal| | |-|
-|Relay |-|2 channel relay|1|-|
+|Relay |-|4 channel relay|2|-|
 |Track belt|plastic | |2|-|
 |Breadboard|plastic |full size solders less breadboard ,2 split power buses,10 columns and 63 rows|1|-|
 |Connecting wires|-|pvc coated copper wire| |-|
