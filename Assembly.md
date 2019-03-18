@@ -17,10 +17,10 @@
 |PART NAME| MATERIAL|DESCRIPTION|QUANTITY|FABRICATION PROCESS|
 |---------|---------|-----------|--------|-------------------|
 |RF Module transciever|-|NRF24L01|1|-|
-|Arduino Mega|-|mega2560|2|-|
+|Arduino Mega|-|mega2560|1|-|
 |Arduino Nano|||1||
 |Chassis| | |1|-|
-|DC Geared motors|-|60 rpm |4|-|
+|DC Geared motors|-|60 rpm |5|-|
 |Nuts and Bolts|metal| | |-|
 |belt|rubber||1||
 |Track belt and wheels|plastic | |2|-|
