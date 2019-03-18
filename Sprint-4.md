@@ -17,7 +17,7 @@
 ## BILL OF MATERIALS
 |PART NAME |MATERIAL|DESCRIPTION |QUANTITY|FABRICATION PROCESS|
 |----------|--------|-----------|---------|-------------------|
-|DC motor|-|60 rpm|1|-||
+|servo motor|-|SG 90 motor|1|-||
 |Relay|-|2 channel relay|1|-|
-|Lipo battery|-|7.4 v|1|-|
-|Jumper wires| | | 14|-|
+|battery|-|12 v 1.3 A|1|-|
+|Jumper wires| | | |-|
