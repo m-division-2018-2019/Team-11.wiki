@@ -18,14 +18,18 @@
 |---------|---------|-----------|--------|-------------------|
 |RF Module transciever|-|NRF24L01|1|-|
 |Arduino Mega|-|mega2560|2|-|
+|Arduino Nano|||1||
 |Chassis| | |1|-|
-|DC Geared motors|-|60 rpm |6|-|
+|DC Geared motors|-|60 rpm |4|-|
 |Nuts and Bolts|metal| | |-|
-|Track belt|plastic | |2|-|
+|belt|rubber||1||
+|Track belt and wheels|plastic | |2|-|
 |Breadboard|plastic |full size solders less breadboard ,2 split power buses,10 columns and 63 rows|1|-|
 |Connecting wires|-|pvc coated copper wire| |-|
 |Jumper wires|-|male to female ,male to male connectors| |-|
-|Relay|-|4 channel relay|3|-|
-|Metal gear servo|-|specification-MG995|1|-|
-|Lipo battery|-|7.4 v|1|-|
+|Relay|-|4 channel relay|2|-|
+|Relay||2 channel|3||
+|plastic gear servo||SG 90 motor|||
+|Metal gear servo|-|torque- 4 kgf-m|1|-|
+|battery|-|12 v 1.3 A|1|-|
 
