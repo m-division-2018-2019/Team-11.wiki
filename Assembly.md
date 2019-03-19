@@ -11,6 +11,7 @@
 ## CIRCUIT
 
 ![](https://github.com/m-division-2018-2019/Team-11/blob/master/assemblecrt.jpeg?raw=true)
+![](https://github.com/m-division-2018-2019/Team-11/blob/master/commcrt.jpeg?raw=true)
 
 ## BILL OF MATERIALS
 
